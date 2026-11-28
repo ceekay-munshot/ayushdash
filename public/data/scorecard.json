@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-28T08:33:33.503Z",
+  "generatedAt": "2026-11-28T21:09:34.952Z",
   "window": {
     "from": "2025-07-01",
     "to": "2026-11-28"
   },
   "coverage": {
-    "episodes": 365,
+    "episodes": 366,
     "withTranscript": 305,
     "extracted": 305
   },
@@ -190,7 +190,7 @@
         "n": 696,
         "inProgress": 23,
         "avgReturn": 3.44,
-        "avgAlpha": -0.16,
+        "avgAlpha": -0.17,
         "dirHits": 319,
         "dirN": 696,
         "dirRate": 45.83,
