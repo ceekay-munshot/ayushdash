@@ -33,6 +33,7 @@
     "VNQ", "SCHH", "GLD", "SLV", "GC=F", "SI=F", "CL=F", "BZ=F", "NG=F",
     "XLE", "XLF", "XLK", "XLV", "XLY", "XLP", "XLI", "XLU", "XLB", "XLC", "XME", "SMH", "SOXX",
     "SCHD", "VIG", "VYM", "DVY", "ARKK", "QQQM",
+    "FNMA", "CPAY", "TGLS",
     "BTC-USD", "ETH-USD", "^GSPC", "^IXIC", "^DJI", "^RUT", "^VIX"
   ]
 }

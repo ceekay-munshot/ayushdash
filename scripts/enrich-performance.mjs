@@ -79,8 +79,15 @@ function trigramSim(a, b) {
 //  - a shared significant word, concatenation ("Exxon Mobil"↔"ExxonMobil"),
 //    a long common prefix ("United Healthcare"↔"UnitedHealth Group"), or decent
 //    fuzzy similarity all pass.
-function companyMatches(extracted, yahooName) {
+function companyMatches(extracted, yahooName, ticker) {
   if (!yahooName || !extracted) return true;
+  // Ticker renames where the new Yahoo name LEADS with the symbol as a word
+  // (GE -> "GE Aerospace", MARA -> "MARA Holdings") — the ticker is clearly right.
+  if (ticker) {
+    const yUp = String(yahooName).toUpperCase().trim();
+    const t = String(ticker).toUpperCase();
+    if (yUp === t || yUp.startsWith(t + ' ')) return true;
+  }
   const eTok = normTokens(extracted);
   if (eTok.length <= 1) return true; // acronym / single brand word → trust the ticker
   const yTok = new Set(normTokens(yahooName));
@@ -194,7 +201,7 @@ async function main() {
       // Guard against silently pricing the WRONG company. Skip validation only
       // when the symbol is explicitly trusted OR an override fired for THIS row.
       const skipValidation = EXPLICIT_TRUSTED.has(symbol) || viaOverride.get(row);
-      if (!skipValidation && !companyMatches(row.company, yahooName)) {
+      if (!skipValidation && !companyMatches(row.company, yahooName, symbol)) {
         row.resolved = false; row.perf = null; mismatched++;
         console.warn(`[perf]     mismatch: "${row.company}" (${row.ticker}) != Yahoo "${yahooName}" [${symbol}] -> unresolved`);
         continue;
