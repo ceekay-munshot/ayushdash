@@ -24,13 +24,14 @@ const HORIZONS = [
 ];
 
 const OVERRIDES = await readJSON(resolve(ROOT, 'scripts/lib/ticker-overrides.json'), { bySymbol: {}, byCompany: {}, trusted: [] });
-// Symbols whose name-validation is skipped: explicit trust list + any symbol a
-// manual override resolves to (we've vouched for those).
-const TRUSTED_SYMBOLS = new Set([
-  ...(OVERRIDES.trusted || []),
-  ...Object.values(OVERRIDES.bySymbol || {}),
-  ...Object.values(OVERRIDES.byCompany || {}),
-]);
+// Symbols we vouch for UNCONDITIONALLY: the explicit trust list (ETFs/indices
+// whose Yahoo name won't match the spoken name). NOTE: override TARGETS are NOT
+// globally trusted here — otherwise a hallucinated ticker that happens to equal
+// an override target (e.g. the model mis-hearing "Schneider/Snyder" and tagging
+// it SNDK, which is our SanDisk target) would skip name-validation and price the
+// wrong company. A row skips validation only when an override actually FIRED for
+// THAT row — resolveSymbol reports it via `viaOverride`.
+const EXPLICIT_TRUSTED = new Set(OVERRIDES.trusted || []);
 
 // Is this a plausible, price-trackable Yahoo symbol?
 function isTrackable(ticker) {
@@ -47,12 +48,12 @@ function isTrackable(ticker) {
 // model's ticker as-is.
 function resolveSymbol(row) {
   const t = String(row.ticker || '').trim().toUpperCase();
-  if (OVERRIDES.bySymbol?.[t]) return OVERRIDES.bySymbol[t];
+  if (OVERRIDES.bySymbol?.[t]) return { symbol: OVERRIDES.bySymbol[t], viaOverride: true };
   const comp = String(row.company || '').toLowerCase();
   for (const [key, sym] of Object.entries(OVERRIDES.byCompany || {})) {
-    if (comp.includes(key)) return sym;
+    if (comp.includes(key)) return { symbol: sym, viaOverride: true };
   }
-  return t;
+  return { symbol: t, viaOverride: false };
 }
 
 const SUFFIXES = new Set(['inc', 'corp', 'corporation', 'co', 'company', 'ltd', 'limited', 'plc', 'sa', 'nv', 'ag', 'holdings', 'holding', 'group', 'the', 'etf', 'trust', 'fund', 'class', 'common', 'stock', 'shares', 'adr', 'international', 'technologies', 'technology']);
@@ -157,12 +158,15 @@ async function main() {
   }
 
   // Group rows by the RESOLVED symbol (after overrides) to fetch each once.
+  // Track which rows resolved VIA an override, so only those skip name-validation.
   const bySymbol = new Map();
+  const viaOverride = new Map(); // row object -> boolean
   for (const row of names) {
-    const symbol = resolveSymbol(row);
-    if (!isTrackable(symbol)) { row.resolved = false; row.perf = null; continue; }
-    if (!bySymbol.has(symbol)) bySymbol.set(symbol, []);
-    bySymbol.get(symbol).push(row);
+    const r = resolveSymbol(row);
+    viaOverride.set(row, r.viaOverride);
+    if (!isTrackable(r.symbol)) { row.resolved = false; row.perf = null; continue; }
+    if (!bySymbol.has(r.symbol)) bySymbol.set(r.symbol, []);
+    bySymbol.get(r.symbol).push(row);
   }
   console.log(`[perf] ${bySymbol.size} unique trackable symbols`);
 
@@ -186,9 +190,10 @@ async function main() {
       continue;
     }
 
-    const skipValidation = TRUSTED_SYMBOLS.has(symbol);
     for (const row of rows) {
-      // Guard against silently pricing the WRONG company (trusted symbols skip).
+      // Guard against silently pricing the WRONG company. Skip validation only
+      // when the symbol is explicitly trusted OR an override fired for THIS row.
+      const skipValidation = EXPLICIT_TRUSTED.has(symbol) || viaOverride.get(row);
       if (!skipValidation && !companyMatches(row.company, yahooName)) {
         row.resolved = false; row.perf = null; mismatched++;
         console.warn(`[perf]     mismatch: "${row.company}" (${row.ticker}) != Yahoo "${yahooName}" [${symbol}] -> unresolved`);

@@ -24,6 +24,22 @@ const ASSET_FALLBACK = {
   etf: 'ETF', crypto: 'Crypto', commodity: 'Commodities', index: 'Index',
 };
 
+// Normalize Yahoo's sector names to standard GICS labels, and promote a few
+// industries to a clearer sector of their own (client feedback: RTX/LMT read as
+// "Industrials", Expedia as the non-standard "Consumer Cyclical").
+const GICS_RENAME = {
+  'Consumer Cyclical': 'Consumer Discretionary',
+  'Consumer Defensive': 'Consumer Staples',
+  'Financial Services': 'Financials',
+  'Basic Materials': 'Materials',
+};
+function refineSector(sector, industry) {
+  const ind = (industry || '').toLowerCase();
+  // Aerospace & defense names (RTX, LMT, BA, GD, NOC, …) get their own sector.
+  if (/aerospace|defense|defence/.test(ind)) return 'Aerospace & Defense';
+  return GICS_RENAME[sector] || sector;
+}
+
 // Look up one symbol's sector/industry via the keyless search endpoint.
 // Returns { sector, industry } (either may be null), or { error:true } on a
 // transient failure (so we don't poison the cache and can retry next run).
@@ -94,9 +110,9 @@ async function main() {
   for (const r of names) {
     const sym = r.perf?.symbol;
     const hit = sym ? cache[sym] : null;
-    let sector = hit?.sector || null;
     const industry = hit?.industry || null;
-    if (!sector) sector = ASSET_FALLBACK[r.assetType] || null;
+    // Real company sector → refined/normalized; otherwise an asset-class label.
+    const sector = hit?.sector ? refineSector(hit.sector, industry) : (ASSET_FALLBACK[r.assetType] || null);
     r.sector = sector;
     r.industry = industry;
     if (sector) assigned++;
