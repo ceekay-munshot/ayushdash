@@ -16,6 +16,10 @@ on:
         description: 'Max episodes to extract this run (blank = all pending)'
         required: false
         default: ''
+      episodes:
+        description: 'Comma-separated episode ids to re-extract (targeted/cheap — only these episodes hit Bedrock). Overrides force/limit selection.'
+        required: false
+        default: ''
 
 concurrency:
   group: investtalk-data
@@ -50,10 +54,13 @@ jobs:
           AWS_REGION: ${{ secrets.AWS_REGION }}
           BEDROCK_MODEL_IDS: ${{ secrets.BEDROCK_MODEL_IDS }}
           DEEPGRAM_API_KEY: ${{ secrets.DEEPGRAM_API_KEY }}
+          EPISODES: ${{ github.event.inputs.episodes }}
         run: |
           ARGS="--commit-every 20"
           if [ "${{ github.event.inputs.force }}" = "true" ]; then ARGS="$ARGS --force"; fi
           if [ -n "${{ github.event.inputs.extract_limit }}" ]; then ARGS="$ARGS --limit ${{ github.event.inputs.extract_limit }}"; fi
+          # Targeted re-extraction: only the listed episode ids hit Bedrock (cheap).
+          if [ -n "$EPISODES" ]; then ARGS="$ARGS --episodes $EPISODES"; fi
           echo "extract-names $ARGS"
           node scripts/extract-names.mjs $ARGS
 
