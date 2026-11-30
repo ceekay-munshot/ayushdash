@@ -15,29 +15,29 @@
     "nameCount": 12
   },
   "2026-01-02-28850294": {
-    "overview": "This 'Best of Caller Questions' compilation episode features a wide range of listener inquiries covering AI stocks, bonds, real estate, individual equities, crypto, retirement accounts, and market timing. Hosts Justin Klein and Luke Guerrero provide detailed, often cautious answers, warning against AI bubble risks, derivative income ETFs, and using P/E ratios for short-term timing.",
+    "overview": "This 'Best of Caller Questions' compilation covers a wide range of listener inquiries, from AI stocks and bonds to crypto, real estate, tax strategies, and portfolio management. Hosts Justin Klein and Luke Guerrero address concerns about AI bubble risks, bond credit quality, derivative income ETFs, Roth conversions, and market timing using P/E ratios. The tone is cautious, with warnings about overvaluation, liquidity dynamics, and the late-cycle economic environment.",
     "themes": [
       "AI & datacenters",
       "Crypto",
       "Bonds & fixed income",
-      "Housing & REITs",
-      "Retirement & planning",
-      "Valuations",
       "Volatility & risk",
+      "Valuations",
+      "Retirement & planning",
+      "Taxes",
       "Energy & oil",
-      "Taxes"
+      "Dividends & income"
     ],
     "tone": "mixed",
-    "nameCount": 23
+    "nameCount": 28
   },
   "2026-01-03-6efca605": {
-    "overview": "Justin Klein opens 2026 with a discussion on the cyclical nature of active versus passive investing, arguing that after 12 years of passive outperformance, active management may be poised for a comeback. The show also covers software sector weakness driven by AI disruption, precious metals pullback, and fielded caller questions on Celsius, silver miners, closed-end funds, and semiconductor names.",
+    "overview": "Justin Klein opens 2026 with a discussion on the cyclical nature of active versus passive investing, arguing that after 12 years of passive outperformance, active management may be poised for a comeback. He also highlights sector rotation away from high-flying tech and software stocks toward industrials, semiconductors, and harder assets, and takes caller questions on Celsius, silver miners, closed-end funds, and chip names.",
     "themes": [
       "AI & datacenters",
       "Semiconductors",
       "Valuations",
-      "Gold & precious metals",
       "Energy & oil",
+      "Gold & precious metals",
       "Housing & REITs",
       "Retirement & planning"
     ],
@@ -128,22 +128,22 @@
     "nameCount": 14
   },
   "2026-01-14-1b67c5b2": {
-    "overview": "This January 14, 2026 episode focuses on emerging markets as a potential value play for the year, driven by a weaker dollar and strong 2025 performance. Host Justin Klein covers CPI data, the start of earnings season with bank results, and a rotation from tech into value, small-caps, and materials. He also discusses copper demand, senior housing REITs, and answers caller questions on Bright Horizons, Dollar General, Roth conversions, and Leggett & Platt.",
+    "overview": "Justin Klein hosts the January 13, 2026 episode, covering the start of earnings season, a market rotation from tech to value/small-caps, and a deep dive into emerging markets as a potential 2026 value play. Callers ask about Bright Horizons, Dollar General, Roth conversion strategies, Leggett & Platt, and senior housing REITs. The show emphasizes diversification into international equities, copper, and sectors beyond mega-cap tech.",
     "themes": [
       "Emerging markets",
       "Valuations",
       "Earnings",
-      "Inflation",
       "Commodities",
-      "Gold & precious metals",
       "Semiconductors",
       "AI & datacenters",
+      "Dividends & income",
       "Housing & REITs",
+      "International markets",
       "Retirement & planning",
-      "International markets"
+      "Taxes"
     ],
     "tone": "mixed",
-    "nameCount": 28
+    "nameCount": 30
   },
   "2026-01-15-b99fdc82": {
     "overview": "This January 15, 2026 episode focuses on the CPI and PPI inflation reports, which showed inflation stuck around 3%, well above the Fed's 2% target. Hosts discussed why the 'last mile' of the inflation fight is proving difficult, with housing, utilities, and food away from home driving price increases. Bank earnings from JPMorgan, Wells Fargo, and Citigroup disappointed, and the market rotated from growth to value stocks. Callers asked about individual stocks including Skywater Technologies, Old Republic International, Airbus, and several fintech names.",
@@ -233,18 +233,19 @@
     "nameCount": 22
   },
   "2026-01-23-379dcedd": {
-    "overview": "Luke Guerrero hosts this Thursday, January 23, 2026 episode, covering a range of caller questions on healthcare, tech, insurance, and commodities. The main focus is on the trend of office-to-apartment conversions driven by tax incentives and structural shifts in commercial real estate. Gold and silver hit fresh all-time highs, driven by central bank buying, debasement fears, and momentum.",
+    "overview": "Host Luke Guerrero (Justin Klein) fields caller questions on healthcare, industrials, insurance, tech, and precious metals. The episode features a deep dive into office-to-apartment conversions driven by tax incentives and structural shifts in commercial real estate. Gold and silver hit fresh all-time highs, driven by central bank buying, debasement fears, and momentum.",
     "themes": [
       "Healthcare",
       "AI & datacenters",
+      "Semiconductors",
       "Gold & precious metals",
       "Housing & REITs",
+      "Valuations",
       "Earnings",
-      "Taxes",
       "Commodities"
     ],
     "tone": "mixed",
-    "nameCount": 11
+    "nameCount": 12
   },
   "2026-01-24-0fcb3bd9": {
     "overview": "Justin Klein hosts the January 23, 2026 episode, focusing on Big Tech earnings and the 'profitability test' for AI investments. The show covers caller questions on Lululemon, F5, and Capital One, discusses the fiscal stimulus from the Trump administration's tax bill, and highlights the surge in gold and silver amid geopolitical tensions and a weakening dollar.",
@@ -295,37 +296,37 @@
     "nameCount": 21
   },
   "2026-01-29-a0bf2d69": {
-    "overview": "Wednesday, January 29, 2026 episode covering Fed Day (no rate change), earnings from Microsoft, Meta, and Tesla, and a deep dive into 'zombie companies' facing refinancing pressure. Hosts fielded caller questions on biotech, gold miners, pension allocation, insurance, payments, and software stocks. Strong emphasis on precious metals outperformance and the threat AI poses to legacy SaaS companies.",
+    "overview": "Justin Klein hosts the Wednesday, January 29, 2026 edition of InvestTalk, covering Fed Day (no rate change), earnings from Microsoft and Meta, and a deep dive into 'zombie companies'—firms that survive on low rates but face bankruptcy as refinancing costs rise. He also discusses European diversification away from U.S. assets, the AI-driven threat to legacy SaaS companies, and answers caller questions on biotech, gold miners, payments, pensions, and insurance.",
     "themes": [
-      "Fed policy",
       "Interest rates",
-      "Gold & precious metals",
-      "Crypto",
-      "AI & datacenters",
+      "Fed policy",
       "Earnings",
+      "Gold & precious metals",
+      "AI & datacenters",
+      "Crypto",
       "International markets",
       "Valuations",
-      "Dividends & income",
+      "Tariffs & trade",
       "Retirement & planning"
     ],
     "tone": "mixed",
-    "nameCount": 22
+    "nameCount": 25
   },
   "2026-01-30-433a0b44": {
-    "overview": "Justin Klein hosts the January 29, 2026 episode, covering the Fed's decision to hold rates steady at 3.5–3.75%, mixed earnings from big tech (Microsoft down 10%, Meta up 10%), and a sharp 6% drop in Bitcoin to $85,000. The show emphasizes a rotation from growth/tech into hard assets (gold, silver, copper) and international markets, with several caller questions on individual stocks and tax strategies.",
+    "overview": "Justin Klein hosts the January 29, 2026 episode, covering the Fed's decision to hold rates steady at 3.5–3.75%, mixed earnings from big tech (Microsoft down 10%, Meta up 10%), and a sharp 6% drop in Bitcoin to $85,000. The show emphasizes a rotation from growth/tech into hard assets (gold, silver, copper) and foreign markets, with Klein warning of a potential Q1 correction. Callers ask about banks, fintech, Bitcoin miners, silver juniors, and tax questions.",
     "themes": [
       "Fed policy",
       "Interest rates",
-      "AI & datacenters",
       "Crypto",
+      "AI & datacenters",
       "Earnings",
-      "Valuations",
+      "Volatility & risk",
+      "Commodities",
       "International markets",
-      "Taxes",
-      "Commodities"
+      "Taxes"
     ],
     "tone": "mixed",
-    "nameCount": 25
+    "nameCount": 26
   },
   "2026-01-31-947086b4": {
     "overview": "Luke Guerrero hosts a Friday episode covering caller questions on Powell Industries, Medline, Dutch Bros, Apple, and silver ETFs, alongside a deep dive into Japan's rate shock and the unwinding carry trade. The show also discusses Kevin Warsh's nomination as Fed chair, December PPI inflation data, and the disconnect between paper and physical silver markets.",
@@ -358,18 +359,17 @@
     "nameCount": 22
   },
   "2026-02-04-062d9298": {
-    "overview": "Host Luke Guerrero covers a down day for markets (S&P -0.84%, NASDAQ -1.43%) with tech and software names under pressure from AI competition concerns. Callers ask about Lincoln Electric, Etsy, Copart, Expedia, ResMed, and BHP. Luke also discusses the Super Bowl indicator, declining U.S. manufacturing employment, and rising oil prices after a U.S.-Iran incident.",
+    "overview": "Host Luke Guerrero covers a down day for markets (S&P -0.84%, NASDAQ -1.43%) with tech and software names under pressure from AI competition concerns. The episode features a fun look at the Super Bowl indicator, discusses U.S. manufacturing weakness despite tariff policy, and answers caller questions on Lincoln Electric, Etsy, ServiceNow, Copart, Expedia, ResMed, and BHP Group. Gold and silver rallied while Bitcoin fell; oil climbed on geopolitical tensions.",
     "themes": [
       "AI & datacenters",
       "Semiconductors",
-      "Manufacturing & industrials",
+      "Tariffs & trade",
       "Commodities",
-      "Energy & oil",
       "Gold & precious metals",
       "Crypto",
       "Volatility & risk",
       "Earnings",
-      "Tariffs & trade",
+      "Jobs & economy",
       "Valuations"
     ],
     "tone": "mixed",
@@ -437,21 +437,20 @@
     "nameCount": 25
   },
   "2026-02-11-93ad55f9": {
-    "overview": "Luke Guerrero hosts the February 10, 2026 episode, covering a mixed market day with the S&P and Dow setting record closes. The show focuses on consumer spending patterns around the Super Bowl, rising inflation concerns ahead of Wednesday's CPI print, and a slowing labor market. Luke fields multiple caller questions on individual stocks and ETFs, offering detailed fundamental and technical analysis.",
+    "overview": "In the February 10, 2026 episode, host Luke Guerrero covers a mixed market day with the S&P and Dow setting record closes despite tech weakness. He fields caller questions on healthcare, industrials, financials, and international ETFs, while discussing the Super Bowl's consumer spending patterns and their implications for pharma, tech, and gambling sectors. The show also touches on slowing job growth, upcoming CPI data, and the shift in crypto trading volumes.",
     "themes": [
-      "Inflation",
       "Consumer & retail",
       "Healthcare",
       "AI & datacenters",
-      "Energy & oil",
-      "International markets",
+      "Inflation",
       "Jobs & economy",
+      "International markets",
+      "Crypto",
       "Dividends & income",
-      "Housing & REITs",
-      "Crypto"
+      "Valuations"
     ],
     "tone": "mixed",
-    "nameCount": 18
+    "nameCount": 19
   },
   "2026-02-12-8507d911": {
     "overview": "Host Justin Klein covers a Wednesday market session that saw mixed performance, with tech services down but hardware and semiconductors rallying. The episode features caller questions on data-center REITs, software stocks, and precious metals, plus a focus segment on financial transparency for couples ahead of Valentine's Day. Klein also discusses the maturing U.S. shale patch and rising oil prices.",
@@ -516,17 +515,19 @@
     "nameCount": 11
   },
   "2026-02-18-83fda98c": {
-    "overview": "This episode focuses on the evolving semiconductor landscape, particularly the rise of custom AI chips (ASICs, TPUs) beyond Nvidia's GPUs. Hosts also discuss housing market weakness, private equity liquidity concerns, and field caller questions on healthcare, mining, banking, and data center REITs.",
+    "overview": "In this Tuesday, February 17, 2026 episode, host Justin Klein covers a wide range of caller questions on individual stocks and sectors, with a main focus on semiconductors and the custom chip war. The show emphasizes how AI is driving demand for specialized chips (ASICs, TPUs) beyond just GPUs, and discusses the shift toward on-device AI and vertical-specific compute. Klein also touches on housing market weakness, private equity liquidity concerns, and memory chip capacity expansion.",
     "themes": [
       "Semiconductors",
       "AI & datacenters",
       "Housing & REITs",
       "Healthcare",
       "International markets",
-      "Retirement & planning"
+      "Crypto",
+      "Energy & oil",
+      "Earnings"
     ],
     "tone": "mixed",
-    "nameCount": 34
+    "nameCount": 35
   },
   "2026-02-19-7538eb4b": {
     "overview": "Luke Guerrero hosts the February 18, 2026 episode, focusing on the 'core and explore' portfolio strategy—a framework for asset allocation, diversification, and rebalancing. He answers caller questions on Credo Technology, Netflix, Lift, DraftKings, gold holdings, Crane Company, and TSMC, while also covering Fed hawkish signals, market performance, and the importance of diversification over stock-picking.",
@@ -614,19 +615,19 @@
     "nameCount": 20
   },
   "2026-02-27-62bb09cc": {
-    "overview": "Host Justin Klein discusses Nvidia's disappointing earnings reaction, Block layoffs, and gold's climb toward $5,000. Callers ask about Emerson Electric, Bank of Nova Scotia, Ciena, and uranium ETFs. Justin emphasizes the importance of asset allocation planning and reviews insider buying patterns.",
+    "overview": "Host Justin Klein discusses Nvidia's disappointing earnings reaction, gold's climb toward $5,000, and the shift in gold demand from central banks to retail investors (especially Chinese). He fields caller questions on Emerson Electric, Bank of Nova Scotia, Sincora, and uranium ETFs, and reviews insider buying patterns.",
     "themes": [
       "AI & datacenters",
-      "Semiconductors",
       "Gold & precious metals",
+      "Semiconductors",
       "Banks & financials",
       "Energy & oil",
-      "Retirement & planning",
-      "Valuations",
-      "International markets"
+      "Healthcare",
+      "International markets",
+      "Valuations"
     ],
     "tone": "mixed",
-    "nameCount": 34
+    "nameCount": 33
   },
   "2026-02-28-9703de03": {
     "overview": "Luke Guerrero hosts Friday's episode, covering a volatile week that saw the S&P and NASDAQ post their biggest monthly losses since March 2024. The show features caller questions on Apple, Microsoft, Oracle, Block's AI-driven layoffs, and Sprouts Farmers Market, alongside a deep dive into 24/7 tokenized equity trading and the AI jobs debate. Luke also announces the third annual Invest Talk Market Madness bracket contest.",
@@ -658,21 +659,20 @@
     "nameCount": 15
   },
   "2026-03-04-9e14ff91": {
-    "overview": "This 'Best of Caller Questions' compilation covers a wide range of listener inquiries, from AI stock valuations and bond investing to crypto exposure, real estate, tax strategies, and portfolio management. Hosts Justin Klein and Luke Guerrero field questions on individual stocks, ETFs, retirement accounts, and market timing, offering cautious views on AI infrastructure spending, derivative income ETFs, and short-term oil plays.",
+    "overview": "This 'Best of Caller Questions' compilation covers a wide range of listener inquiries, from AI stock valuations and bond investing to tax-advantaged accounts, crypto, oil, and portfolio rebalancing. Hosts Justin Klein and Luke Guerrero emphasize caution on AI infrastructure spending, the risks of high P/E ratios for short-term timing, and the importance of diversification and tax-efficient strategies.",
     "themes": [
       "AI & datacenters",
-      "Crypto",
       "Bonds & fixed income",
-      "Housing & REITs",
+      "Crypto",
+      "Energy & oil",
+      "Valuations",
       "Volatility & risk",
       "Retirement & planning",
       "Taxes",
-      "Energy & oil",
-      "Valuations",
       "Dividends & income"
     ],
     "tone": "mixed",
-    "nameCount": 20
+    "nameCount": 19
   },
   "2026-03-05-ece8f8b4": {
     "overview": "Luke Guerrero hosts the March 5, 2026 episode, focusing on February's unusual market rotation where defensive sectors (staples, utilities) and cyclicals (industrials, materials) both rallied while tech sold off—a rare divergence driven by anti-AI sentiment and physical AI infrastructure buildout. The episode also covers the Iran conflict's impact on oil, bonds, and defense stocks, plus caller questions on Autoliv, Main Street Capital, Novo Nordisk, Grupo Mexico, RTX, and others.",
@@ -718,31 +718,31 @@
     "nameCount": 16
   },
   "2026-03-10-bd913fa8": {
-    "overview": "Justin Klein returns from Hawaii to discuss a volatile market day driven by Middle East conflict escalation and oil price swings. The episode focuses on the new labor market reality—a 'low-hire, low-fire' economy—where 70% of CEOs plan to keep employment flat or reduce it. Klein also examines credit market deterioration, oil supply shocks, and takes caller questions on Occidental Petroleum, Adobe, ConocoPhillips, Mexico ETF, and Lincoln National.",
+    "overview": "Justin Klein returns from Hawaii to discuss a volatile market day driven by Middle East conflict escalation and oil price swings. The episode focuses on the emerging low-hire, low-fire labor market reality, with 70% of CEOs planning to keep employment flat or reduce headcount in 2026. Klein also examines credit market deterioration, private credit risks to annuities, and the oil supply shock threatening supply chains and inflation.",
     "themes": [
-      "Jobs & economy",
       "Energy & oil",
+      "Jobs & economy",
       "Volatility & risk",
-      "AI & datacenters",
+      "Inflation",
       "International markets",
+      "Bonds & fixed income"
+    ],
+    "tone": "mixed",
+    "nameCount": 16
+  },
+  "2026-03-11-c151ad97": {
+    "overview": "In this March 10, 2026 episode, host Justin Klein tackles a volatile market shaped by surging oil prices—crude hit nearly $120/barrel amid Middle East conflict—and explores how energy shocks, AI disruption, and geopolitical chaos are reshaping portfolios. Callers ask about auto-parts maker Lear, space ETFs, Chewy, and insurance exposure to private credit, while Klein warns against chasing hyped IPOs and stresses the importance of quality tax advice.",
+    "themes": [
+      "Energy & oil",
+      "AI & datacenters",
+      "Geopolitics & conflict",
+      "Taxes",
+      "Valuations",
+      "Volatility & risk",
       "Commodities"
     ],
     "tone": "mixed",
-    "nameCount": 15
-  },
-  "2026-03-11-c151ad97": {
-    "overview": "Justin Klein hosts the March 10, 2026 episode, focusing on the oil shock as crude hits $120/barrel amid Middle East conflict. The show covers energy investment strategy, caller questions on individual stocks (Lear, Chewy, PSI-X), and tax-season advice. Markets are flat but volatile beneath the surface, with dispersion across sectors—energy and materials up, tech and financials down.",
-    "themes": [
-      "Energy & oil",
-      "AI & datacenters",
-      "Taxes",
-      "Volatility & risk",
-      "Commodities",
-      "Semiconductors",
-      "International markets"
-    ],
-    "tone": "mixed",
-    "nameCount": 28
+    "nameCount": 23
   },
   "2026-03-12-aeb2ffc3": {
     "overview": "In this March 2026 episode, hosts Justin Klein and Luke Guerrero tackle a market rattled by Middle East conflict, spiking oil prices, and mounting stagflation fears. Callers ask about Canadian telecom Rogers Communications, Brazilian aircraft maker Embraer, precious metals ETFs, Brazilian oil giant Petrobras, and defense contractor Northrop Grumman. The hosts warn that geopolitical chaos is forcing central banks into a policy bind—balancing growth concerns against re-accelerating inflation—and that the market may be underestimating the duration of the crisis.",
@@ -817,18 +817,17 @@
     "nameCount": 29
   },
   "2026-03-19-112b3ae1": {
-    "overview": "Justin Klein hosts the March 18, 2026 episode (note: transcript says 2021 but context indicates 2026), focusing on the Fed's hold decision, rising mortgage rates threatening the spring housing market, and the inflationary impact of the Iran war and $100+ oil. Callers ask about UL Solutions, precious metals miners, copper, Eli Lilly, Hertz, Sibanye Stillwater, and Suburban Propane. Justin also discusses aluminum plays (Alcoa, Century) and consumer spending weakness.",
+    "overview": "Justin Klein hosts the March 18, 2026 episode (note: transcript says 2021 but context indicates 2026), focusing on the Fed's hold decision, the impact of the Iran war on oil prices and inflation, and the spring housing market amid rising mortgage rates. Callers ask about UL Solutions, precious metals miners, copper, Eli Lilly, Hertz, Sibanye Stillwater, Suburban Propane, and aluminum plays. The show also covers consumer spending data and inflation expectations.",
     "themes": [
       "Interest rates",
-      "Housing & REITs",
       "Inflation",
       "Energy & oil",
       "Gold & precious metals",
+      "Housing & REITs",
+      "Fed policy",
       "Commodities",
       "Consumer & retail",
-      "Fed policy",
-      "Tariffs & trade",
-      "Geopolitical risk"
+      "Valuations"
     ],
     "tone": "mixed",
     "nameCount": 13
@@ -1221,18 +1220,16 @@
     "nameCount": 21
   },
   "2026-04-28-8faa55dc": {
-    "overview": "Host Justin Klein discusses the upcoming mega IPOs of SpaceX, OpenAI, and Anthropic, warning investors about the poor track record of most IPOs and the structural disadvantages retail investors face. The show also covers caller questions on individual stocks, technical indicators, and retirement account strategies (Roth vs. traditional).",
+    "overview": "Host Justin Klein discusses the upcoming mega IPOs of SpaceX, OpenAI, and Anthropic, warning that most IPOs underperform and favor insiders over retail investors. He also covers caller questions on individual stocks (TLK, VICI, AstraZeneca vs. AbbVie, GLD, Sunbelt Rentals), technical indicators, and retirement account strategies (Roth vs. traditional).",
     "themes": [
       "Valuations",
       "Retirement & planning",
-      "Taxes",
-      "Inflation",
-      "Energy & oil",
       "Gold & precious metals",
-      "Earnings"
+      "International markets",
+      "Taxes"
     ],
     "tone": "mixed",
-    "nameCount": 27
+    "nameCount": 37
   },
   "2026-04-29-4092a616": {
     "overview": "In this April 29, 2026 episode, hosts Justin Klein and Luke Guerrero discuss the impact of the Iran war on U.S. oil dominance, rising inflation concerns affecting retirement confidence, and the durability of AI-driven earnings expectations. They field caller questions on William-Sonoma, Aehr Test Systems, and Franco-Nevada, and debate dividend versus total-return investing strategies.",
@@ -1251,7 +1248,7 @@
     "nameCount": 19
   },
   "2026-04-30-70975f39": {
-    "overview": "Justin Klein hosts the April 30, 2026 episode, covering the Fed's hawkish hold, mega-cap tech earnings (Amazon, Alphabet, Microsoft, Meta), and a deep dive into the apartment rental market where landlord concessions have surged due to oversupply. Callers ask about copper miners, Canadian foreign ETFs, quantum computing stocks, Uber, a wide-moat ETF, and day-trading rules.",
+    "overview": "Justin Klein hosts the April 29, 2026 episode (misstated as 2021 in the transcript), covering the Fed's hawkish hold, mega-cap tech earnings (Amazon, Alphabet, Microsoft, Meta), and a deep dive into the apartment rental market where landlords are offering record concessions amid oversupply. Callers ask about copper miners, Uber, quantum computing stocks, and day-trading rules.",
     "themes": [
       "Housing & REITs",
       "Interest rates",
@@ -1261,10 +1258,11 @@
       "Earnings",
       "Energy & oil",
       "Commodities",
-      "International markets"
+      "Crypto",
+      "Valuations"
     ],
     "tone": "mixed",
-    "nameCount": 35
+    "nameCount": 36
   },
   "2026-05-01-89f7febd": {
     "overview": "Luke Guerrero hosts the April 30, 2026 episode, focusing on whether the Iran War will catalyze a permanent shift to green energy. The show covers Q1 GDP data (2% growth driven by AI investment), U.S. debt crossing 100% of GDP, and several caller questions on Bank of America, Tech Resources, Schwab, and Lululemon. Markets rallied with the S&P, NASDAQ, and Russell 2000 hitting record closes.",
@@ -1283,21 +1281,20 @@
     "nameCount": 18
   },
   "2026-05-02-7204898d": {
-    "overview": "The May 2, 2026 episode of InvestTalk, hosted by Luke Guerrero, focused on China's strategic positioning during the Iran War, leveraging clean-tech exports and energy transition dominance while Western economies grapple with $100+ oil and inflation. The show covered earnings from oil majors (Chevron, Exxon) that are returning capital to shareholders rather than investing in new production, discussed utilities with AI data-center exposure, and fielded caller questions on closed-end funds, REITs, MLPs, and semiconductors.",
+    "overview": "In the May 2, 2026 episode, host Luke Guerrero examines how China is leveraging the Iran War to accelerate its clean-tech export dominance—solar, EVs, and batteries—while Western economies grapple with $100 oil and inflation. He also covers Big Oil's capital-return discipline (Exxon and Chevron reporting strong Q1 earnings but refusing to invest in new production), Trump's new EU auto tariffs, and answers caller questions on PIMCO Dynamic Income Fund (PDI), Well Tower (WELL), WEC Energy (WEC), Chevron (CVX), Kimbell Royalty Partners (KRP), and Intel (INTC).",
     "themes": [
-      "China & trade",
       "Energy & oil",
       "Inflation",
+      "Tariffs & trade",
+      "International markets",
+      "Dividends & income",
       "AI & datacenters",
       "Semiconductors",
-      "Dividends & income",
-      "Earnings",
-      "Tariffs & trade",
-      "Commodities",
-      "International markets"
+      "EVs & autos",
+      "Earnings"
     ],
     "tone": "mixed",
-    "nameCount": 17
+    "nameCount": 23
   },
   "2026-05-05-4afa05b0": {
     "overview": "The May 5, 2026 episode focuses on the aluminum supply crisis driven by Middle East disruptions, with hosts Justin Klein and Luke Guerrero discussing skyrocketing aluminum prices and structural supply shortages. The show also covers caller questions on individual stocks (Carrier Global, NVR, Adobe), rental markets, and warnings against including private equity in 401(k) plans due to high fees and poor performance.",
@@ -4307,20 +4304,19 @@
     "nameCount": 25
   },
   "2025-12-12-f0c9688f": {
-    "overview": "Justin Klein hosts the December 11, 2025 episode, covering new 2026 401(k) and IRA contribution limits (including a new 'super catch-up' for ages 60–63), market rotation from mega-cap tech into value/small-cap/hard assets, and Permian Basin oil production milestones. Callers ask about an energy-transition ETF, Warner Brothers Discovery amid takeover rumors, shorting biotech stocks, mid-cap ETFs, and Swedish bank Svenska Handelsbanken. Justin also warns against the blurring of investing and gambling via zero-DTE options and leveraged ETFs.",
+    "overview": "Justin Klein hosts the December 11, 2025 episode, covering new 2026 401(k) and IRA contribution limits (including the new 'super catch-up' for ages 60–63), market rotation from mega-cap tech into value/small-cap/hard assets, and the Permian Basin hitting record oil production. Callers ask about energy-transition ETFs, Warner Brothers Discovery amid takeover rumors, shorting biotech stocks, mid-cap ETFs, Swedish banks, and GE Vernova. Klein also warns about the blurring line between investing and gambling.",
     "themes": [
       "Retirement & planning",
       "Energy & oil",
       "Valuations",
-      "Commodities",
+      "Crypto",
       "Gold & precious metals",
       "Banks & financials",
-      "Fed policy",
-      "Crypto",
-      "AI & datacenters"
+      "AI & datacenters",
+      "Volatility & risk"
     ],
     "tone": "mixed",
-    "nameCount": 29
+    "nameCount": 34
   },
   "2025-12-13-3f61cd81": {
     "overview": "Luke Guerrero hosts the December 12, 2025 episode, focusing on year-end market dynamics including institutional window dressing, Fed policy uncertainty, and compressed trading days. He reviews several caller questions on individual stocks and ETFs, discusses oil supply gluts and silver demand, and previews a holiday special dropping December 18 on YouTube.",
@@ -4445,20 +4441,23 @@
     "nameCount": 10
   },
   "2025-12-25-452a1033": {
-    "overview": "In this 2025 holiday special, hosts Justin Klein and Luke Guerrero reflect on the year's surprises, including foreign stock outperformance, gold's rally, and the persistence of low volatility despite tariff uncertainty. They discuss what they got right and wrong, highlight a listener's question on dollar debasement, and offer predictions for 2026, including continued dollar weakness, a potential fade in AI hype, and opportunities in small/mid-cap stocks.",
+    "overview": "In this 2025 holiday special, hosts Justin Klein and Luke Guerrero reflect on the year's surprises, including foreign stock outperformance, low volatility despite tariff threats, and gold's strong rally. They discuss what they got right and wrong, highlight naughty investor behaviors (meme stocks, covered-call ETFs), and share predictions for 2026, including dollar weakness, AI hype fading, and potential private equity blow-ups. They emphasize principles like staying invested, controlling fees, and matching risk tolerance.",
     "themes": [
-      "Gold & precious metals",
       "Volatility & risk",
+      "International markets",
+      "Gold & precious metals",
       "Tariffs & trade",
       "AI & datacenters",
       "Inflation",
+      "Dividends & income",
+      "Crypto",
       "Commodities",
-      "International markets",
       "Valuations",
-      "Crypto"
+      "Fed policy",
+      "Taxes"
     ],
     "tone": "mixed",
-    "nameCount": 7
+    "nameCount": 9
   },
   "2025-12-26-3593f5f0": {
     "overview": "This is a 'Best of Caller Questions' compilation episode featuring a wide range of listener inquiries on bonds, retirement accounts, debt management, real estate co-ops, investing for children, value vs. growth stocks, and more. The hosts provide educational answers on portfolio construction, tax strategies, and market dynamics without making specific buy/sell calls on individual names.",
@@ -4501,18 +4500,18 @@
     "nameCount": 10
   },
   "2025-12-31-27075b8d": {
-    "overview": "Luke Guerrero hosts the final 2025 episode, reflecting on the year and discussing the Dogs of the Dow strategy for 2026. He fields caller questions on water infrastructure, international dividend ETFs, small-cap exposure, and precious metals. The show also covers why international stocks outperformed U.S. equities in 2025 and reviews cautious Fed minutes signaling fewer rate cuts ahead.",
+    "overview": "Luke Guerrero hosts the final InvestTalk episode of 2025, reflecting on the year and discussing the 'Dogs of the Dow' dividend strategy for 2026. He answers caller questions on water infrastructure, international dividend ETFs, small-cap ETFs, building materials, and drones. The show also covers the Fed minutes, precious metals volatility, and the outperformance of international stocks in 2025.",
     "themes": [
       "Dividends & income",
       "International markets",
       "Fed policy",
       "Interest rates",
       "Commodities",
-      "Gold & precious metals",
       "Defense & aerospace",
+      "Volatility & risk",
       "Valuations"
     ],
     "tone": "mixed",
-    "nameCount": 17
+    "nameCount": 19
   }
 }
