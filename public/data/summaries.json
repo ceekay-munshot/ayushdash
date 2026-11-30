@@ -2445,32 +2445,36 @@
     "nameCount": 15
   },
   "2026-08-22-1116333d": {
-    "overview": "Justin Klein hosts the August 22, 2026 episode, focusing on the upcoming Jackson Hole symposium's theme of financial innovation (stablecoins and tokenized money), gold's strong rally, and the Treasury buyback program. He fields caller questions on gold miners, steel producers, international ETFs, regional banks, IMAX, and Sonos, while discussing a century-long study on stock-picking and the benefits of taxable brokerage accounts.",
+    "overview": "Justin Klein hosts the August 22, 2026 episode, focusing on the week's market volatility—especially the sell-off in AI hardware names and the rally in gold and gold miners. He discusses the upcoming Jackson Hole symposium's theme of financial innovation (stablecoins and tokenized money) and its implications for banks and the Treasury market. Callers ask about gold-miner ETFs, steel producers, international equity funds, regional banks, and entertainment stocks.",
     "themes": [
       "Gold & precious metals",
       "Crypto",
+      "AI & datacenters",
+      "Semiconductors",
       "Banks & financials",
-      "Fed policy",
       "Commodities",
       "Valuations",
-      "International markets",
-      "Taxes"
+      "Taxes",
+      "International markets"
     ],
     "tone": "mixed",
-    "nameCount": 32
+    "nameCount": 33
   },
   "2026-08-25-27d51f25": {
-    "overview": "Monday, August 24, 2026 episode hosted by Justin Klein. The show opened with a market recap (S&P down 0.25%, Nasdaq down 0.75%) and covered the delayed Senate Clarity Act for crypto regulation, rising defaults in private credit/BDCs, and the struggles of legacy packaged-food brands. Callers asked about Robinhood, Joby Aviation, Rubrik, Cracker Barrel, Enersis, and Aon.",
+    "overview": "Monday, August 24, 2026 edition of InvestTalk. Host Justin Klein discusses the upcoming Nvidia earnings as a bellwether for AI and tech, Jackson Hole Fed commentary, and geopolitical tensions (Strait of Hormuz closure impacting energy and inflation). The main focus is on the Senate-delayed Clarity Act for digital asset regulation, plus a deep dive into private credit risk via BDC companies. Caller questions cover Robinhood, Joby Aviation, Cracker Barrel, Rubrik, Enersys, and Aon.",
     "themes": [
       "Crypto",
-      "Interest rates",
       "AI & datacenters",
-      "Consumer & retail",
-      "Volatility & risk",
-      "Energy & oil"
+      "Interest rates",
+      "Fed policy",
+      "Energy & oil",
+      "Inflation",
+      "Earnings",
+      "Valuations",
+      "Volatility & risk"
     ],
     "tone": "mixed",
-    "nameCount": 22
+    "nameCount": 21
   },
   "2026-08-28-64a96eb5": {
     "overview": "Host Luke Guerrero covers the August 27, 2026 market session, focusing on the weakening U.S. dollar at multi-month lows and its implications for purchasing power, inflation, and international assets. He also discusses rising electricity prices driven by data center demand, rare earth metal supply constraints ahead of China's November export control deadline, and answers caller questions on individual stocks including Danaher, Devon Energy, NICE, and Grab.",
@@ -2503,21 +2507,22 @@
     "nameCount": 21
   },
   "2026-09-07-ad44b1e4": {
-    "overview": "This Labor Day 2026 best-of compilation covers a wide range of caller questions on topics from forex trading and gold miners to 401(k) allocation, position sizing, ETF selection, and portfolio rebalancing. Hosts Justin Klein and Luke Guerrero emphasize the importance of rebalancing away from AI/tech winners into healthcare and other laggards, warn against forex trading for novices, and remain bullish on gold and materials due to macro tailwinds.",
+    "overview": "This Labor Day 2026 best-of compilation features a wide range of caller questions on topics from forex trading and gold miners to 401(k) allocation, position sizing, and sector rotation. Hosts Justin Klein and Luke Guerrero emphasize rebalancing away from overheated AI/tech names into healthcare and industrials, maintaining gold exposure for macro hedging, and avoiding forex speculation. They also cover mechanics of shorting vs. puts, stop-loss strategies, and the case for dividend reinvestment plans in a higher-rate environment.",
     "themes": [
       "Gold & precious metals",
-      "AI & datacenters",
       "Interest rates",
-      "Retirement & planning",
-      "Dividends & income",
+      "AI & datacenters",
       "Healthcare",
-      "Commodities",
+      "Semiconductors",
+      "Retirement & planning",
+      "Valuations",
+      "Dividends & income",
       "Energy & oil",
       "Defense & aerospace",
-      "Valuations"
+      "Commodities"
     ],
     "tone": "mixed",
-    "nameCount": 16
+    "nameCount": 15
   },
   "2026-09-15-a421afa1": {
     "overview": "Host Luke Guerrero returns from illness to discuss Tuesday's down market, driven by energy sector weakness, consumer concerns, and anticipation of the FOMC rate decision. The episode's main focus is gold's institutional comeback, with the world's largest asset managers rebuilding positions amid inflation and geopolitical concerns. Luke also covers property tax revolts across multiple states, bank consolidation trends, and answers caller questions on copper miners, homebuilders, cybersecurity, and ETFs.",
@@ -2611,12 +2616,11 @@
     "nameCount": 0
   },
   "2026-10-09-f43704ed": {
-    "overview": "This episode features an in-depth interview with Anthony Katz, founder of Hyperice, a sports recovery hardware company. The conversation covers innovation in the sports recovery space, the company's history and product philosophy, acquisitions (including Normatec), the challenges of global supply chains amid tariff uncertainty, and the limits of AI in human performance. The hosts and guest discuss what makes innovative leaders, the importance of imagination and collaboration, and the difficulties hardware companies face in the current trade environment.",
+    "overview": "This episode features an in-depth conversation with Anthony Katz, founder of Hyperice, a sports recovery hardware company. The discussion covers innovation in the sports recovery space, the company's history and product philosophy, acquisitions (including Normatec), the challenges of global supply chains amid tariff uncertainty, and the limits of AI in health and recovery. The hosts explore what makes an innovative leader, the importance of imagination and collaboration, and the difficulties of integrating acquisitions.",
     "themes": [
       "Tariffs & trade",
-      "International markets",
-      "Commodities",
       "AI & datacenters",
+      "International markets",
       "Valuations"
     ],
     "tone": "mixed",
@@ -2636,18 +2640,18 @@
     "nameCount": 22
   },
   "2026-10-26-dd808161": {
-    "overview": "October 26, 2026 episode covering the White House waiver on Russian diesel sanctions, AI productivity data showing limited impact outside the Mag 7, and earnings season concentration. Hosts answered caller questions on Petrobras, EQT, Toro, BWX Technologies, Palantir, and Modine Manufacturing, plus discussed backdoor Roth IRAs and stranded 401(k) accounts.",
+    "overview": "In this October 26, 2026 episode, hosts Justin Klein and Luke Guerrero discuss the recent US waiver on Russian sanctions allowing diesel imports, its muted impact on oil prices, and how it benefits India and global shipping. They also cover AI productivity data showing limited gains outside the Mag 7, earnings season concentration, and answer caller questions on PBR, EQT, backdoor Roth IRAs, BWXT, Palantir, Modine Manufacturing, and Toro Company.",
     "themes": [
       "Energy & oil",
       "AI & datacenters",
       "Earnings",
       "Retirement & planning",
-      "Commodities",
+      "Tariffs & trade",
       "International markets",
-      "Valuations"
+      "Commodities"
     ],
     "tone": "mixed",
-    "nameCount": 18
+    "nameCount": 17
   },
   "2026-10-27-0960aa00": {
     "overview": "Justin Klein discusses the October 27, 2026 market, focusing on the 10-year Treasury yield pulling back to 5% and whether investors should shift into bonds. He covers Q3 earnings season, noting 30% S&P profit growth driven heavily by just 10 companies (especially Nvidia and Micron). Caller questions include the Pacer Cash Cows ETF, QXO building supply, Schwab dividend ETF, and China Internet ETF. Klein also critiques crypto tokenization hype and discusses the equity risk premium as bonds become more attractive.",
@@ -2696,17 +2700,19 @@
     "nameCount": 21
   },
   "2026-11-18-54558bc8": {
-    "overview": "In the November 17, 2026 episode, host Luke Guerrero tackles the complexity of energy investing amid a war premium that keeps oil prices elevated despite fundamental supply surpluses. The show also covers semiconductor test equipment, farmland valuation diverging from farmer cash flows, state budget deficits, and several caller questions on individual stocks.",
+    "overview": "Host Luke Guerrero examines the tension between oil market fundamentals (a projected global surplus) and a persistent war premium driven by Middle East tensions. The episode also covers state budget deficits, farmland valuation divergence, and several caller questions on individual stocks including Teradyne, Schwab, SK Hynix, and Beam Global.",
     "themes": [
       "Energy & oil",
       "Semiconductors",
       "Interest rates",
       "Housing & REITs",
       "Volatility & risk",
-      "State & local fiscal health"
+      "Earnings",
+      "Valuations",
+      "International markets"
     ],
     "tone": "mixed",
-    "nameCount": 12
+    "nameCount": 15
   },
   "2025-07-03-d9174210": {
     "overview": "Justin Klein hosts the July 2, 2025 episode, covering weak ADP jobs data (−33k vs. +115k expected), caller questions on NextStar Media, Truist Financial, Palo Alto Networks, Cloudflare, MP Materials, and Equinix, and a deep dive into the hidden risks of passive investing's market dominance. Klein argues that cap-weighted passive flows (now 53% of equity inflows) distort price discovery, inflate mega-cap valuations, and reduce diversification, advocating for equally weighted indices instead.",
