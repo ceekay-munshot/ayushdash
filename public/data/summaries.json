@@ -2716,18 +2716,21 @@
     "nameCount": 12
   },
   "2025-07-03-d9174210": {
-    "overview": "Justin Klein hosts the July 2, 2025 episode, covering weak ADP jobs data (−33k vs. +115k expected), the hidden risks of passive investing's market dominance, and several caller questions on individual stocks. The show emphasizes how cap-weighted passive funds distort price discovery and concentrate capital in mega-cap names, while also previewing key economic data due July 3 (ISM services, non-farm payrolls).",
+    "overview": "Justin Klein hosts the July 2, 2025 episode, covering weak ADP jobs data (−33k vs. +115k expected), caller questions on NextStar Media, Truist Financial, Palo Alto Networks, Cloudflare, MP Materials, and Equinix, and a deep dive into the hidden risks of passive investing's market dominance. Klein argues that cap-weighted passive flows (now 53% of equity inflows) distort price discovery, inflate mega-cap valuations, and reduce diversification, advocating for equally weighted indices instead.",
     "themes": [
+      "AI & datacenters",
       "Jobs & economy",
       "Valuations",
-      "Retirement & planning",
-      "AI & datacenters"
+      "Dividends & income",
+      "Energy & oil",
+      "Commodities",
+      "Passive investing risks"
     ],
     "tone": "mixed",
     "nameCount": 11
   },
   "2025-07-04-a966fc18": {
-    "overview": "Justin Klein hosts a July 3, 2025 episode focused on the U.S. dollar's worst start in 50 years (down ~11% in H1 2025) and its implications for investors. He reviews mixed economic data—headline jobs beat expectations but underlying indicators (ADP, ISM services employment) show weakness—and discusses UBS survey findings on central bank concerns about Fed independence and U.S. rule of law. Callers ask about Innovative Industrial Properties (IIPR), Murphy USA (MUSA), Flowers Foods (FLO), Steel Dynamics (STLD), and closed-end funds.",
+    "overview": "Justin Klein hosts the July 3, 2025 episode, focusing on the U.S. dollar's worst start in 50 years (down ~11% in H1 2025) and its implications for investors. He reviews mixed economic data—headline jobs beat expectations but underlying indicators (ISM services employment, ADP) show weakness—and discusses UBS survey findings on central bank concerns about Fed independence and U.S. rule of law. Callers ask about Innovative Industrial Properties (IIPR), Murphy USA (MUSA), Flowers Foods (FLO), Steel Dynamics (STLD), and closed-end funds.",
     "themes": [
       "Interest rates",
       "Inflation",
@@ -2740,23 +2743,23 @@
       "Commodities"
     ],
     "tone": "mixed",
-    "nameCount": 10
+    "nameCount": 14
   },
   "2025-07-08-547edfb7": {
-    "overview": "Luke Guerrero hosts Monday's episode, covering tariff impacts on housing, new tariffs on Japan and South Korea, and a range of caller questions on mining, REITs, closed-end funds, and payment stocks. The market closed lower with the S&P and Nasdaq retreating from record highs. Luke emphasizes the ripple effects of 50% steel/aluminum tariffs on home prices and construction costs, and discusses the administration's expanding tariff announcements.",
+    "overview": "Luke Guerrero hosts Monday's show, covering new tariffs on steel, aluminum, and goods from Japan and South Korea, and their impact on housing costs. He answers caller questions on copper miner Freeport-McMoRan, REIT ETF REZ, closed-end fund premiums, CloudFlare's AI monetization tools, and PayPal. The episode emphasizes rising construction costs, first-time homebuyer challenges, and geopolitical trade tensions.",
     "themes": [
       "Tariffs & trade",
       "Housing & REITs",
       "Commodities",
-      "Dividends & income",
+      "AI & datacenters",
       "Valuations",
       "International markets"
     ],
     "tone": "mixed",
-    "nameCount": 17
+    "nameCount": 22
   },
   "2025-07-09-7e64028a": {
-    "overview": "Justin Klein hosts the July 8, 2025 episode, focusing on the 'big, beautiful bill' and its limited tax relief for Social Security recipients, industrial companies pivoting to AI data centers, and skepticism around Trump's tariff deadlines. Callers ask about WMS, direct indexing, a Bitcoin-proxy stock, and junior gold miner PPTA.",
+    "overview": "Justin Klein hosts the July 8, 2025 episode, focusing on the 'big, beautiful bill' and its limited tax relief for Social Security recipients, industrial companies pivoting to AI data centers, and skepticism around Trump's tariff deadlines. Callers ask about WMS (Advanced Drainage Systems), direct indexing strategies, a Bitcoin-proxy Japanese OTC stock, and junior gold miner PPTA.",
     "themes": [
       "Taxes",
       "AI & datacenters",

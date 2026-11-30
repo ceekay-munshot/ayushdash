@@ -335321,54 +335321,9 @@
     "mentionType": "market_recap",
     "decision": "neutral",
     "confidence": 0.5,
-    "reasoning": "Mentioned only as part of the daily market heat map: 'same with Morgan Stanley.' No opinion given.",
+    "reasoning": "Mentioned as down in the banks recap. No opinion.",
     "quote": "same with Morgan Stanley",
-    "context": "Market recap of the day's movers.",
-    "perf": {
-      "benchmark": "^GSPC",
-      "symbol": "MS",
-      "priceAtMention": 136.6253,
-      "priceDate": "2025-07-09",
-      "p3m": {
-        "date": "2025-10-08",
-        "targetDate": "2025-10-08",
-        "price": 151.2785,
-        "return": 10.73,
-        "benchReturn": 7.83,
-        "alpha": 2.9,
-        "status": "complete"
-      },
-      "p6m": {
-        "date": "2026-01-08",
-        "targetDate": "2026-01-08",
-        "price": 180.5859,
-        "return": 32.18,
-        "benchReturn": 10.51,
-        "alpha": 21.67,
-        "status": "complete"
-      },
-      "p9m": {
-        "date": "2026-04-09",
-        "targetDate": "2026-04-09",
-        "price": 175.1709,
-        "return": 28.21,
-        "benchReturn": 8.96,
-        "alpha": 19.25,
-        "status": "complete"
-      },
-      "p12m": {
-        "date": "2026-07-09",
-        "targetDate": "2026-07-09",
-        "price": 219.5768,
-        "return": 60.71,
-        "benchReturn": 20.44,
-        "alpha": 40.27,
-        "status": "complete"
-      }
-    },
-    "resolved": true,
-    "sector": "Financials",
-    "industry": "Capital Markets"
+    "context": "Daily market recap."
   },
   {
     "nameId": "2025-07-09-7e64028a-n8",
@@ -335380,54 +335335,9 @@
     "mentionType": "market_recap",
     "decision": "neutral",
     "confidence": 0.5,
-    "reasoning": "Mentioned only as part of the daily market heat map: 'Goldman Sachs… same with Morgan Stanley.' No opinion given.",
+    "reasoning": "Mentioned as down in the banks recap. No opinion.",
     "quote": "same with Goldman Sachs",
-    "context": "Market recap of the day's movers.",
-    "perf": {
-      "benchmark": "^GSPC",
-      "symbol": "GS",
-      "priceAtMention": 679.4868,
-      "priceDate": "2025-07-09",
-      "p3m": {
-        "date": "2025-10-08",
-        "targetDate": "2025-10-08",
-        "price": 761.5319,
-        "return": 12.07,
-        "benchReturn": 7.83,
-        "alpha": 4.24,
-        "status": "complete"
-      },
-      "p6m": {
-        "date": "2026-01-08",
-        "targetDate": "2026-01-08",
-        "price": 921.3431,
-        "return": 35.59,
-        "benchReturn": 10.51,
-        "alpha": 25.08,
-        "status": "complete"
-      },
-      "p9m": {
-        "date": "2026-04-09",
-        "targetDate": "2026-04-09",
-        "price": 895.3694,
-        "return": 31.77,
-        "benchReturn": 8.96,
-        "alpha": 22.81,
-        "status": "complete"
-      },
-      "p12m": {
-        "date": "2026-07-09",
-        "targetDate": "2026-07-09",
-        "price": 1050.8235,
-        "return": 54.65,
-        "benchReturn": 20.44,
-        "alpha": 34.21,
-        "status": "complete"
-      }
-    },
-    "resolved": true,
-    "sector": "Financials",
-    "industry": "Capital Markets"
+    "context": "Daily market recap."
   },
   {
     "nameId": "2025-07-09-7e64028a-n7",
@@ -335439,54 +335349,9 @@
     "mentionType": "market_recap",
     "decision": "neutral",
     "confidence": 0.5,
-    "reasoning": "Mentioned only as part of the daily market heat map: 'American Express, down nearly two.' No opinion given.",
+    "reasoning": "Mentioned as down nearly 2% in the banks/financials recap. No opinion.",
     "quote": "American Express, down nearly two",
-    "context": "Market recap of the day's movers.",
-    "perf": {
-      "benchmark": "^GSPC",
-      "symbol": "AXP",
-      "priceAtMention": 313.0232,
-      "priceDate": "2025-07-09",
-      "p3m": {
-        "date": "2025-10-08",
-        "targetDate": "2025-10-08",
-        "price": 319.4051,
-        "return": 2.04,
-        "benchReturn": 7.83,
-        "alpha": -5.79,
-        "status": "complete"
-      },
-      "p6m": {
-        "date": "2026-01-08",
-        "targetDate": "2026-01-08",
-        "price": 379.5569,
-        "return": 21.26,
-        "benchReturn": 10.51,
-        "alpha": 10.75,
-        "status": "complete"
-      },
-      "p9m": {
-        "date": "2026-04-09",
-        "targetDate": "2026-04-09",
-        "price": 315.9254,
-        "return": 0.93,
-        "benchReturn": 8.96,
-        "alpha": -8.03,
-        "status": "complete"
-      },
-      "p12m": {
-        "date": "2026-07-09",
-        "targetDate": "2026-07-09",
-        "price": 345.6509,
-        "return": 10.42,
-        "benchReturn": 20.44,
-        "alpha": -10.02,
-        "status": "complete"
-      }
-    },
-    "resolved": true,
-    "sector": "Financials",
-    "industry": "Credit Services"
+    "context": "Daily market recap."
   },
   {
     "nameId": "2025-07-09-7e64028a-n6",
@@ -335498,54 +335363,9 @@
     "mentionType": "market_recap",
     "decision": "neutral",
     "confidence": 0.5,
-    "reasoning": "Mentioned only as part of the daily market heat map: 'Bank of America, down over three.' No opinion given.",
+    "reasoning": "Mentioned as down over 3% in the banks sector recap. No opinion.",
     "quote": "Bank of America, down over three",
-    "context": "Market recap of the day's movers.",
-    "perf": {
-      "benchmark": "^GSPC",
-      "symbol": "BAC",
-      "priceAtMention": 45.6087,
-      "priceDate": "2025-07-09",
-      "p3m": {
-        "date": "2025-10-08",
-        "targetDate": "2025-10-08",
-        "price": 48.7998,
-        "return": 7,
-        "benchReturn": 7.83,
-        "alpha": -0.83,
-        "status": "complete"
-      },
-      "p6m": {
-        "date": "2026-01-08",
-        "targetDate": "2026-01-08",
-        "price": 55.2933,
-        "return": 21.23,
-        "benchReturn": 10.51,
-        "alpha": 10.72,
-        "status": "complete"
-      },
-      "p9m": {
-        "date": "2026-04-09",
-        "targetDate": "2026-04-09",
-        "price": 52.1714,
-        "return": 14.39,
-        "benchReturn": 8.96,
-        "alpha": 5.43,
-        "status": "complete"
-      },
-      "p12m": {
-        "date": "2026-07-09",
-        "targetDate": "2026-07-09",
-        "price": 58.9492,
-        "return": 29.25,
-        "benchReturn": 20.44,
-        "alpha": 8.81,
-        "status": "complete"
-      }
-    },
-    "resolved": true,
-    "sector": "Financials",
-    "industry": "Banks—Diversified"
+    "context": "Daily market recap."
   },
   {
     "nameId": "2025-07-09-7e64028a-n5",
@@ -335557,54 +335377,9 @@
     "mentionType": "market_recap",
     "decision": "neutral",
     "confidence": 0.5,
-    "reasoning": "Mentioned only as part of the daily market heat map: 'JP Morgan, down over three.' No opinion given.",
+    "reasoning": "Mentioned as down over 3% in the banks sector recap. No opinion.",
     "quote": "JP Morgan, down over three",
-    "context": "Market recap of the day's movers.",
-    "perf": {
-      "benchmark": "^GSPC",
-      "symbol": "JPM",
-      "priceAtMention": 276.4653,
-      "priceDate": "2025-07-09",
-      "p3m": {
-        "date": "2025-10-08",
-        "targetDate": "2025-10-08",
-        "price": 298.2851,
-        "return": 7.89,
-        "benchReturn": 7.83,
-        "alpha": 0.06,
-        "status": "complete"
-      },
-      "p6m": {
-        "date": "2026-01-08",
-        "targetDate": "2026-01-08",
-        "price": 325.0179,
-        "return": 17.56,
-        "benchReturn": 10.51,
-        "alpha": 7.05,
-        "status": "complete"
-      },
-      "p9m": {
-        "date": "2026-04-09",
-        "targetDate": "2026-04-09",
-        "price": 307.4046,
-        "return": 11.19,
-        "benchReturn": 8.96,
-        "alpha": 2.23,
-        "status": "complete"
-      },
-      "p12m": {
-        "date": "2026-07-09",
-        "targetDate": "2026-07-09",
-        "price": 333.8047,
-        "return": 20.74,
-        "benchReturn": 20.44,
-        "alpha": 0.3,
-        "status": "complete"
-      }
-    },
-    "resolved": true,
-    "sector": "Financials",
-    "industry": "Banks—Diversified"
+    "context": "Daily market recap."
   },
   {
     "nameId": "2025-07-09-7e64028a-n4",
@@ -335616,54 +335391,9 @@
     "mentionType": "market_recap",
     "decision": "neutral",
     "confidence": 0.5,
-    "reasoning": "Mentioned only as part of the daily market heat map: 'Proctor and Gamble down one and a half percent.' No opinion given.",
-    "quote": "Proctor and Gamble down one and a half percent",
-    "context": "Market recap of the day's movers.",
-    "perf": {
-      "benchmark": "^GSPC",
-      "symbol": "PG",
-      "priceAtMention": 150.9813,
-      "priceDate": "2025-07-09",
-      "p3m": {
-        "date": "2025-10-08",
-        "targetDate": "2025-10-08",
-        "price": 145.4226,
-        "return": -3.68,
-        "benchReturn": 7.83,
-        "alpha": -11.51,
-        "status": "complete"
-      },
-      "p6m": {
-        "date": "2026-01-08",
-        "targetDate": "2026-01-08",
-        "price": 137.5379,
-        "return": -8.9,
-        "benchReturn": 10.51,
-        "alpha": -19.41,
-        "status": "complete"
-      },
-      "p9m": {
-        "date": "2026-04-09",
-        "targetDate": "2026-04-09",
-        "price": 143.5351,
-        "return": -4.93,
-        "benchReturn": 8.96,
-        "alpha": -13.89,
-        "status": "complete"
-      },
-      "p12m": {
-        "date": "2026-07-09",
-        "targetDate": "2026-07-09",
-        "price": 144.8033,
-        "return": -4.09,
-        "benchReturn": 20.44,
-        "alpha": -24.53,
-        "status": "complete"
-      }
-    },
-    "resolved": true,
-    "sector": "Consumer Staples",
-    "industry": "Household & Personal Products"
+    "reasoning": "Mentioned as down 1.5% in the non-durables sector recap. No opinion.",
+    "quote": "Proctor and Gamble down one and a half percent.",
+    "context": "Daily market recap."
   },
   {
     "nameId": "2025-07-09-7e64028a-n3",
@@ -335675,57 +335405,26 @@
     "mentionType": "market_recap",
     "decision": "neutral",
     "confidence": 0.5,
-    "reasoning": "Mentioned only as part of the daily market heat map: 'Walmart down over two percent today.' No opinion given.",
-    "quote": "Walmart down over two percent today",
-    "context": "Market recap of the day's movers.",
-    "perf": {
-      "benchmark": "^GSPC",
-      "symbol": "WMT",
-      "priceAtMention": 95.778,
-      "priceDate": "2025-07-09",
-      "p3m": {
-        "date": "2025-10-08",
-        "targetDate": "2025-10-08",
-        "price": 102.0409,
-        "return": 6.54,
-        "benchReturn": 7.83,
-        "alpha": -1.29,
-        "status": "complete"
-      },
-      "p6m": {
-        "date": "2026-01-08",
-        "targetDate": "2026-01-08",
-        "price": 112.3545,
-        "return": 17.31,
-        "benchReturn": 10.51,
-        "alpha": 6.8,
-        "status": "complete"
-      },
-      "p9m": {
-        "date": "2026-04-09",
-        "targetDate": "2026-04-09",
-        "price": 128.5762,
-        "return": 34.24,
-        "benchReturn": 8.96,
-        "alpha": 25.28,
-        "status": "complete"
-      },
-      "p12m": {
-        "date": "2026-07-09",
-        "targetDate": "2026-07-09",
-        "price": 111.942,
-        "return": 16.88,
-        "benchReturn": 20.44,
-        "alpha": -3.56,
-        "status": "complete"
-      }
-    },
-    "resolved": true,
-    "sector": "Consumer Staples",
-    "industry": "Discount Stores"
+    "reasoning": "Mentioned as down over 2% in the daily recap; consumer names struggled. No opinion.",
+    "quote": "Walmart down over two percent today, so the consumer name certainly struggled.",
+    "context": "Daily market recap."
   },
   {
     "nameId": "2025-07-09-7e64028a-n26",
+    "episodeId": "2025-07-09-7e64028a",
+    "date": "2025-07-09",
+    "ticker": "IWM",
+    "company": "Russell 2000 ETF (small caps)",
+    "assetType": "etf",
+    "mentionType": "market_recap",
+    "decision": "neutral",
+    "confidence": 0.5,
+    "reasoning": "Mentioned in the market recap: 'small caps did much, much better today, mainly small cap value because oil names were higher.' No opinion, just a price-move observation.",
+    "quote": "small caps did much, much better today, mainly small cap value because oil names were higher.",
+    "context": "Daily market recap."
+  },
+  {
+    "nameId": "2025-07-09-7e64028a-n25",
     "episodeId": "2025-07-09-7e64028a",
     "date": "2025-07-09",
     "ticker": "QQQ",
@@ -335734,57 +335433,12 @@
     "mentionType": "market_recap",
     "decision": "neutral",
     "confidence": 0.5,
-    "reasoning": "Mentioned only as part of the daily market recap: 'You had the Nasdaq up six points, three tens of one percent.' No opinion given.",
-    "quote": "You had the Nasdaq up six points, three tens of one percent",
-    "context": "Market recap of the day's index moves.",
-    "perf": {
-      "benchmark": "^GSPC",
-      "symbol": "QQQ",
-      "priceAtMention": 553.0076,
-      "priceDate": "2025-07-09",
-      "p3m": {
-        "date": "2025-10-08",
-        "targetDate": "2025-10-08",
-        "price": 608.5806,
-        "return": 10.05,
-        "benchReturn": 7.83,
-        "alpha": 2.22,
-        "status": "complete"
-      },
-      "p6m": {
-        "date": "2026-01-08",
-        "targetDate": "2026-01-08",
-        "price": 618.364,
-        "return": 11.82,
-        "benchReturn": 10.51,
-        "alpha": 1.31,
-        "status": "complete"
-      },
-      "p9m": {
-        "date": "2026-04-09",
-        "targetDate": "2026-04-09",
-        "price": 608.8857,
-        "return": 10.1,
-        "benchReturn": 8.96,
-        "alpha": 1.14,
-        "status": "complete"
-      },
-      "p12m": {
-        "date": "2026-07-09",
-        "targetDate": "2026-07-09",
-        "price": 722.5272,
-        "return": 30.65,
-        "benchReturn": 20.44,
-        "alpha": 10.21,
-        "status": "complete"
-      }
-    },
-    "resolved": true,
-    "sector": "ETF",
-    "industry": null
+    "reasoning": "Mentioned in the market recap: 'the Nasdaq up six points, three tens of one percent.' No opinion.",
+    "quote": "the Nasdaq up six points, three tens of one percent.",
+    "context": "Daily market recap."
   },
   {
-    "nameId": "2025-07-09-7e64028a-n25",
+    "nameId": "2025-07-09-7e64028a-n24",
     "episodeId": "2025-07-09-7e64028a",
     "date": "2025-07-09",
     "ticker": "DIA",
@@ -335793,57 +335447,12 @@
     "mentionType": "market_recap",
     "decision": "neutral",
     "confidence": 0.5,
-    "reasoning": "Mentioned only as part of the daily market recap: 'the Dow was down about three quarters of one percent, a hundred and sixty five points.' No opinion given.",
-    "quote": "the Dow was down about three quarters of one percent, a hundred and sixty five points",
-    "context": "Market recap of the day's index moves.",
-    "perf": {
-      "benchmark": "^GSPC",
-      "symbol": "DIA",
-      "priceAtMention": 435.7915,
-      "priceDate": "2025-07-09",
-      "p3m": {
-        "date": "2025-10-08",
-        "targetDate": "2025-10-08",
-        "price": 458.6819,
-        "return": 5.25,
-        "benchReturn": 7.83,
-        "alpha": -2.58,
-        "status": "complete"
-      },
-      "p6m": {
-        "date": "2026-01-08",
-        "targetDate": "2026-01-08",
-        "price": 486.5535,
-        "return": 11.65,
-        "benchReturn": 10.51,
-        "alpha": 1.14,
-        "status": "complete"
-      },
-      "p9m": {
-        "date": "2026-04-09",
-        "targetDate": "2026-04-09",
-        "price": 477.8463,
-        "return": 9.65,
-        "benchReturn": 8.96,
-        "alpha": 0.69,
-        "status": "complete"
-      },
-      "p12m": {
-        "date": "2026-07-09",
-        "targetDate": "2026-07-09",
-        "price": 521.7076,
-        "return": 19.71,
-        "benchReturn": 20.44,
-        "alpha": -0.73,
-        "status": "complete"
-      }
-    },
-    "resolved": true,
-    "sector": "ETF",
-    "industry": null
+    "reasoning": "Mentioned in the market recap: 'the Dow was down about three quarters of one percent, a hundred and sixty five points.' No opinion.",
+    "quote": "the Dow was down about three quarters of one percent, a hundred and sixty five points.",
+    "context": "Daily market recap."
   },
   {
-    "nameId": "2025-07-09-7e64028a-n24",
+    "nameId": "2025-07-09-7e64028a-n23",
     "episodeId": "2025-07-09-7e64028a",
     "date": "2025-07-09",
     "ticker": "SPY",
@@ -335852,57 +335461,12 @@
     "mentionType": "market_recap",
     "decision": "neutral",
     "confidence": 0.5,
-    "reasoning": "Mentioned only as part of the daily market recap: 'As if you owe a hundred was down four points, down seven basis points.' No opinion given.",
+    "reasoning": "Mentioned in the market recap: 'As if you owe a hundred was down four points, down seven basis points.' (S&P 500 index, proxied by SPY). No opinion.",
     "quote": "As if you owe a hundred was down four points, down seven basis points",
-    "context": "Market recap of the day's index moves.",
-    "perf": {
-      "benchmark": "^GSPC",
-      "symbol": "SPY",
-      "priceAtMention": 615.6921,
-      "priceDate": "2025-07-09",
-      "p3m": {
-        "date": "2025-10-08",
-        "targetDate": "2025-10-08",
-        "price": 665.9255,
-        "return": 8.16,
-        "benchReturn": 7.83,
-        "alpha": 0.33,
-        "status": "complete"
-      },
-      "p6m": {
-        "date": "2026-01-08",
-        "targetDate": "2026-01-08",
-        "price": 684.1662,
-        "return": 11.12,
-        "benchReturn": 10.51,
-        "alpha": 0.61,
-        "status": "complete"
-      },
-      "p9m": {
-        "date": "2026-04-09",
-        "targetDate": "2026-04-09",
-        "price": 676.483,
-        "return": 9.87,
-        "benchReturn": 8.96,
-        "alpha": 0.91,
-        "status": "complete"
-      },
-      "p12m": {
-        "date": "2026-07-09",
-        "targetDate": "2026-07-09",
-        "price": 749.848,
-        "return": 21.79,
-        "benchReturn": 20.44,
-        "alpha": 1.35,
-        "status": "complete"
-      }
-    },
-    "resolved": true,
-    "sector": "ETF",
-    "industry": null
+    "context": "Daily market recap."
   },
   {
-    "nameId": "2025-07-09-7e64028a-n23",
+    "nameId": "2025-07-09-7e64028a-n22",
     "episodeId": "2025-07-09-7e64028a",
     "date": "2025-07-09",
     "ticker": "PPTA",
@@ -335911,134 +335475,12 @@
     "mentionType": "caller_question",
     "decision": "avoid",
     "confidence": 0.8,
-    "reasoning": "Caller Nina asked about PPTA, a junior gold miner. Justin explains it has no revenue, produces losses, and is 'a very levered way… of betting on the upside of golden silver… on the extreme risk spectrum.' He says: 'It's not the way we play it. We either own companies that produce profits that have actual revenue… it's not the way that we play the gold and silver.' He acknowledges it could rally further if gold/silver rise, but frames it as 'extreme risk.'",
-    "quote": "it's not the way that we play the gold and silver… This is, like I said, on the extreme risk spectrum… It's not the way we play it. We either own companies that produce profits that have actual revenue.",
-    "context": "Caller asked about adding PPTA to her portfolio.",
-    "perf": {
-      "benchmark": "^GSPC",
-      "symbol": "PPTA",
-      "priceAtMention": 13.06,
-      "priceDate": "2025-07-09",
-      "p3m": {
-        "date": "2025-10-08",
-        "targetDate": "2025-10-08",
-        "price": 24.34,
-        "return": 86.37,
-        "benchReturn": 7.83,
-        "alpha": 78.54,
-        "status": "complete"
-      },
-      "p6m": {
-        "date": "2026-01-08",
-        "targetDate": "2026-01-08",
-        "price": 29.42,
-        "return": 125.27,
-        "benchReturn": 10.51,
-        "alpha": 114.76,
-        "status": "complete"
-      },
-      "p9m": {
-        "date": "2026-04-09",
-        "targetDate": "2026-04-09",
-        "price": 30.13,
-        "return": 130.7,
-        "benchReturn": 8.96,
-        "alpha": 121.74,
-        "status": "complete"
-      },
-      "p12m": {
-        "date": "2026-07-09",
-        "targetDate": "2026-07-09",
-        "price": 19.8,
-        "return": 51.61,
-        "benchReturn": 20.44,
-        "alpha": 31.17,
-        "status": "complete"
-      }
-    },
-    "resolved": true,
-    "sector": "Materials",
-    "industry": "Other Precious Metals & Mining"
-  },
-  {
-    "nameId": "2025-07-09-7e64028a-n22",
-    "episodeId": "2025-07-09-7e64028a",
-    "date": "2025-07-09",
-    "ticker": "MSTR",
-    "company": "MicroStrategy",
-    "assetType": "stock",
-    "mentionType": "market_recap",
-    "decision": "neutral",
-    "confidence": 0.5,
-    "reasoning": "Mentioned only as the original Bitcoin-proxy company that MTPL is trying to copy. Justin notes MSTR trades at 'reaches valuations' (premium to Bitcoin holdings). No explicit buy/sell opinion.",
-    "quote": "micro strategy is trading and it reaches valuations compared to it's actual Bitcoin holdings",
-    "context": "Discussion of Bitcoin-proxy stocks.",
-    "perf": {
-      "benchmark": "^GSPC",
-      "symbol": "MSTR",
-      "priceAtMention": 415.41,
-      "priceDate": "2025-07-09",
-      "p3m": {
-        "date": "2025-10-08",
-        "targetDate": "2025-10-08",
-        "price": 330.8,
-        "return": -20.37,
-        "benchReturn": 7.83,
-        "alpha": -28.2,
-        "status": "complete"
-      },
-      "p6m": {
-        "date": "2026-01-08",
-        "targetDate": "2026-01-08",
-        "price": 166.97,
-        "return": -59.81,
-        "benchReturn": 10.51,
-        "alpha": -70.32,
-        "status": "complete"
-      },
-      "p9m": {
-        "date": "2026-04-09",
-        "targetDate": "2026-04-09",
-        "price": 128.86,
-        "return": -68.98,
-        "benchReturn": 8.96,
-        "alpha": -77.94,
-        "status": "complete"
-      },
-      "p12m": {
-        "date": "2026-07-09",
-        "targetDate": "2026-07-09",
-        "price": 93.89,
-        "return": -77.4,
-        "benchReturn": 20.44,
-        "alpha": -97.84,
-        "status": "complete"
-      }
-    },
-    "resolved": true,
-    "sector": "Technology",
-    "industry": "Software—Application"
+    "reasoning": "Caller Nina asked about PPTA, a junior gold miner. Justin notes it has no revenue, produces losses, and is 'a very levered way… a levered bet on gold and silver, but also with the risk that their minds may not eventually produce.' He says it's 'on the extreme risk spectrum… it's very, very high risk. It's not the way we play it. We either own companies that produce profits that have actual revenue.' He acknowledges it could rally further if gold/silver rise or be acquired, but concludes 'it's not the way that we play the gold and silver.' This is a clear avoid for his investment approach, though he doesn't outright say 'sell'—he frames it as too risky for his style. Given the strong warnings and 'not the way we play it,' this is an avoid.",
+    "quote": "it's very, very high risk. It's not the way we play it. We either own companies that produce profits that have actual revenue… This is, like I said, on the extreme risk spectrum.",
+    "context": "Caller asked about adding PPTA to her portfolio."
   },
   {
     "nameId": "2025-07-09-7e64028a-n21",
-    "episodeId": "2025-07-09-7e64028a",
-    "date": "2025-07-09",
-    "ticker": "MTPL",
-    "company": "Metaplanet (Bitcoin proxy)",
-    "assetType": "stock",
-    "mentionType": "caller_question",
-    "decision": "neutral",
-    "confidence": 0.65,
-    "reasoning": "Caller Duncan asked about MTPL, an OTC Japanese company copying MicroStrategy's Bitcoin strategy. Justin says it's 'just a levered bet on Bitcoin' and warns that in a downturn these levered positions 'will be wiped out… worth nothing.' He says as a short-term trade it's 'okay' because Bitcoin technicals are fine, but warns liquidity will tighten in H2 2025 and 2026, limiting upside. He suggests MTPL may be cheaper than MSTR but is still very high risk. Overall, a cautious, mixed view—okay for a trade, not for buy-and-hold.",
-    "quote": "as a trade, I think in the short term, it's okay, because the technicals are fine on Bitcoin, but it's kind of long in the tooth… when that turn happens… they will be wiped out They will be liquidated and you will be worth nothing.",
-    "context": "Caller asked about MTPL as a Bitcoin proxy trade.",
-    "resolved": false,
-    "perf": null,
-    "sector": null,
-    "industry": null
-  },
-  {
-    "nameId": "2025-07-09-7e64028a-n20",
     "episodeId": "2025-07-09-7e64028a",
     "date": "2025-07-09",
     "ticker": "MSFT",
@@ -336047,54 +335489,23 @@
     "mentionType": "market_recap",
     "decision": "neutral",
     "confidence": 0.5,
-    "reasoning": "Mentioned only as one of the 'hyperscalers' (Amazon, Alphabet, Meta, Microsoft) driving AI data-center investment. No opinion given.",
+    "reasoning": "Mentioned as one of the 'hyperscalers' driving AI data-center investment. Also mentioned in passing analogy ('similar to a Microsoft Azure, you'd be a levered bet on Bitcoin'—likely a slip; he meant MicroStrategy). Illustrative references, no opinion.",
+    "quote": "The Amazon's, Alphabet's, Meta's and Microsoft's.",
+    "context": "Data-center theme discussion."
+  },
+  {
+    "nameId": "2025-07-09-7e64028a-n20",
+    "episodeId": "2025-07-09-7e64028a",
+    "date": "2025-07-09",
+    "ticker": "META",
+    "company": "Meta Platforms",
+    "assetType": "stock",
+    "mentionType": "market_recap",
+    "decision": "neutral",
+    "confidence": 0.5,
+    "reasoning": "Mentioned as one of the 'hyperscalers' (Amazon, Alphabet, Meta, Microsoft) driving AI data-center investment. Illustrative reference, no opinion.",
     "quote": "The Amazon's, Alphabet's, Meta's and Microsoft's. They're the main drivers of the investments in AI capacity.",
-    "context": "Discussion of AI data-center buildout.",
-    "perf": {
-      "benchmark": "^GSPC",
-      "symbol": "MSFT",
-      "priceAtMention": 497.6202,
-      "priceDate": "2025-07-09",
-      "p3m": {
-        "date": "2025-10-08",
-        "targetDate": "2025-10-08",
-        "price": 519.5632,
-        "return": 4.41,
-        "benchReturn": 7.83,
-        "alpha": -3.42,
-        "status": "complete"
-      },
-      "p6m": {
-        "date": "2026-01-08",
-        "targetDate": "2026-01-08",
-        "price": 474.1799,
-        "return": -4.71,
-        "benchReturn": 10.51,
-        "alpha": -15.22,
-        "status": "complete"
-      },
-      "p9m": {
-        "date": "2026-04-09",
-        "targetDate": "2026-04-09",
-        "price": 370.8479,
-        "return": -25.48,
-        "benchReturn": 8.96,
-        "alpha": -34.44,
-        "status": "complete"
-      },
-      "p12m": {
-        "date": "2026-07-09",
-        "targetDate": "2026-07-09",
-        "price": 382.8981,
-        "return": -23.05,
-        "benchReturn": 20.44,
-        "alpha": -43.49,
-        "status": "complete"
-      }
-    },
-    "resolved": true,
-    "sector": "Technology",
-    "industry": "Software—Infrastructure"
+    "context": "Data-center theme discussion."
   },
   {
     "nameId": "2025-07-09-7e64028a-n2",
@@ -336106,293 +335517,12 @@
     "mentionType": "market_recap",
     "decision": "neutral",
     "confidence": 0.5,
-    "reasoning": "Mentioned only as part of the daily market heat map: 'Amazon down nearly two.' No opinion given.",
+    "reasoning": "Mentioned in the market recap as down nearly 2% on the day. Also cited as one of the 'hyperscalers' (Amazon, Alphabet, Meta, Microsoft) driving AI data-center investment—an illustrative reference, not a buy/sell call.",
     "quote": "Amazon down nearly two",
-    "context": "Market recap of the day's movers.",
-    "perf": {
-      "benchmark": "^GSPC",
-      "symbol": "AMZN",
-      "priceAtMention": 222.54,
-      "priceDate": "2025-07-09",
-      "p3m": {
-        "date": "2025-10-08",
-        "targetDate": "2025-10-08",
-        "price": 225.22,
-        "return": 1.2,
-        "benchReturn": 7.83,
-        "alpha": -6.63,
-        "status": "complete"
-      },
-      "p6m": {
-        "date": "2026-01-08",
-        "targetDate": "2026-01-08",
-        "price": 246.29,
-        "return": 10.67,
-        "benchReturn": 10.51,
-        "alpha": 0.16,
-        "status": "complete"
-      },
-      "p9m": {
-        "date": "2026-04-09",
-        "targetDate": "2026-04-09",
-        "price": 233.65,
-        "return": 4.99,
-        "benchReturn": 8.96,
-        "alpha": -3.97,
-        "status": "complete"
-      },
-      "p12m": {
-        "date": "2026-07-09",
-        "targetDate": "2026-07-09",
-        "price": 247.04,
-        "return": 11.01,
-        "benchReturn": 20.44,
-        "alpha": -9.43,
-        "status": "complete"
-      }
-    },
-    "resolved": true,
-    "sector": "Consumer Discretionary",
-    "industry": "Internet Retail"
+    "context": "Market recap and data-center theme illustration."
   },
   {
     "nameId": "2025-07-09-7e64028a-n19",
-    "episodeId": "2025-07-09-7e64028a",
-    "date": "2025-07-09",
-    "ticker": "META",
-    "company": "Meta Platforms",
-    "assetType": "stock",
-    "mentionType": "market_recap",
-    "decision": "neutral",
-    "confidence": 0.5,
-    "reasoning": "Mentioned only as one of the 'hyperscalers' (Amazon, Alphabet, Meta, Microsoft) driving AI data-center investment. No opinion given.",
-    "quote": "The Amazon's, Alphabet's, Meta's and Microsoft's. They're the main drivers of the investments in AI capacity.",
-    "context": "Discussion of AI data-center buildout.",
-    "perf": {
-      "benchmark": "^GSPC",
-      "symbol": "META",
-      "priceAtMention": 729.8102,
-      "priceDate": "2025-07-09",
-      "p3m": {
-        "date": "2025-10-08",
-        "targetDate": "2025-10-08",
-        "price": 715.4133,
-        "return": -1.97,
-        "benchReturn": 7.83,
-        "alpha": -9.8,
-        "status": "complete"
-      },
-      "p6m": {
-        "date": "2026-01-08",
-        "targetDate": "2026-01-08",
-        "price": 644.4011,
-        "return": -11.7,
-        "benchReturn": 10.51,
-        "alpha": -22.21,
-        "status": "complete"
-      },
-      "p9m": {
-        "date": "2026-04-09",
-        "targetDate": "2026-04-09",
-        "price": 627.3131,
-        "return": -14.04,
-        "benchReturn": 8.96,
-        "alpha": -23,
-        "status": "complete"
-      },
-      "p12m": {
-        "date": "2026-07-09",
-        "targetDate": "2026-07-09",
-        "price": 630.982,
-        "return": -13.54,
-        "benchReturn": 20.44,
-        "alpha": -33.98,
-        "status": "complete"
-      }
-    },
-    "resolved": true,
-    "sector": "Communication Services",
-    "industry": "Internet Content & Information"
-  },
-  {
-    "nameId": "2025-07-09-7e64028a-n18",
-    "episodeId": "2025-07-09-7e64028a",
-    "date": "2025-07-09",
-    "ticker": "INTC",
-    "company": "Intel",
-    "assetType": "stock",
-    "mentionType": "market_recap",
-    "decision": "neutral",
-    "confidence": 0.5,
-    "reasoning": "Mentioned only as a competitor to NVIDIA in the AI chip space. No opinion given.",
-    "quote": "Nvidia has AMD, they have Intel. They have other companies that are nipping up their heels",
-    "context": "Discussion of competitive dynamics in AI chips.",
-    "perf": {
-      "benchmark": "^GSPC",
-      "symbol": "INTC",
-      "priceAtMention": 23.44,
-      "priceDate": "2025-07-09",
-      "p3m": {
-        "date": "2025-10-08",
-        "targetDate": "2025-10-08",
-        "price": 37.43,
-        "return": 59.68,
-        "benchReturn": 7.83,
-        "alpha": 51.85,
-        "status": "complete"
-      },
-      "p6m": {
-        "date": "2026-01-08",
-        "targetDate": "2026-01-08",
-        "price": 41.11,
-        "return": 75.38,
-        "benchReturn": 10.51,
-        "alpha": 64.87,
-        "status": "complete"
-      },
-      "p9m": {
-        "date": "2026-04-09",
-        "targetDate": "2026-04-09",
-        "price": 61.72,
-        "return": 163.31,
-        "benchReturn": 8.96,
-        "alpha": 154.35,
-        "status": "complete"
-      },
-      "p12m": {
-        "date": "2026-07-09",
-        "targetDate": "2026-07-09",
-        "price": 112.54,
-        "return": 380.12,
-        "benchReturn": 20.44,
-        "alpha": 359.68,
-        "status": "complete"
-      }
-    },
-    "resolved": true,
-    "sector": "Technology",
-    "industry": "Semiconductors"
-  },
-  {
-    "nameId": "2025-07-09-7e64028a-n17",
-    "episodeId": "2025-07-09-7e64028a",
-    "date": "2025-07-09",
-    "ticker": "AMD",
-    "company": "Advanced Micro Devices",
-    "assetType": "stock",
-    "mentionType": "market_recap",
-    "decision": "neutral",
-    "confidence": 0.5,
-    "reasoning": "Mentioned only as a competitor to NVIDIA in the AI chip space. No opinion given.",
-    "quote": "Nvidia has AMD, they have Intel. They have other companies that are nipping up their heels",
-    "context": "Discussion of competitive dynamics in AI chips.",
-    "perf": {
-      "benchmark": "^GSPC",
-      "symbol": "AMD",
-      "priceAtMention": 138.41,
-      "priceDate": "2025-07-09",
-      "p3m": {
-        "date": "2025-10-08",
-        "targetDate": "2025-10-08",
-        "price": 235.56,
-        "return": 70.19,
-        "benchReturn": 7.83,
-        "alpha": 62.36,
-        "status": "complete"
-      },
-      "p6m": {
-        "date": "2026-01-08",
-        "targetDate": "2026-01-08",
-        "price": 204.68,
-        "return": 47.88,
-        "benchReturn": 10.51,
-        "alpha": 37.37,
-        "status": "complete"
-      },
-      "p9m": {
-        "date": "2026-04-09",
-        "targetDate": "2026-04-09",
-        "price": 236.64,
-        "return": 70.97,
-        "benchReturn": 8.96,
-        "alpha": 62.01,
-        "status": "complete"
-      },
-      "p12m": {
-        "date": "2026-07-09",
-        "targetDate": "2026-07-09",
-        "price": 546.72,
-        "return": 295,
-        "benchReturn": 20.44,
-        "alpha": 274.56,
-        "status": "complete"
-      }
-    },
-    "resolved": true,
-    "sector": "Technology",
-    "industry": "Semiconductors"
-  },
-  {
-    "nameId": "2025-07-09-7e64028a-n16",
-    "episodeId": "2025-07-09-7e64028a",
-    "date": "2025-07-09",
-    "ticker": "NVDA",
-    "company": "NVIDIA",
-    "assetType": "stock",
-    "mentionType": "host_opinion",
-    "decision": "neutral",
-    "confidence": 0.68,
-    "reasoning": "Justin mentions NVIDIA as a 'flashing name' in AI but contrasts it with industrial 'picks and shovels' companies. He notes NVIDIA faces competition from AMD, Intel, and others, and that industrial companies have harder-to-replicate advantages. He does not explicitly recommend avoiding NVIDIA, but suggests industrial names offer better value and moats.",
-    "quote": "there's the flashing names like in video, but they're the industrial names that are helping build… Nvidia has AMD, they have Intel. They have other companies that are nipping up their heels… when it comes to these industrial companies, it takes a lot of capital to replicate what they do.",
-    "context": "Discussion of AI data-center buildout and industrial vs. tech plays.",
-    "perf": {
-      "benchmark": "^GSPC",
-      "symbol": "NVDA",
-      "priceAtMention": 162.4815,
-      "priceDate": "2025-07-09",
-      "p3m": {
-        "date": "2025-10-08",
-        "targetDate": "2025-10-08",
-        "price": 188.658,
-        "return": 16.11,
-        "benchReturn": 7.83,
-        "alpha": 8.28,
-        "status": "complete"
-      },
-      "p6m": {
-        "date": "2026-01-08",
-        "targetDate": "2026-01-08",
-        "price": 184.608,
-        "return": 13.62,
-        "benchReturn": 10.51,
-        "alpha": 3.11,
-        "status": "complete"
-      },
-      "p9m": {
-        "date": "2026-04-09",
-        "targetDate": "2026-04-09",
-        "price": 183.4906,
-        "return": 12.93,
-        "benchReturn": 8.96,
-        "alpha": 3.97,
-        "status": "complete"
-      },
-      "p12m": {
-        "date": "2026-07-09",
-        "targetDate": "2026-07-09",
-        "price": 202.5533,
-        "return": 24.66,
-        "benchReturn": 20.44,
-        "alpha": 4.22,
-        "status": "complete"
-      }
-    },
-    "resolved": true,
-    "sector": "Technology",
-    "industry": "Semiconductors"
-  },
-  {
-    "nameId": "2025-07-09-7e64028a-n15",
     "episodeId": "2025-07-09-7e64028a",
     "date": "2025-07-09",
     "ticker": "GNRC",
@@ -336400,58 +335530,13 @@
     "assetType": "stock",
     "mentionType": "host_opinion",
     "decision": "buy",
-    "confidence": 0.73,
-    "reasoning": "Justin discusses Generac as another industrial beneficiary of data-center demand, noting that even if the economy slows, this revenue stream is 'isolated from economic downturns.' He frames it as a 'picks and shovels' play with better value and competitive moats than big tech.",
-    "quote": "companies like generac they're selling… larger generators to the for these applications and so uh... even if the economy continues to slow down This is isolated from economic downturns.",
-    "context": "Discussion of industrial companies pivoting to AI data-center infrastructure.",
-    "perf": {
-      "benchmark": "^GSPC",
-      "symbol": "GNRC",
-      "priceAtMention": 150.92,
-      "priceDate": "2025-07-09",
-      "p3m": {
-        "date": "2025-10-08",
-        "targetDate": "2025-10-08",
-        "price": 171.33,
-        "return": 13.52,
-        "benchReturn": 7.83,
-        "alpha": 5.69,
-        "status": "complete"
-      },
-      "p6m": {
-        "date": "2026-01-08",
-        "targetDate": "2026-01-08",
-        "price": 148.79,
-        "return": -1.41,
-        "benchReturn": 10.51,
-        "alpha": -11.92,
-        "status": "complete"
-      },
-      "p9m": {
-        "date": "2026-04-09",
-        "targetDate": "2026-04-09",
-        "price": 207.34,
-        "return": 37.38,
-        "benchReturn": 8.96,
-        "alpha": 28.42,
-        "status": "complete"
-      },
-      "p12m": {
-        "date": "2026-07-09",
-        "targetDate": "2026-07-09",
-        "price": 235.86,
-        "return": 56.28,
-        "benchReturn": 20.44,
-        "alpha": 35.84,
-        "status": "complete"
-      }
-    },
-    "resolved": true,
-    "sector": "Industrials",
-    "industry": "Specialty Industrial Machinery"
+    "confidence": 0.75,
+    "reasoning": "Justin highlights Generac as selling larger generators to data centers, noting that 'even if the economy continues to slow down, this is isolated from economic downturns.' He groups Generac with Honeywell as a 'picks and shovels' play with better value and balance sheets than the tech names. Same thematic buy recommendation as Honeywell.",
+    "quote": "companies like generac… they're looking at selling larger generators to the for these applications… even if the economy continues to slow down This is isolated from economic downturns.",
+    "context": "Main focus segment on industrials benefiting from AI data-center spending."
   },
   {
-    "nameId": "2025-07-09-7e64028a-n14",
+    "nameId": "2025-07-09-7e64028a-n18",
     "episodeId": "2025-07-09-7e64028a",
     "date": "2025-07-09",
     "ticker": "HON",
@@ -336460,54 +335545,65 @@
     "mentionType": "host_opinion",
     "decision": "buy",
     "confidence": 0.75,
-    "reasoning": "Justin highlights Honeywell as an example of industrial companies benefiting from AI data-center buildout. He says these 'picks and shovels' companies have better value, better balance sheets, and competitive advantages that are harder to replicate than big tech. He encourages investors to 'focus just as much on the industrial applications of the data center buildouts as you do, the tech names.'",
-    "quote": "companies like Honeywell are starting to target these verticals and building out hybrid cooling systems… you want to be looking at, like I said, the picks and shovel companies within this space. There's much better value there. There's much better balance sheets.",
-    "context": "Discussion of industrial companies pivoting to AI data-center infrastructure.",
-    "perf": {
-      "benchmark": "^GSPC",
-      "symbol": "HON",
-      "priceAtMention": 229.5141,
-      "priceDate": "2025-07-09",
-      "p3m": {
-        "date": "2025-10-08",
-        "targetDate": "2025-10-08",
-        "price": 202.8078,
-        "return": -11.64,
-        "benchReturn": 7.83,
-        "alpha": -19.47,
-        "status": "complete"
-      },
-      "p6m": {
-        "date": "2026-01-08",
-        "targetDate": "2026-01-08",
-        "price": 211.7124,
-        "return": -7.76,
-        "benchReturn": 10.51,
-        "alpha": -18.27,
-        "status": "complete"
-      },
-      "p9m": {
-        "date": "2026-04-09",
-        "targetDate": "2026-04-09",
-        "price": 244.7133,
-        "return": 6.62,
-        "benchReturn": 8.96,
-        "alpha": -2.34,
-        "status": "complete"
-      },
-      "p12m": {
-        "date": "2026-07-09",
-        "targetDate": "2026-07-09",
-        "price": 222.0538,
-        "return": -3.25,
-        "benchReturn": 20.44,
-        "alpha": -23.69,
-        "status": "complete"
-      }
-    },
-    "resolved": true,
-    "sector": "Industrials",
-    "industry": "Conglomerates"
+    "reasoning": "Justin discusses Honeywell in the context of industrial companies benefiting from AI data-center buildout. He says Honeywell is 'starting to target these verticals' with hybrid cooling systems and that this will produce not only current sales but ongoing servicing revenue. He emphasizes these industrial 'picks and shovels' offer 'much better value… much better balance sheets… an equal amount of competitive advantages' versus the flashy tech names, and are 'isolated from economic downturns.' He concludes: 'you're looking to take advantage of the AI space, make sure you focus just as much on the industrial applications… as you do, the tech names.' This is a clear thematic buy recommendation for the industrial data-center plays, with Honeywell as the lead example.",
+    "quote": "companies like Honeywell are starting to target these verticals… you want to be looking at, like I said, the picks and shovel companies within this space. There's much better value there. There's much better balance sheets… make sure you focus just as much on the industrial applications of the data center buildouts as you do, the tech names",
+    "context": "Main focus segment on industrials benefiting from AI data-center spending."
+  },
+  {
+    "nameId": "2025-07-09-7e64028a-n17",
+    "episodeId": "2025-07-09-7e64028a",
+    "date": "2025-07-09",
+    "ticker": "INTC",
+    "company": "Intel",
+    "assetType": "stock",
+    "mentionType": "market_recap",
+    "decision": "neutral",
+    "confidence": 0.5,
+    "reasoning": "Mentioned as a competitor to NVIDIA. Illustrative reference, no opinion.",
+    "quote": "Nvidia has AMD, they have Intel.",
+    "context": "Data-center theme discussion."
+  },
+  {
+    "nameId": "2025-07-09-7e64028a-n16",
+    "episodeId": "2025-07-09-7e64028a",
+    "date": "2025-07-09",
+    "ticker": "AMD",
+    "company": "Advanced Micro Devices",
+    "assetType": "stock",
+    "mentionType": "market_recap",
+    "decision": "neutral",
+    "confidence": 0.5,
+    "reasoning": "Mentioned as a competitor to NVIDIA in the data-center discussion. Illustrative reference, no opinion.",
+    "quote": "Nvidia has AMD, they have Intel.",
+    "context": "Data-center theme discussion."
+  },
+  {
+    "nameId": "2025-07-09-7e64028a-n15",
+    "episodeId": "2025-07-09-7e64028a",
+    "date": "2025-07-09",
+    "ticker": "NVDA",
+    "company": "NVIDIA",
+    "assetType": "stock",
+    "mentionType": "market_recap",
+    "decision": "neutral",
+    "confidence": 0.5,
+    "reasoning": "Mentioned twice in the data-center discussion as a 'flashing name' and as having competitors (AMD, Intel). Justin is making a thematic point that industrial 'picks and shovels' (Honeywell, Generac) offer better value and balance sheets than the flashy tech names. This is an illustrative reference, not a specific buy/sell call on NVDA.",
+    "quote": "there's the flashing names like in video… Nvidia has AMD, they have Intel. They have other companies that are nipping up their heels",
+    "context": "Data-center theme discussion; NVDA used as an example of a 'flashy' name vs. industrials."
+  },
+  {
+    "nameId": "2025-07-09-7e64028a-n14",
+    "episodeId": "2025-07-09-7e64028a",
+    "date": "2025-07-09",
+    "ticker": "MTPL",
+    "company": "Metaplanet (Japan Bitcoin proxy)",
+    "assetType": "stock",
+    "mentionType": "caller_question",
+    "decision": "neutral",
+    "confidence": 0.65,
+    "reasoning": "Caller Duncan asked about MTPL, a Japanese OTC stock that mimics MicroStrategy by buying Bitcoin. Justin says it's 'just a levered bet on Bitcoin' and warns that in a bear market these levered positions 'will be wiped out… liquidated and you will be worth nothing.' He estimates Bitcoin is in the 7th–9th inning, with a possible peak around 130–140, so 'as a trade, I think in the short term, it's okay… for a trade, then this would do very well.' But he emphasizes the turn risk. He also notes MTPL is probably cheaper than MicroStrategy (which trades at a premium). Overall, he gives a hedged, trade-only view with significant warnings—neutral, not a conviction buy.",
+    "quote": "as a trade, I think in the short term, it's okay… for a trade, then this would do very well… but when you have a levered position in an asset class that is prone to seventy eighty percent drops when those drops come along they will be wiped out",
+    "context": "Caller wanted to trade MTPL as a Bitcoin proxy."
   },
   {
     "nameId": "2025-07-09-7e64028a-n13",
@@ -336518,55 +335614,10 @@
     "assetType": "stock",
     "mentionType": "caller_question",
     "decision": "avoid",
-    "confidence": 0.88,
-    "reasoning": "YouTube commenter Roy asked about LMNR as an agricultural commodity play. Justin explains citrus growers are 'price takers' with no economic advantage, the stock has fallen ~50% in 7–8 months, has negative return on equity and a lot of debt. He says: 'Don't like that… I would lean on the short side… You don't want it own.'",
-    "quote": "Don't like that. Negative return to equity. A lot of debt, this is not the name that I would own. It would actually probably, I would lean on the short side considering, lose money, they have a lot of debt, their price taker, etc. You don't want it own.",
-    "context": "YouTube comment asking for an agricultural commodity play.",
-    "perf": {
-      "benchmark": "^GSPC",
-      "symbol": "LMNR",
-      "priceAtMention": 15.4585,
-      "priceDate": "2025-07-09",
-      "p3m": {
-        "date": "2025-10-08",
-        "targetDate": "2025-10-08",
-        "price": 14.6311,
-        "return": -5.35,
-        "benchReturn": 7.83,
-        "alpha": -13.18,
-        "status": "complete"
-      },
-      "p6m": {
-        "date": "2026-01-08",
-        "targetDate": "2026-01-08",
-        "price": 13.26,
-        "return": -14.22,
-        "benchReturn": 10.51,
-        "alpha": -24.73,
-        "status": "complete"
-      },
-      "p9m": {
-        "date": "2026-04-09",
-        "targetDate": "2026-04-09",
-        "price": 13.19,
-        "return": -14.67,
-        "benchReturn": 8.96,
-        "alpha": -23.63,
-        "status": "complete"
-      },
-      "p12m": {
-        "date": "2026-07-09",
-        "targetDate": "2026-07-09",
-        "price": 13.22,
-        "return": -14.48,
-        "benchReturn": 20.44,
-        "alpha": -34.92,
-        "status": "complete"
-      }
-    },
-    "resolved": true,
-    "sector": "Consumer Staples",
-    "industry": "Farm Products"
+    "confidence": 0.85,
+    "reasoning": "YouTube commenter Roy asked about LMNR as an agricultural commodity play. Justin explains commodity producers (especially perishables like lemons, avocados, oranges) are 'price takers' with no economic advantage and tend to have poor profitability. He notes LMNR has fallen ~50% (from $28–29 to under $15), has negative return on equity, and a lot of debt. He says 'Don't like that… this is not the name that I would own. It would actually probably, I would lean on the short side.' Clear avoid.",
+    "quote": "Don't like that. Negative return to equity. A lot of debt, this is not the name that I would own. It would actually probably, I would lean on the short side",
+    "context": "YouTube comment asking for an ag-commodity play."
   },
   {
     "nameId": "2025-07-09-7e64028a-n12",
@@ -336578,54 +335629,9 @@
     "mentionType": "market_recap",
     "decision": "neutral",
     "confidence": 0.5,
-    "reasoning": "Mentioned only as part of the daily market recap: 'WTI crude was that was also a point six percent excuse me up point six percent on the day.' No opinion given.",
+    "reasoning": "Mentioned as up 0.6% on the day. No opinion.",
     "quote": "WTI crude was that was also a point six percent excuse me up point six percent on the day",
-    "context": "Market recap of the day's movers.",
-    "perf": {
-      "benchmark": null,
-      "symbol": "CL=F",
-      "priceAtMention": 68.38,
-      "priceDate": "2025-07-09",
-      "p3m": {
-        "date": "2025-10-08",
-        "targetDate": "2025-10-08",
-        "price": 62.55,
-        "return": -8.53,
-        "benchReturn": null,
-        "alpha": null,
-        "status": "complete"
-      },
-      "p6m": {
-        "date": "2026-01-08",
-        "targetDate": "2026-01-08",
-        "price": 57.76,
-        "return": -15.53,
-        "benchReturn": null,
-        "alpha": null,
-        "status": "complete"
-      },
-      "p9m": {
-        "date": "2026-04-09",
-        "targetDate": "2026-04-09",
-        "price": 97.87,
-        "return": 43.13,
-        "benchReturn": null,
-        "alpha": null,
-        "status": "complete"
-      },
-      "p12m": {
-        "date": "2026-07-09",
-        "targetDate": "2026-07-09",
-        "price": 72.08,
-        "return": 5.41,
-        "benchReturn": null,
-        "alpha": null,
-        "status": "complete"
-      }
-    },
-    "resolved": true,
-    "sector": "Commodities",
-    "industry": null
+    "context": "Daily commodities recap."
   },
   {
     "nameId": "2025-07-09-7e64028a-n11",
@@ -336634,57 +335640,12 @@
     "ticker": "BTC-USD",
     "company": "Bitcoin",
     "assetType": "crypto",
-    "mentionType": "market_recap",
+    "mentionType": "host_opinion",
     "decision": "neutral",
-    "confidence": 0.5,
-    "reasoning": "Mentioned only as part of the daily market recap: 'Bitcoin was up about point seven percent.' No opinion given.",
-    "quote": "Bitcoin was up about point seven percent",
-    "context": "Market recap of the day's movers.",
-    "perf": {
-      "benchmark": "BTC-USD",
-      "symbol": "BTC-USD",
-      "priceAtMention": 111326.5547,
-      "priceDate": "2025-07-09",
-      "p3m": {
-        "date": "2025-10-08",
-        "targetDate": "2025-10-08",
-        "price": 123354.8672,
-        "return": 10.8,
-        "benchReturn": 10.8,
-        "alpha": 0,
-        "status": "complete"
-      },
-      "p6m": {
-        "date": "2026-01-08",
-        "targetDate": "2026-01-08",
-        "price": 91027.125,
-        "return": -18.23,
-        "benchReturn": -18.23,
-        "alpha": 0,
-        "status": "complete"
-      },
-      "p9m": {
-        "date": "2026-04-09",
-        "targetDate": "2026-04-09",
-        "price": 71767.8281,
-        "return": -35.53,
-        "benchReturn": -35.53,
-        "alpha": 0,
-        "status": "complete"
-      },
-      "p12m": {
-        "date": "2026-07-09",
-        "targetDate": "2026-07-09",
-        "price": 63193.1484,
-        "return": -43.24,
-        "benchReturn": -43.24,
-        "alpha": 0,
-        "status": "complete"
-      }
-    },
-    "resolved": true,
-    "sector": "Crypto",
-    "industry": null
+    "confidence": 0.72,
+    "reasoning": "Justin discusses Bitcoin in the context of the Japanese OTC stock MTPL (a MicroStrategy clone). He says Bitcoin is 'very high risk,' prone to 70–90% drawdowns, and that liquidity headwinds in H2 2025 and 2026 will challenge upside. He estimates 'we're near the seventh, eighth, maybe ninth inning' of the rally, with a possible peak around 130–140. He calls it 'okay' as a short-term trade but warns of the turn. Overall, this is a hold/neutral view: he acknowledges near-term technicals are fine but sees limited upside and rising risk—no fresh buy recommendation.",
+    "quote": "I think we're near in the seventh, seventh, eighth, maybe ninth inning of this Bitcoin rally… probably one, thirty, one, forty in that range is probably the peak… as we get deeper into this year and especially into next year, liquidity dynamics are going to become more challenged.",
+    "context": "Caller asked about MTPL, a Bitcoin-proxy stock; Justin pivoted to Bitcoin outlook."
   },
   {
     "nameId": "2025-07-09-7e64028a-n10",
@@ -336696,54 +335657,9 @@
     "mentionType": "market_recap",
     "decision": "neutral",
     "confidence": 0.5,
-    "reasoning": "Mentioned only as part of the daily market recap: 'Gold finished down about point eight percent.' No opinion given.",
-    "quote": "Gold finished down about point eight percent",
-    "context": "Market recap of the day's movers.",
-    "perf": {
-      "benchmark": null,
-      "symbol": "GC=F",
-      "priceAtMention": 3321,
-      "priceDate": "2025-07-09",
-      "p3m": {
-        "date": "2025-10-08",
-        "targetDate": "2025-10-08",
-        "price": 4070.5,
-        "return": 22.57,
-        "benchReturn": null,
-        "alpha": null,
-        "status": "complete"
-      },
-      "p6m": {
-        "date": "2026-01-08",
-        "targetDate": "2026-01-08",
-        "price": 4460.7002,
-        "return": 34.32,
-        "benchReturn": null,
-        "alpha": null,
-        "status": "complete"
-      },
-      "p9m": {
-        "date": "2026-04-09",
-        "targetDate": "2026-04-09",
-        "price": 4818,
-        "return": 45.08,
-        "benchReturn": null,
-        "alpha": null,
-        "status": "complete"
-      },
-      "p12m": {
-        "date": "2026-07-09",
-        "targetDate": "2026-07-09",
-        "price": 4140.7998,
-        "return": 24.69,
-        "benchReturn": null,
-        "alpha": null,
-        "status": "complete"
-      }
-    },
-    "resolved": true,
-    "sector": "Commodities",
-    "industry": null
+    "reasoning": "Mentioned as down 0.8% on the day in the commodities recap. No opinion on the move itself.",
+    "quote": "Gold finished down about point eight percent.",
+    "context": "Daily commodities recap."
   },
   {
     "nameId": "2025-07-09-7e64028a-n1",
@@ -336755,54 +335671,9 @@
     "mentionType": "market_recap",
     "decision": "neutral",
     "confidence": 0.5,
-    "reasoning": "Mentioned only as part of the daily market heat map: 'Google's down about one and a half percent.' No opinion given.",
+    "reasoning": "Mentioned only as part of the daily market heat-map recap: 'Google's down about one and a half percent.' No opinion or recommendation given.",
     "quote": "Google's down about one and a half percent",
-    "context": "Market recap of the day's movers.",
-    "perf": {
-      "benchmark": "^GSPC",
-      "symbol": "GOOGL",
-      "priceAtMention": 176.0045,
-      "priceDate": "2025-07-09",
-      "p3m": {
-        "date": "2025-10-08",
-        "targetDate": "2025-10-08",
-        "price": 243.9855,
-        "return": 38.62,
-        "benchReturn": 7.83,
-        "alpha": 30.79,
-        "status": "complete"
-      },
-      "p6m": {
-        "date": "2026-01-08",
-        "targetDate": "2026-01-08",
-        "price": 324.8082,
-        "return": 84.55,
-        "benchReturn": 10.51,
-        "alpha": 74.04,
-        "status": "complete"
-      },
-      "p9m": {
-        "date": "2026-04-09",
-        "targetDate": "2026-04-09",
-        "price": 318.0954,
-        "return": 80.73,
-        "benchReturn": 8.96,
-        "alpha": 71.77,
-        "status": "complete"
-      },
-      "p12m": {
-        "date": "2026-07-09",
-        "targetDate": "2026-07-09",
-        "price": 358.6595,
-        "return": 103.78,
-        "benchReturn": 20.44,
-        "alpha": 83.34,
-        "status": "complete"
-      }
-    },
-    "resolved": true,
-    "sector": "Communication Services",
-    "industry": "Internet Content & Information"
+    "context": "Daily market recap of price moves."
   },
   {
     "nameId": "2025-07-09-7e64028a-n0",
@@ -336813,232 +335684,52 @@
     "assetType": "stock",
     "mentionType": "caller_question",
     "decision": "buy",
-    "confidence": 0.82,
-    "reasoning": "Caller asked about WMS. Justin notes it's a mid-cap water-management company trading at 11× EV/EBITDA (below its 5-year average of 14×), has a clean balance sheet, good profitability, and consistent cash flow. He concludes: 'I'm going to give this one a thumbs up… I like clean balance sheets, I like good businesses.'",
+    "confidence": 0.78,
+    "reasoning": "Caller asked about WMS. Justin notes slow earnings growth and a market-multiple P/E (20×), which he dislikes for a slow-growth name. However, he highlights the clean balance sheet (low debt), solid free cash flow, and—critically—the stock is trading at 11× EV/EBITDA versus a 5-year average of 14×, 'below that' range. He concludes: 'I'm going to give this one a thumbs up… I like clean balance sheets, I like good businesses.' Despite reservations on valuation, the final verdict is a thumbs-up buy.",
     "quote": "I'm going to give this one a thumbs up it's trading in the low end of its of its enterprise value either range which to me is a better multiple than pe and I like clean balance sheets, I like good businesses.",
-    "context": "Caller works with the product and asked for Justin's view and entry point.",
-    "perf": {
-      "benchmark": "^GSPC",
-      "symbol": "WMS",
-      "priceAtMention": 118.7296,
-      "priceDate": "2025-07-09",
-      "p3m": {
-        "date": "2025-10-08",
-        "targetDate": "2025-10-08",
-        "price": 140.0873,
-        "return": 17.99,
-        "benchReturn": 7.83,
-        "alpha": 10.16,
-        "status": "complete"
-      },
-      "p6m": {
-        "date": "2026-01-08",
-        "targetDate": "2026-01-08",
-        "price": 151.0102,
-        "return": 27.19,
-        "benchReturn": 10.51,
-        "alpha": 16.68,
-        "status": "complete"
-      },
-      "p9m": {
-        "date": "2026-04-09",
-        "targetDate": "2026-04-09",
-        "price": 148.8458,
-        "return": 25.37,
-        "benchReturn": 8.96,
-        "alpha": 16.41,
-        "status": "complete"
-      },
-      "p12m": {
-        "date": "2026-07-09",
-        "targetDate": "2026-07-09",
-        "price": 147.6322,
-        "return": 24.34,
-        "benchReturn": 20.44,
-        "alpha": 3.9,
-        "status": "complete"
-      }
-    },
-    "resolved": true,
-    "sector": "Industrials",
-    "industry": "Building Products & Equipment"
+    "context": "Caller works with the product and asked for entry point and sector outlook."
   },
   {
     "nameId": "2025-07-08-547edfb7-n9",
     "episodeId": "2025-07-08-547edfb7",
     "date": "2025-07-08",
     "ticker": "ITA",
-    "company": "iShares U.S. Aerospace & Defense ETF",
+    "company": "iShares US Aerospace & Defense ETF",
     "assetType": "etf",
     "mentionType": "caller_question",
     "decision": "neutral",
-    "confidence": 0.7,
-    "reasoning": "Caller asked about ITA as a short-term trade given geopolitical tensions. Luke noted the ETF is up 42% over the past year due to rising tensions, but trading at a very expensive 65.6x P/E. He said there is risk of de-escalation in the short term, but a small tilted exposure is fine if the goal is aerospace/defense exposure.",
-    "quote": "if you're looking to get into the aerospace and defense industry, I think having a small tilted exposure to it is perfectly fine. But I understand that... given it's run up this is pretty expensive.",
-    "context": "Caller asked about ITA as a short-term trade on geopolitical tensions; Luke said it's expensive after a big run-up, but okay for a small position.",
-    "perf": {
-      "benchmark": "^GSPC",
-      "symbol": "ITA",
-      "priceAtMention": 61.8666,
-      "priceDate": "2025-07-08",
-      "p3m": {
-        "date": "2025-10-07",
-        "targetDate": "2025-10-07",
-        "price": 70.8088,
-        "return": 14.45,
-        "benchReturn": 7.86,
-        "alpha": 6.59,
-        "status": "complete"
-      },
-      "p6m": {
-        "date": "2026-01-07",
-        "targetDate": "2026-01-07",
-        "price": 75.2809,
-        "return": 21.68,
-        "benchReturn": 11.17,
-        "alpha": 10.51,
-        "status": "complete"
-      },
-      "p9m": {
-        "date": "2026-04-08",
-        "targetDate": "2026-04-08",
-        "price": 77.2462,
-        "return": 24.86,
-        "benchReturn": 8.95,
-        "alpha": 15.91,
-        "status": "complete"
-      },
-      "p12m": {
-        "date": "2026-07-08",
-        "targetDate": "2026-07-08",
-        "price": 79.7842,
-        "return": 28.96,
-        "benchReturn": 20.19,
-        "alpha": 8.77,
-        "status": "complete"
-      }
-    },
-    "resolved": true,
-    "sector": "ETF",
-    "industry": null
+    "confidence": 0.75,
+    "reasoning": "Caller asked if ITA is a good short-term trade given geopolitical tensions. Luke notes the ETF is up 30% YTD, 42% over 52 weeks, driven by rising tensions, but warns it is 'very, very expensive' (65.6× P/E) and has 'a lot of risk on a short-term basis of de-escalation.' He says 'if your goal is to get into aerospace and defense, decent way to do it… if you're looking to get into the aerospace and defense industry, I think having a small tilted exposure to it is perfectly fine. But I understand that… given its run-up this is pretty expensive.' This is a neutral/cautious answer—okay for a small tilt, but expensive and risky for a short-term trade.",
+    "quote": "If you're looking to get into the aerospace and defense industry, I think having a small tilted exposure to it is perfectly fine. But… given its run-up this is pretty expensive.",
+    "context": "Caller asked if ITA is a good short-term trade on geopolitical tensions; Luke said it's expensive after a big run and risky on de-escalation, but okay for a small tilt."
   },
   {
     "nameId": "2025-07-08-547edfb7-n8",
     "episodeId": "2025-07-08-547edfb7",
     "date": "2025-07-08",
     "ticker": "PYPL",
-    "company": "PayPal Holdings, Inc.",
+    "company": "PayPal Holdings",
     "assetType": "stock",
     "mentionType": "caller_question",
     "decision": "neutral",
     "confidence": 0.8,
-    "reasoning": "Caller Chris asked whether to add to his PayPal position (currently 4% of portfolio, up slightly). Luke noted KPP holds PYPL for clients, the stock is up 27% over 52 weeks, trading at a reasonable 14.3x forward P/E, but has faced slower branded checkout and disappointing Braintree growth. He said 4% is a 'pretty decent weight' and he would not add more to avoid being overweight.",
+    "reasoning": "Caller Chris asked if he should add to his PayPal position (currently 4% of portfolio, up ~4%). Luke notes KPP holds PYPL for clients, the stock is up 27% over 52 weeks, trading at a cheap valuation (14.3× forward P/E), and has solid margins and low debt. However, he says 'I think that's a pretty decent weight here. We're still holding on to the name. I don't think I'd buy more because I wouldn't want to go that overweight this name.' This is a hold/neutral call—he likes it but advises against adding at 4% weight.",
     "quote": "I think that's a pretty decent weight here. We're still holding on to the name. I don't think I'd buy more because I wouldn't want to go that overweight this name.",
-    "context": "Caller asked whether to add to PayPal at current levels; Luke said hold at current 4% weight, don't add.",
-    "perf": {
-      "benchmark": "^GSPC",
-      "symbol": "PYPL",
-      "priceAtMention": 74.2025,
-      "priceDate": "2025-07-08",
-      "p3m": {
-        "date": "2025-10-07",
-        "targetDate": "2025-10-07",
-        "price": 73.7871,
-        "return": -0.56,
-        "benchReturn": 7.86,
-        "alpha": -8.42,
-        "status": "complete"
-      },
-      "p6m": {
-        "date": "2026-01-07",
-        "targetDate": "2026-01-07",
-        "price": 57.9985,
-        "return": -21.84,
-        "benchReturn": 11.17,
-        "alpha": -33.01,
-        "status": "complete"
-      },
-      "p9m": {
-        "date": "2026-04-08",
-        "targetDate": "2026-04-08",
-        "price": 45.5868,
-        "return": -38.56,
-        "benchReturn": 8.95,
-        "alpha": -47.51,
-        "status": "complete"
-      },
-      "p12m": {
-        "date": "2026-07-08",
-        "targetDate": "2026-07-08",
-        "price": 44.4203,
-        "return": -40.14,
-        "benchReturn": 20.19,
-        "alpha": -60.33,
-        "status": "complete"
-      }
-    },
-    "resolved": true,
-    "sector": "Financials",
-    "industry": "Credit Services"
+    "context": "Caller asked if he should add to PayPal at 4% portfolio weight; Luke said it's a decent weight and he would not add more."
   },
   {
     "nameId": "2025-07-08-547edfb7-n7",
     "episodeId": "2025-07-08-547edfb7",
     "date": "2025-07-08",
     "ticker": "NET",
-    "company": "Cloudflare, Inc.",
+    "company": "Cloudflare",
     "assetType": "stock",
     "mentionType": "caller_question",
     "decision": "neutral",
-    "confidence": 0.75,
-    "reasoning": "Caller asked about Cloudflare (NET) and its new AI-protection products (digital fence, pay-per-crawl). Luke praised the innovation and AI monetization tools, noting strong revenue growth and improving margins. However, he emphasized the stock is 'very, very, very, very expensive' at 208x forward P/E and 146x cash flow, and said to wait for it to come down before buying.",
-    "quote": "I really do like the idea behind the tools that have driven stock price appreciation... but you also nailed on on ahead. This is a very, very, very, very say one more time for clarity, very expensive name... I would wait for it to come down a bit.",
-    "context": "Caller asked about Cloudflare's new AI-protection products and whether to buy; Luke liked the innovation but said the valuation is too high.",
-    "perf": {
-      "benchmark": "^GSPC",
-      "symbol": "NET",
-      "priceAtMention": 192.81,
-      "priceDate": "2025-07-08",
-      "p3m": {
-        "date": "2025-10-07",
-        "targetDate": "2025-10-07",
-        "price": 217.39,
-        "return": 12.75,
-        "benchReturn": 7.86,
-        "alpha": 4.89,
-        "status": "complete"
-      },
-      "p6m": {
-        "date": "2026-01-07",
-        "targetDate": "2026-01-07",
-        "price": 202.81,
-        "return": 5.19,
-        "benchReturn": 11.17,
-        "alpha": -5.98,
-        "status": "complete"
-      },
-      "p9m": {
-        "date": "2026-04-08",
-        "targetDate": "2026-04-08",
-        "price": 211.25,
-        "return": 9.56,
-        "benchReturn": 8.95,
-        "alpha": 0.61,
-        "status": "complete"
-      },
-      "p12m": {
-        "date": "2026-07-08",
-        "targetDate": "2026-07-08",
-        "price": 273.4,
-        "return": 41.8,
-        "benchReturn": 20.19,
-        "alpha": 21.61,
-        "status": "complete"
-      }
-    },
-    "resolved": true,
-    "sector": "Technology",
-    "industry": "Software—Infrastructure"
+    "confidence": 0.82,
+    "reasoning": "Caller from New York asked for a review of Cloudflare and its new AI bot-blocking and pay-per-crawl tools. Luke praises the innovation ('I really do like the idea behind the tools') and notes strong revenue growth, improving margins, and positive free cash flow. However, he emphasizes the stock is 'very, very, very, very… very expensive' (208× forward P/E, 146× cash flow, 37× sales) and says 'the risk to the downside a little bit greater than the upside right now. I would wait for it to come down a bit.' This is a like-the-business, wait-for-a-better-price answer—neutral.",
+    "quote": "I really do like the idea. I do think it has a place. But the risk to the downside a little bit greater than the upside right now… I would wait for it to come down a bit.",
+    "context": "Caller asked about Cloudflare's AI bot-blocking and pay-per-crawl tools; Luke liked the innovation but called the valuation very expensive and advised waiting."
   },
   {
     "nameId": "2025-07-08-547edfb7-n6",
@@ -337049,114 +335740,24 @@
     "assetType": "etf",
     "mentionType": "caller_question",
     "decision": "neutral",
-    "confidence": 0.8,
-    "reasoning": "Part of the same tax-loss harvesting question as ZROZ. Luke confirmed SGOV (0-3 month Treasury) is materially different from ZROZ (25+ year zero-coupon Treasury) and the wash-sale rule should not apply.",
-    "quote": "from what you are saying and from how the IRS usually interprets these things, they are not substantially similar.",
-    "context": "YouTube question on tax-loss harvesting between ZROZ and SGOV.",
-    "perf": {
-      "benchmark": "^GSPC",
-      "symbol": "SGOV",
-      "priceAtMention": 95.5236,
-      "priceDate": "2025-07-08",
-      "p3m": {
-        "date": "2025-10-07",
-        "targetDate": "2025-10-07",
-        "price": 96.5255,
-        "return": 1.05,
-        "benchReturn": 7.86,
-        "alpha": -6.81,
-        "status": "complete"
-      },
-      "p6m": {
-        "date": "2026-01-07",
-        "targetDate": "2026-01-07",
-        "price": 97.4753,
-        "return": 2.04,
-        "benchReturn": 11.17,
-        "alpha": -9.13,
-        "status": "complete"
-      },
-      "p9m": {
-        "date": "2026-04-08",
-        "targetDate": "2026-04-08",
-        "price": 98.3364,
-        "return": 2.94,
-        "benchReturn": 8.95,
-        "alpha": -6.01,
-        "status": "complete"
-      },
-      "p12m": {
-        "date": "2026-07-08",
-        "targetDate": "2026-07-08",
-        "price": 99.2336,
-        "return": 3.88,
-        "benchReturn": 20.19,
-        "alpha": -16.31,
-        "status": "complete"
-      }
-    },
-    "resolved": true,
-    "sector": "ETF",
-    "industry": null
+    "confidence": 0.85,
+    "reasoning": "Same as ZROZ—Luke answered a wash-sale rule question, not an investment opinion.",
+    "quote": "They are not substantially similar… the duration is different, the structure is different, those tend to be your hints of whether or not the IRS will consider this a wash sale.",
+    "context": "Tax-loss harvesting question; Luke confirmed SGOV and ZROZ are not substantially identical for wash-sale purposes."
   },
   {
     "nameId": "2025-07-08-547edfb7-n5",
     "episodeId": "2025-07-08-547edfb7",
     "date": "2025-07-08",
     "ticker": "ZROZ",
-    "company": "PIMCO 25+ Year Zero Coupon U.S. Treasury Index ETF",
+    "company": "PIMCO 25+ Year Zero Coupon US Treasury ETF",
     "assetType": "etf",
     "mentionType": "caller_question",
     "decision": "neutral",
-    "confidence": 0.8,
-    "reasoning": "YouTube commenter asked about tax-loss harvesting: selling ZROZ and buying SGOV, and whether the 30-day wash-sale rule applies. Luke confirmed they are not substantially similar (different duration and structure), so the wash-sale rule should not apply.",
-    "quote": "from what you are saying and from how the IRS usually interprets these things, they are not substantially similar... when you're looking at fixed income, if the creditors different, the duration is different, the structure is different, those tend to be your hints of whether or not the IRS will consider this a wash sale.",
-    "context": "YouTube question on tax-loss harvesting between ZROZ (long-duration Treasury) and SGOV (short-duration Treasury).",
-    "perf": {
-      "benchmark": "^GSPC",
-      "symbol": "ZROZ",
-      "priceAtMention": 60.2475,
-      "priceDate": "2025-07-08",
-      "p3m": {
-        "date": "2025-10-07",
-        "targetDate": "2025-10-07",
-        "price": 63.9473,
-        "return": 6.14,
-        "benchReturn": 7.86,
-        "alpha": -1.72,
-        "status": "complete"
-      },
-      "p6m": {
-        "date": "2026-01-07",
-        "targetDate": "2026-01-07",
-        "price": 62.4111,
-        "return": 3.59,
-        "benchReturn": 11.17,
-        "alpha": -7.58,
-        "status": "complete"
-      },
-      "p9m": {
-        "date": "2026-04-08",
-        "targetDate": "2026-04-08",
-        "price": 62.4099,
-        "return": 3.59,
-        "benchReturn": 8.95,
-        "alpha": -5.36,
-        "status": "complete"
-      },
-      "p12m": {
-        "date": "2026-07-08",
-        "targetDate": "2026-07-08",
-        "price": 60.4966,
-        "return": 0.41,
-        "benchReturn": 20.19,
-        "alpha": -19.78,
-        "status": "complete"
-      }
-    },
-    "resolved": true,
-    "sector": "ETF",
-    "industry": null
+    "confidence": 0.85,
+    "reasoning": "YouTube commenter asked if selling ZROZ and buying SGOV would trigger the wash-sale rule. Luke confirms they are 'not substantially similar' due to materially different duration (25+ years vs. 0-3 months) and structure, so no wash sale. This is a tax/mechanics question, not an investment opinion on ZROZ itself.",
+    "quote": "They are not substantially similar… the duration is different, the structure is different, those tend to be your hints of whether or not the IRS will consider this a wash sale.",
+    "context": "Tax-loss harvesting question; Luke confirmed ZROZ and SGOV are not substantially identical for wash-sale purposes."
   },
   {
     "nameId": "2025-07-08-547edfb7-n4",
@@ -337167,117 +335768,13 @@
     "assetType": "etf",
     "mentionType": "caller_question",
     "decision": "neutral",
-    "confidence": 0.65,
-    "reasoning": "Caller Tanner asked about closed-end fund premiums/discounts, referencing Luke's prior caution on PDI (trading at >10% premium to NAV). Luke explained that closed-end funds can trade at premiums due to demand, reputation (PIMCO), and yield appeal, but confirmed the caller's concern that a premium does add risk if demand falls or yield is cut.",
-    "quote": "The risk is there. The risk is that it's overvalued. The risk is that demand falls off. The risk is that the yield is cut.",
-    "context": "Caller asked about the risk of buying a closed-end fund (PDI) trading at a premium to NAV; Luke confirmed the premium adds risk.",
-    "perf": {
-      "benchmark": "^GSPC",
-      "symbol": "PDI",
-      "priceAtMention": 15.3928,
-      "priceDate": "2025-07-08",
-      "p3m": {
-        "date": "2025-10-07",
-        "targetDate": "2025-10-07",
-        "price": 16.5691,
-        "return": 7.64,
-        "benchReturn": 7.86,
-        "alpha": -0.22,
-        "status": "complete"
-      },
-      "p6m": {
-        "date": "2026-01-07",
-        "targetDate": "2026-01-07",
-        "price": 15.6285,
-        "return": 1.53,
-        "benchReturn": 11.17,
-        "alpha": -9.64,
-        "status": "complete"
-      },
-      "p9m": {
-        "date": "2026-04-08",
-        "targetDate": "2026-04-08",
-        "price": 15.6604,
-        "return": 1.74,
-        "benchReturn": 8.95,
-        "alpha": -7.21,
-        "status": "complete"
-      },
-      "p12m": {
-        "date": "2026-07-08",
-        "targetDate": "2026-07-08",
-        "price": 15.5256,
-        "return": 0.86,
-        "benchReturn": 20.19,
-        "alpha": -19.33,
-        "status": "complete"
-      }
-    },
-    "resolved": true,
-    "sector": "ETF",
-    "industry": null
+    "confidence": 0.75,
+    "reasoning": "Caller Tanner references Luke's Friday answer on PDI, noting Luke gave 'a lot of cautionary about leverage and management fees' and asks about the >10% premium to NAV. Luke explains closed-end fund mechanics and confirms the premium is a risk: 'If the premium is higher, you are taking on the potential for more riskier… Understanding the divergence in premium or discount to NAV can help you make a better decision about whether or not you're willing to take on that additional risk.' He does not recommend buying; he validates the caller's concern. This is a neutral/cautionary stance.",
+    "quote": "If the premium is higher, you are taking on the potential for more riskier… Understanding the divergence in premium or discount to NAV can help you make a better decision about whether or not you're willing to take on that additional risk.",
+    "context": "Caller asked about PDI's >10% premium to NAV; Luke confirmed it is a risk factor for closed-end funds."
   },
   {
     "nameId": "2025-07-08-547edfb7-n3",
-    "episodeId": "2025-07-08-547edfb7",
-    "date": "2025-07-08",
-    "ticker": "IQV",
-    "company": "IQVIA Holdings Inc.",
-    "assetType": "stock",
-    "mentionType": "caller_question",
-    "decision": "neutral",
-    "confidence": 0.7,
-    "reasoning": "YouTube commenter asked if IQV is an opportunity at current levels. Luke noted the stock is down 17% YTD (underperforming the healthcare sector), trading at a cheap 13.2x forward P/E, with decent fundamentals (revenue growth, AI partnerships with Nvidia). However, he emphasized poor momentum and said to wait for a technical turn before buying.",
-    "quote": "So when you start to see a technical turn here, this might be a decent name to invest in.",
-    "context": "YouTube question on whether IQV (life sciences support company) is a buy at current levels; Luke said wait for momentum to improve.",
-    "perf": {
-      "benchmark": "^GSPC",
-      "symbol": "IQV",
-      "priceAtMention": 164.47,
-      "priceDate": "2025-07-08",
-      "p3m": {
-        "date": "2025-10-07",
-        "targetDate": "2025-10-07",
-        "price": 200.86,
-        "return": 22.13,
-        "benchReturn": 7.86,
-        "alpha": 14.27,
-        "status": "complete"
-      },
-      "p6m": {
-        "date": "2026-01-07",
-        "targetDate": "2026-01-07",
-        "price": 244.29,
-        "return": 48.53,
-        "benchReturn": 11.17,
-        "alpha": 37.36,
-        "status": "complete"
-      },
-      "p9m": {
-        "date": "2026-04-08",
-        "targetDate": "2026-04-08",
-        "price": 172.54,
-        "return": 4.91,
-        "benchReturn": 8.95,
-        "alpha": -4.04,
-        "status": "complete"
-      },
-      "p12m": {
-        "date": "2026-07-08",
-        "targetDate": "2026-07-08",
-        "price": 203.79,
-        "return": 23.91,
-        "benchReturn": 20.19,
-        "alpha": 3.72,
-        "status": "complete"
-      }
-    },
-    "resolved": true,
-    "sector": "Healthcare",
-    "industry": "Diagnostics & Research"
-  },
-  {
-    "nameId": "2025-07-08-547edfb7-n2",
     "episodeId": "2025-07-08-547edfb7",
     "date": "2025-07-08",
     "ticker": "REZ",
@@ -337286,57 +335783,82 @@
     "mentionType": "caller_question",
     "decision": "buy",
     "confidence": 0.8,
-    "reasoning": "Caller Richard asked about REZ for diversified REIT exposure (residential and commercial). Luke confirmed it is a multi-sector REIT ETF (apartments, healthcare, self-storage, single-family homes) with broad diversification, a 3.56% yield, and an inline 0.48% expense ratio. He noted some concentration risk but said it does a 'pretty decent job' of meeting the caller's goal, especially for long-term investment.",
-    "quote": "I think that it does a pretty decent job of attacking the goal you have, especially if it's a longer-term investment... I think it's a pretty decent ETF.",
-    "context": "Caller sought a diversified REIT ETF with both residential and commercial exposure; Luke endorsed REZ for that purpose.",
-    "perf": {
-      "benchmark": "^GSPC",
-      "symbol": "REZ",
-      "priceAtMention": 80.0643,
-      "priceDate": "2025-07-08",
-      "p3m": {
-        "date": "2025-10-07",
-        "targetDate": "2025-10-07",
-        "price": 81.4649,
-        "return": 1.75,
-        "benchReturn": 7.86,
-        "alpha": -6.11,
-        "status": "complete"
-      },
-      "p6m": {
-        "date": "2026-01-07",
-        "targetDate": "2026-01-07",
-        "price": 81.8117,
-        "return": 2.18,
-        "benchReturn": 11.17,
-        "alpha": -8.99,
-        "status": "complete"
-      },
-      "p9m": {
-        "date": "2026-04-08",
-        "targetDate": "2026-04-08",
-        "price": 85.3218,
-        "return": 6.57,
-        "benchReturn": 8.95,
-        "alpha": -2.38,
-        "status": "complete"
-      },
-      "p12m": {
-        "date": "2026-07-08",
-        "targetDate": "2026-07-08",
-        "price": 95.0367,
-        "return": 18.7,
-        "benchReturn": 20.19,
-        "alpha": -1.49,
-        "status": "complete"
-      }
-    },
-    "resolved": true,
-    "sector": "ETF",
-    "industry": null
+    "reasoning": "Caller Richard asked if REZ is a good entry point for a diversified REIT ETF with both commercial and residential exposure. Luke confirms REZ is a multi-sector REIT ETF (apartments, healthcare, self-storage, single-family homes), managed by BlackRock, with an inline expense ratio (48 bps), slightly higher dividend yield (3.56%), and quarterly 22.5% cap per stock for diversification. He concludes: 'I think that it does a pretty decent job of attacking the goal you have, especially if it's a longer-term investment… I think it's a pretty decent ETF.' This is a clear positive recommendation for the caller's goal.",
+    "quote": "I think that it does a pretty decent job of attacking the goal you have, especially if it's a longer-term investment… I think it's a pretty decent ETF.",
+    "context": "Caller sought a diversified REIT ETF with commercial and residential exposure; Luke endorsed REZ for that purpose."
   },
   {
-    "nameId": "2025-07-08-547edfb7-n16",
+    "nameId": "2025-07-08-547edfb7-n21",
+    "episodeId": "2025-07-08-547edfb7",
+    "date": "2025-07-08",
+    "ticker": "NVDA",
+    "company": "NVIDIA",
+    "assetType": "stock",
+    "mentionType": "market_recap",
+    "decision": "neutral",
+    "confidence": 0.85,
+    "reasoning": "Luke mentions IQVIA 'started to leverage their relationship with Nvidia' to build AI-enabled healthcare services. This is an illustrative mention of a partnership, not an opinion on NVDA.",
+    "quote": "They also started to leverage their relationship with Nvidia and build out some of what they've been trying to do, which has increased their AI enabled healthcare services.",
+    "context": "Mentioned as a partner of IQVIA in AI healthcare services."
+  },
+  {
+    "nameId": "2025-07-08-547edfb7-n20",
+    "episodeId": "2025-07-08-547edfb7",
+    "date": "2025-07-08",
+    "ticker": "EQR",
+    "company": "Equity Residential",
+    "assetType": "stock",
+    "mentionType": "market_recap",
+    "decision": "neutral",
+    "confidence": 0.8,
+    "reasoning": "Luke mentions Equity Residential in passing as a beneficiary of falling apartment vacancies and rising rents in the context of the first-time homebuyer crisis. This is an illustrative mention, not a buy call.",
+    "quote": "Falling apartment vacancies, rising rents, favor rates, equity residential rates, property rates.",
+    "context": "Mentioned as a beneficiary of tight rental market conditions."
+  },
+  {
+    "nameId": "2025-07-08-547edfb7-n2",
+    "episodeId": "2025-07-08-547edfb7",
+    "date": "2025-07-08",
+    "ticker": "IQVH",
+    "company": "IQVIA Holdings",
+    "assetType": "stock",
+    "mentionType": "caller_question",
+    "decision": "neutral",
+    "confidence": 0.72,
+    "reasoning": "YouTube comment asked about IQV. Luke notes the stock is down 17% YTD, underperforming its industry by 20.6%, but has decent fundamentals (revenue growth 6.8% YoY, strong cash flow, low debt, cheap valuation 13.2× forward P/E). He says 'from a momentum perspective, this is not a name you would want to buy, because it is underperforming pretty broadly… But from a revenue growth, from an industry growth, from a balance sheet perspective… it doesn't look too bad, and it looks pretty cheap. So when you start to see a technical turn here, this might be a decent name to invest in.' This is a wait-for-a-turn, not a buy-now call.",
+    "quote": "When you start to see a technical turn here, this might be a decent name to invest in.",
+    "context": "YouTube question on IQVIA; Luke highlighted poor momentum but solid fundamentals and cheap valuation, advising to wait for a technical turn."
+  },
+  {
+    "nameId": "2025-07-08-547edfb7-n19",
+    "episodeId": "2025-07-08-547edfb7",
+    "date": "2025-07-08",
+    "ticker": "PSA",
+    "company": "Public Storage",
+    "assetType": "stock",
+    "mentionType": "market_recap",
+    "decision": "neutral",
+    "confidence": 0.85,
+    "reasoning": "Luke mentions Public Storage as the second-largest holding (~8.84% exposure) in the REZ ETF when explaining the fund's composition. This is an illustrative mention, not an opinion on PSA itself.",
+    "quote": "The top two being well tower in public storage… about eight point eight four percent exposure to public storage.",
+    "context": "Mentioned as second-largest holding in REZ ETF breakdown."
+  },
+  {
+    "nameId": "2025-07-08-547edfb7-n18",
+    "episodeId": "2025-07-08-547edfb7",
+    "date": "2025-07-08",
+    "ticker": "WELL",
+    "company": "Welltower Inc.",
+    "assetType": "stock",
+    "mentionType": "market_recap",
+    "decision": "neutral",
+    "confidence": 0.85,
+    "reasoning": "Luke mentions Welltower as the top holding (~18.9% exposure) in the REZ ETF when explaining the fund's composition. This is an illustrative mention, not an opinion on WELL itself.",
+    "quote": "The top two being well tower in public storage. Well, instead of about eighteen point nine percent exposure to well tower.",
+    "context": "Mentioned as top holding in REZ ETF breakdown."
+  },
+  {
+    "nameId": "2025-07-08-547edfb7-n17",
     "episodeId": "2025-07-08-547edfb7",
     "date": "2025-07-08",
     "ticker": "CL=F",
@@ -337344,58 +335866,13 @@
     "assetType": "commodity",
     "mentionType": "market_recap",
     "decision": "neutral",
-    "confidence": 0.9,
-    "reasoning": "Luke noted crude oil settled up 1.4% despite OPEC+ announcing a larger-than-expected production hike for August. No investment opinion, just a market recap and surprise at the price move.",
-    "quote": "Big surprise from the top line for me, crude oil settling up a one point four percent percent that is, despite over the weekend, OPEC plus saying, well, we're going to have a larger than expected production hike for August.",
-    "context": "Daily market recap; crude oil up 1.4% despite OPEC+ production hike announcement.",
-    "perf": {
-      "benchmark": null,
-      "symbol": "CL=F",
-      "priceAtMention": 68.33,
-      "priceDate": "2025-07-08",
-      "p3m": {
-        "date": "2025-10-07",
-        "targetDate": "2025-10-07",
-        "price": 61.73,
-        "return": -9.66,
-        "benchReturn": null,
-        "alpha": null,
-        "status": "complete"
-      },
-      "p6m": {
-        "date": "2026-01-07",
-        "targetDate": "2026-01-07",
-        "price": 55.99,
-        "return": -18.06,
-        "benchReturn": null,
-        "alpha": null,
-        "status": "complete"
-      },
-      "p9m": {
-        "date": "2026-04-08",
-        "targetDate": "2026-04-08",
-        "price": 94.41,
-        "return": 38.17,
-        "benchReturn": null,
-        "alpha": null,
-        "status": "complete"
-      },
-      "p12m": {
-        "date": "2026-07-08",
-        "targetDate": "2026-07-08",
-        "price": 73.52,
-        "return": 7.6,
-        "benchReturn": null,
-        "alpha": null,
-        "status": "complete"
-      }
-    },
-    "resolved": true,
-    "sector": "Commodities",
-    "industry": null
+    "confidence": 0.95,
+    "reasoning": "Luke recaps that crude oil settled up 1.4% despite OPEC+ announcing a larger-than-expected production hike. This is a price-move and news recap, no opinion.",
+    "quote": "Crude oil settling up a one point four percent… despite over the weekend, OPEC plus saying, well, we're going to have a larger than expected production hike for August.",
+    "context": "Daily commodities and OPEC+ news recap."
   },
   {
-    "nameId": "2025-07-08-547edfb7-n15",
+    "nameId": "2025-07-08-547edfb7-n16",
     "episodeId": "2025-07-08-547edfb7",
     "date": "2025-07-08",
     "ticker": "GC=F",
@@ -337403,291 +335880,80 @@
     "assetType": "commodity",
     "mentionType": "market_recap",
     "decision": "neutral",
+    "confidence": 0.95,
+    "reasoning": "Luke recaps that gold finished 'just fractionally lower' on the day. This is a price-move recap, no opinion.",
+    "quote": "Gold finish just fractionally lower ending bit off of the worst levels that we saw trading throughout the day.",
+    "context": "Daily commodities recap."
+  },
+  {
+    "nameId": "2025-07-08-547edfb7-n15",
+    "episodeId": "2025-07-08-547edfb7",
+    "date": "2025-07-08",
+    "ticker": "TSLA",
+    "company": "Tesla",
+    "assetType": "stock",
+    "mentionType": "market_recap",
+    "decision": "neutral",
     "confidence": 0.9,
-    "reasoning": "Luke mentioned gold finished 'just fractionally lower' on the day, ending off worst levels. No investment opinion, just a market recap.",
-    "quote": "At the same time, dollar index was up about a thirty and gold finish just fractionally lower ending bit off of the worst levels that we saw trading throughout the day.",
-    "context": "Daily market recap; gold slightly lower.",
-    "perf": {
-      "benchmark": null,
-      "symbol": "GC=F",
-      "priceAtMention": 3316.8999,
-      "priceDate": "2025-07-08",
-      "p3m": {
-        "date": "2025-10-07",
-        "targetDate": "2025-10-07",
-        "price": 4004.3999,
-        "return": 20.73,
-        "benchReturn": null,
-        "alpha": null,
-        "status": "complete"
-      },
-      "p6m": {
-        "date": "2026-01-07",
-        "targetDate": "2026-01-07",
-        "price": 4462.5,
-        "return": 34.54,
-        "benchReturn": null,
-        "alpha": null,
-        "status": "complete"
-      },
-      "p9m": {
-        "date": "2026-04-08",
-        "targetDate": "2026-04-08",
-        "price": 4777.2002,
-        "return": 44.03,
-        "benchReturn": null,
-        "alpha": null,
-        "status": "complete"
-      },
-      "p12m": {
-        "date": "2026-07-08",
-        "targetDate": "2026-07-08",
-        "price": 4082.3999,
-        "return": 23.08,
-        "benchReturn": null,
-        "alpha": null,
-        "status": "complete"
-      }
-    },
-    "resolved": true,
-    "sector": "Commodities",
-    "industry": null
+    "reasoning": "Luke mentions Tesla was 'the big decliner' among big tech on the day. This is a price-move recap, no opinion.",
+    "quote": "Big tech. Bit lower, pretty broadly lower Tesla though, the big decliner from that subgroup.",
+    "context": "Daily market performance recap."
   },
   {
     "nameId": "2025-07-08-547edfb7-n14",
     "episodeId": "2025-07-08-547edfb7",
     "date": "2025-07-08",
-    "ticker": "TSLA",
-    "company": "Tesla, Inc.",
-    "assetType": "stock",
+    "ticker": "IWM",
+    "company": "Russell 2000 ETF",
+    "assetType": "etf",
     "mentionType": "market_recap",
     "decision": "neutral",
-    "confidence": 0.85,
-    "reasoning": "Luke mentioned Tesla was the 'big decliner' among big tech stocks on the day. No investment opinion, just a market recap of the day's underperformers.",
-    "quote": "Big tech. Bit lower, pretty broadly lower Tesla though, the big decliner from that subgroup.",
-    "context": "Daily market recap; Tesla was a notable decliner among big tech.",
-    "perf": {
-      "benchmark": "^GSPC",
-      "symbol": "TSLA",
-      "priceAtMention": 297.81,
-      "priceDate": "2025-07-08",
-      "p3m": {
-        "date": "2025-10-07",
-        "targetDate": "2025-10-07",
-        "price": 433.09,
-        "return": 45.42,
-        "benchReturn": 7.86,
-        "alpha": 37.56,
-        "status": "complete"
-      },
-      "p6m": {
-        "date": "2026-01-07",
-        "targetDate": "2026-01-07",
-        "price": 431.41,
-        "return": 44.86,
-        "benchReturn": 11.17,
-        "alpha": 33.69,
-        "status": "complete"
-      },
-      "p9m": {
-        "date": "2026-04-08",
-        "targetDate": "2026-04-08",
-        "price": 343.25,
-        "return": 15.26,
-        "benchReturn": 8.95,
-        "alpha": 6.31,
-        "status": "complete"
-      },
-      "p12m": {
-        "date": "2026-07-08",
-        "targetDate": "2026-07-08",
-        "price": 394.06,
-        "return": 32.32,
-        "benchReturn": 20.19,
-        "alpha": 12.13,
-        "status": "complete"
-      }
-    },
-    "resolved": true,
-    "sector": "Consumer Discretionary",
-    "industry": "Auto Manufacturers"
+    "confidence": 0.95,
+    "reasoning": "Luke recaps that the Russell 2000 small-cap index was down 1.55% on the day. This is a market-recap mention, no opinion.",
+    "quote": "Russell do thousand small caps down at one point five five percent.",
+    "context": "Daily market performance recap."
   },
   {
     "nameId": "2025-07-08-547edfb7-n13",
     "episodeId": "2025-07-08-547edfb7",
     "date": "2025-07-08",
     "ticker": "QQQ",
-    "company": "Invesco QQQ Trust (Nasdaq-100 ETF)",
+    "company": "Nasdaq-100 ETF",
     "assetType": "etf",
     "mentionType": "market_recap",
     "decision": "neutral",
-    "confidence": 0.9,
-    "reasoning": "Luke mentioned the Nasdaq was down 0.92% (92 basis points) on the day, retreating from prior session record highs. No investment opinion, just a market recap.",
-    "quote": "Nasdaq down ninety two... The S&P- five hundred and NASDAQ both retreated today from their prior sessions record highs.",
-    "context": "Daily market recap; Nasdaq down 0.92% after hitting record highs.",
-    "perf": {
-      "benchmark": "^GSPC",
-      "symbol": "QQQ",
-      "priceAtMention": 549.1204,
-      "priceDate": "2025-07-08",
-      "p3m": {
-        "date": "2025-10-07",
-        "targetDate": "2025-10-07",
-        "price": 601.683,
-        "return": 9.57,
-        "benchReturn": 7.86,
-        "alpha": 1.71,
-        "status": "complete"
-      },
-      "p6m": {
-        "date": "2026-01-07",
-        "targetDate": "2026-01-07",
-        "price": 621.902,
-        "return": 13.25,
-        "benchReturn": 11.17,
-        "alpha": 2.08,
-        "status": "complete"
-      },
-      "p9m": {
-        "date": "2026-04-08",
-        "targetDate": "2026-04-08",
-        "price": 604.7945,
-        "return": 10.14,
-        "benchReturn": 8.95,
-        "alpha": 1.19,
-        "status": "complete"
-      },
-      "p12m": {
-        "date": "2026-07-08",
-        "targetDate": "2026-07-08",
-        "price": 710.6995,
-        "return": 29.43,
-        "benchReturn": 20.19,
-        "alpha": 9.24,
-        "status": "complete"
-      }
-    },
-    "resolved": true,
-    "sector": "ETF",
-    "industry": null
+    "confidence": 0.95,
+    "reasoning": "Luke recaps that the Nasdaq was down 0.92% on the day. This is a market-recap mention, no opinion.",
+    "quote": "The Dow down ninety four basis points, S&P five hundred down seventy nine, Nasdaq down ninety two.",
+    "context": "Daily market performance recap."
   },
   {
     "nameId": "2025-07-08-547edfb7-n12",
     "episodeId": "2025-07-08-547edfb7",
     "date": "2025-07-08",
     "ticker": "SPY",
-    "company": "SPDR S&P 500 ETF Trust",
+    "company": "S&P 500 ETF",
     "assetType": "etf",
     "mentionType": "market_recap",
     "decision": "neutral",
-    "confidence": 0.9,
-    "reasoning": "Luke mentioned the S&P 500 was down 0.79% (79 basis points) on the day, retreating from prior session record highs. No investment opinion, just a market recap.",
-    "quote": "The point of this show is not to talk about the Fourth of July in order to talk about fireworks. It's to talk about the markets... U.S. stocks finishing a bit lower, though ending off of their best worst levels. That is, the Dow down ninety four basis points, S&P five hundred down seventy nine...",
-    "context": "Daily market recap; S&P 500 down 0.79% after hitting record highs.",
-    "perf": {
-      "benchmark": "^GSPC",
-      "symbol": "SPY",
-      "priceAtMention": 612.022,
-      "priceDate": "2025-07-08",
-      "p3m": {
-        "date": "2025-10-07",
-        "targetDate": "2025-10-07",
-        "price": 661.9781,
-        "return": 8.16,
-        "benchReturn": 7.86,
-        "alpha": 0.3,
-        "status": "complete"
-      },
-      "p6m": {
-        "date": "2026-01-07",
-        "targetDate": "2026-01-07",
-        "price": 684.2357,
-        "return": 11.8,
-        "benchReturn": 11.17,
-        "alpha": 0.63,
-        "status": "complete"
-      },
-      "p9m": {
-        "date": "2026-04-08",
-        "targetDate": "2026-04-08",
-        "price": 672.6027,
-        "return": 9.9,
-        "benchReturn": 8.95,
-        "alpha": 0.95,
-        "status": "complete"
-      },
-      "p12m": {
-        "date": "2026-07-08",
-        "targetDate": "2026-07-08",
-        "price": 743.5536,
-        "return": 21.49,
-        "benchReturn": 20.19,
-        "alpha": 1.3,
-        "status": "complete"
-      }
-    },
-    "resolved": true,
-    "sector": "ETF",
-    "industry": null
+    "confidence": 0.95,
+    "reasoning": "Luke recaps that the S&P 500 was down 0.79% on the day, retreating from prior session record highs. This is a market-recap mention, no opinion.",
+    "quote": "The Dow down ninety four basis points, S&P five hundred down seventy nine, Nasdaq down ninety two.",
+    "context": "Daily market performance recap."
   },
   {
     "nameId": "2025-07-08-547edfb7-n11",
     "episodeId": "2025-07-08-547edfb7",
     "date": "2025-07-08",
     "ticker": "HMC",
-    "company": "Honda Motor Co., Ltd.",
+    "company": "Honda Motor Co.",
     "assetType": "stock",
     "mentionType": "market_recap",
     "decision": "neutral",
-    "confidence": 0.85,
-    "reasoning": "Luke mentioned Honda's stock fell about 4% on the day following the announcement of 25% tariffs on Japan. No opinion on the stock itself, just a price reaction to tariff news.",
-    "quote": "You saw companies like Toyota and Honda have their socks fall off by about four percent.",
-    "context": "Market reaction to new 25% tariffs on Japan; Honda stock fell ~4%.",
-    "perf": {
-      "benchmark": "^GSPC",
-      "symbol": "HMC",
-      "priceAtMention": 29.77,
-      "priceDate": "2025-07-08",
-      "p3m": {
-        "date": "2025-10-07",
-        "targetDate": "2025-10-07",
-        "price": 31.74,
-        "return": 6.62,
-        "benchReturn": 7.86,
-        "alpha": -1.24,
-        "status": "complete"
-      },
-      "p6m": {
-        "date": "2026-01-07",
-        "targetDate": "2026-01-07",
-        "price": 29.27,
-        "return": -1.68,
-        "benchReturn": 11.17,
-        "alpha": -12.85,
-        "status": "complete"
-      },
-      "p9m": {
-        "date": "2026-04-08",
-        "targetDate": "2026-04-08",
-        "price": 24.5,
-        "return": -17.7,
-        "benchReturn": 8.95,
-        "alpha": -26.65,
-        "status": "complete"
-      },
-      "p12m": {
-        "date": "2026-07-08",
-        "targetDate": "2026-07-08",
-        "price": 27.73,
-        "return": -6.85,
-        "benchReturn": 20.19,
-        "alpha": -27.04,
-        "status": "complete"
-      }
-    },
-    "resolved": true,
-    "sector": "Consumer Discretionary",
-    "industry": "Auto Manufacturers"
+    "confidence": 0.9,
+    "reasoning": "Luke mentions Honda's stock fell ~4% on the day following the announcement of 25% tariffs on Japan. This is a price-move recap, not an investment opinion.",
+    "quote": "You saw companies like Toyota and Honda have their stocks fall off by about four percent.",
+    "context": "Market recap of tariff impact on Japanese automakers."
   },
   {
     "nameId": "2025-07-08-547edfb7-n10",
@@ -337698,176 +335964,55 @@
     "assetType": "stock",
     "mentionType": "market_recap",
     "decision": "neutral",
-    "confidence": 0.85,
-    "reasoning": "Luke mentioned Toyota's stock fell about 4% on the day following the announcement of 25% tariffs on Japan. No opinion on the stock itself, just a price reaction to tariff news.",
-    "quote": "on the back of this, right? You saw this market movement today. You saw companies like Toyota and Honda have their socks fall off by about four percent.",
-    "context": "Market reaction to new 25% tariffs on Japan; Toyota stock fell ~4%.",
-    "perf": {
-      "benchmark": "^GSPC",
-      "symbol": "TM",
-      "priceAtMention": 170.2,
-      "priceDate": "2025-07-08",
-      "p3m": {
-        "date": "2025-10-07",
-        "targetDate": "2025-10-07",
-        "price": 199.89,
-        "return": 17.44,
-        "benchReturn": 7.86,
-        "alpha": 9.58,
-        "status": "complete"
-      },
-      "p6m": {
-        "date": "2026-01-07",
-        "targetDate": "2026-01-07",
-        "price": 213.33,
-        "return": 25.34,
-        "benchReturn": 11.17,
-        "alpha": 14.17,
-        "status": "complete"
-      },
-      "p9m": {
-        "date": "2026-04-08",
-        "targetDate": "2026-04-08",
-        "price": 215,
-        "return": 26.32,
-        "benchReturn": 8.95,
-        "alpha": 17.37,
-        "status": "complete"
-      },
-      "p12m": {
-        "date": "2026-07-08",
-        "targetDate": "2026-07-08",
-        "price": 177.15,
-        "return": 4.08,
-        "benchReturn": 20.19,
-        "alpha": -16.11,
-        "status": "complete"
-      }
-    },
-    "resolved": true,
-    "sector": "Consumer Discretionary",
-    "industry": "Auto Manufacturers"
+    "confidence": 0.9,
+    "reasoning": "Luke mentions Toyota's stock fell ~4% on the day following the announcement of 25% tariffs on Japan. This is a price-move recap, not an investment opinion.",
+    "quote": "You saw companies like Toyota and Honda have their stocks fall off by about four percent.",
+    "context": "Market recap of tariff impact on Japanese automakers."
   },
   {
     "nameId": "2025-07-08-547edfb7-n1",
     "episodeId": "2025-07-08-547edfb7",
     "date": "2025-07-08",
     "ticker": "RMS.PA",
-    "company": "Hermès International",
+    "company": "Hermès",
     "assetType": "stock",
     "mentionType": "market_recap",
     "decision": "neutral",
     "confidence": 0.5,
-    "reasoning": "Mentioned only as an example in the ticker resolution instructions; no actual discussion in the episode.",
+    "reasoning": "Hermès is mentioned only in the analyst's instructions as an example of ticker resolution (Hermès → RMS.PA). It does not appear in the transcript at all. No opinion or call.",
     "quote": "",
-    "context": "Example ticker in the instructions, not discussed in episode.",
-    "perf": {
-      "benchmark": "^GSPC",
-      "symbol": "RMS.PA",
-      "priceAtMention": 2380.0176,
-      "priceDate": "2025-07-08",
-      "p3m": {
-        "date": "2025-10-07",
-        "targetDate": "2025-10-07",
-        "price": 2093.9006,
-        "return": -12.02,
-        "benchReturn": 7.86,
-        "alpha": -19.88,
-        "status": "complete"
-      },
-      "p6m": {
-        "date": "2026-01-07",
-        "targetDate": "2026-01-07",
-        "price": 2080.0403,
-        "return": -12.6,
-        "benchReturn": 11.17,
-        "alpha": -23.77,
-        "status": "complete"
-      },
-      "p9m": {
-        "date": "2026-04-08",
-        "targetDate": "2026-04-08",
-        "price": 1754.4481,
-        "return": -26.28,
-        "benchReturn": 8.95,
-        "alpha": -35.23,
-        "status": "complete"
-      },
-      "p12m": {
-        "date": "2026-07-08",
-        "targetDate": "2026-07-08",
-        "price": 1570.5,
-        "return": -34.01,
-        "benchReturn": 20.19,
-        "alpha": -54.2,
-        "status": "complete"
-      }
-    },
-    "resolved": true,
-    "sector": "Consumer Discretionary",
-    "industry": "Luxury Goods"
+    "context": "Not mentioned in transcript."
   },
   {
     "nameId": "2025-07-08-547edfb7-n0",
     "episodeId": "2025-07-08-547edfb7",
     "date": "2025-07-08",
     "ticker": "FCX",
-    "company": "Freeport-McMoRan Inc.",
+    "company": "Freeport-McMoRan",
     "assetType": "stock",
     "mentionType": "caller_question",
     "decision": "neutral",
-    "confidence": 0.75,
-    "reasoning": "Caller asked about FCX as a copper play. Luke noted the company is a good copper/gold miner but highlighted significant tariff risk from Indonesian (41%) and South American (15%) operations. He suggested waiting to see how tariff announcements shake out in coming weeks before accumulating, and noted the valuation is a bit expensive at 23.2x forward P/E. He said to keep it on a watch list.",
-    "quote": "Either way, though, freeport and more and is a good name, trading at a little bit of an expensive valuation, twenty three point two times forward looking earnings. So a little expensive for now, but I would certainly keep it on my watch list, see how things progress in the coming weeks.",
-    "context": "Caller asked about FCX as a copper play tied to semiconductor demand; Luke discussed tariff risks and valuation.",
-    "perf": {
-      "benchmark": "^GSPC",
-      "symbol": "FCX",
-      "priceAtMention": 45.5291,
-      "priceDate": "2025-07-08",
-      "p3m": {
-        "date": "2025-10-07",
-        "targetDate": "2025-10-07",
-        "price": 40.1705,
-        "return": -11.77,
-        "benchReturn": 7.86,
-        "alpha": -19.63,
-        "status": "complete"
-      },
-      "p6m": {
-        "date": "2026-01-07",
-        "targetDate": "2026-01-07",
-        "price": 54.9879,
-        "return": 20.78,
-        "benchReturn": 11.17,
-        "alpha": 9.61,
-        "status": "complete"
-      },
-      "p9m": {
-        "date": "2026-04-08",
-        "targetDate": "2026-04-08",
-        "price": 64.6601,
-        "return": 42.02,
-        "benchReturn": 8.95,
-        "alpha": 33.07,
-        "status": "complete"
-      },
-      "p12m": {
-        "date": "2026-07-08",
-        "targetDate": "2026-07-08",
-        "price": 57.2372,
-        "return": 25.72,
-        "benchReturn": 20.19,
-        "alpha": 5.53,
-        "status": "complete"
-      }
-    },
-    "resolved": true,
-    "sector": "Materials",
-    "industry": "Copper"
+    "confidence": 0.78,
+    "reasoning": "Caller asked about FCX as a copper play. Luke notes the company is a good copper/gold miner but flags significant tariff risk from Indonesian (41%) and South American (15%) operations. He says 'if you want a copper play… you can slowly accumulate here' but immediately adds 'I would wait to see how the next week or so shakes out in terms of what the numbers… may look like.' He also calls the valuation 'a little expensive' (23.2× forward P/E) and advises keeping it on a watchlist. This is a hedged, wait-and-see answer with no conviction to buy now.",
+    "quote": "I would certainly keep it on my watch list, see how things progress in the coming weeks.",
+    "context": "Caller asked about FCX as a copper play for semiconductor demand; Luke discussed tariff risks from Indonesia and South America."
   },
   {
     "nameId": "2025-07-04-a966fc18-n9",
+    "episodeId": "2025-07-04-a966fc18",
+    "date": "2025-07-04",
+    "ticker": "GLD",
+    "company": "SPDR Gold Shares ETF",
+    "assetType": "etf",
+    "mentionType": "market_recap",
+    "decision": "neutral",
+    "confidence": 0.85,
+    "reasoning": "Justin contrasts owning physical gold (what central banks want) vs. paper gold like GLD. He says 'not just owning a paper gold is you own GLD, for example… No, they want to own the gold in their country, hold it in their country.' This is an illustrative mention, not a call on GLD.",
+    "quote": "not just owning a paper gold is you own GLD, for example. Are you own a gold mine? No, they want to own the gold in their country, hold it in their country.",
+    "context": "Central banks prefer physical gold over ETFs"
+  },
+  {
+    "nameId": "2025-07-04-a966fc18-n8",
     "episodeId": "2025-07-04-a966fc18",
     "date": "2025-07-04",
     "ticker": "BTC-USD",
@@ -337875,114 +336020,10 @@
     "assetType": "crypto",
     "mentionType": "market_recap",
     "decision": "neutral",
-    "confidence": 0.75,
-    "reasoning": "Justin mentions the UBS survey finding that central banks see crypto assets as benefiting from global shifts over the next five years. No direct buy/sell opinion from Justin—he's reporting survey results.",
+    "confidence": 0.8,
+    "reasoning": "Justin mentions the UBS survey finding that central banks see crypto assets as benefiting from global shifts over the next five years. He does not volunteer his own opinion on Bitcoin; this is a recap of survey results.",
     "quote": "Over the next five years, Missouri managers believe that the euro will benefit the most from these global shifts… Followed by the Red Mimbe as well as crypto assets.",
-    "context": "",
-    "perf": {
-      "benchmark": "BTC-USD",
-      "symbol": "BTC-USD",
-      "priceAtMention": 108034.3359,
-      "priceDate": "2025-07-04",
-      "p3m": {
-        "date": "2025-10-03",
-        "targetDate": "2025-10-03",
-        "price": 122266.5313,
-        "return": 13.17,
-        "benchReturn": 13.17,
-        "alpha": 0,
-        "status": "complete"
-      },
-      "p6m": {
-        "date": "2026-01-03",
-        "targetDate": "2026-01-03",
-        "price": 90603.1875,
-        "return": -16.13,
-        "benchReturn": -16.13,
-        "alpha": 0,
-        "status": "complete"
-      },
-      "p9m": {
-        "date": "2026-04-04",
-        "targetDate": "2026-04-04",
-        "price": 67290.5156,
-        "return": -37.71,
-        "benchReturn": -37.71,
-        "alpha": 0,
-        "status": "complete"
-      },
-      "p12m": {
-        "date": "2026-07-04",
-        "targetDate": "2026-07-04",
-        "price": 63088.3047,
-        "return": -41.6,
-        "benchReturn": -41.6,
-        "alpha": 0,
-        "status": "complete"
-      }
-    },
-    "resolved": true,
-    "sector": "Crypto",
-    "industry": null
-  },
-  {
-    "nameId": "2025-07-04-a966fc18-n8",
-    "episodeId": "2025-07-04-a966fc18",
-    "date": "2025-07-04",
-    "ticker": "DX-Y.NYB",
-    "company": "U.S. Dollar Index",
-    "assetType": "index",
-    "mentionType": "host_opinion",
-    "decision": "avoid",
-    "confidence": 0.9,
-    "reasoning": "Justin's main focus point is the dollar's worst start in 50 years (down ~11% H1 2025). He explains fiscal dominance, inflation, and central bank diversification away from the dollar. He says shorting the dollar outperformed the S&P in H1 and expects continued weakness: 'the likely path forward to look at the fiscal dominance that we are in… you inflate it with a debt, you weaken the dollar, you weaken the currency so that the debt becomes more palatable.'",
-    "quote": "the likely path forward to look at the fiscal dominance that we are in… you inflate it with a debt, you weaken the dollar, you weaken the currency so that the debt becomes more palatable.",
-    "context": "",
-    "perf": {
-      "benchmark": "^GSPC",
-      "symbol": "DX-Y.NYB",
-      "priceAtMention": 97.18,
-      "priceDate": "2025-07-03",
-      "p3m": {
-        "date": "2025-10-03",
-        "targetDate": "2025-10-03",
-        "price": 97.72,
-        "return": 0.56,
-        "benchReturn": 6.95,
-        "alpha": -6.39,
-        "status": "complete"
-      },
-      "p6m": {
-        "date": "2026-01-05",
-        "targetDate": "2026-01-03",
-        "price": 98.27,
-        "return": 1.12,
-        "benchReturn": 9.92,
-        "alpha": -8.8,
-        "status": "complete"
-      },
-      "p9m": {
-        "date": "2026-04-06",
-        "targetDate": "2026-04-04",
-        "price": 99.98,
-        "return": 2.88,
-        "benchReturn": 5.29,
-        "alpha": -2.41,
-        "status": "complete"
-      },
-      "p12m": {
-        "date": "2026-07-06",
-        "targetDate": "2026-07-04",
-        "price": 100.85,
-        "return": 3.78,
-        "benchReturn": 20.04,
-        "alpha": -16.26,
-        "status": "complete"
-      }
-    },
-    "resolved": true,
-    "sector": "Index",
-    "industry": null
+    "context": "UBS central bank survey on reserve diversification"
   },
   {
     "nameId": "2025-07-04-a966fc18-n7",
@@ -337993,55 +336034,10 @@
     "assetType": "commodity",
     "mentionType": "host_opinion",
     "decision": "buy",
-    "confidence": 0.8,
-    "reasoning": "Justin groups silver with gold and base metals as 'harder assets' that investors should own in the current inflationary, weak-dollar regime. Same reasoning as gold.",
+    "confidence": 0.85,
+    "reasoning": "Justin groups silver with gold and base metals as essential hard assets in the current environment. Same reasoning as gold—fiscal dominance, inflation, weak dollar.",
     "quote": "if you don't own harder assets like base metals, like precious metals, your portfolio is not complete in this environment.",
-    "context": "",
-    "perf": {
-      "benchmark": null,
-      "symbol": "SI=F",
-      "priceAtMention": 36.775,
-      "priceDate": "2025-07-04",
-      "p3m": {
-        "date": "2025-10-03",
-        "targetDate": "2025-10-03",
-        "price": 47.597,
-        "return": 29.43,
-        "benchReturn": null,
-        "alpha": null,
-        "status": "complete"
-      },
-      "p6m": {
-        "date": "2026-01-05",
-        "targetDate": "2026-01-03",
-        "price": 76.164,
-        "return": 107.11,
-        "benchReturn": null,
-        "alpha": null,
-        "status": "complete"
-      },
-      "p9m": {
-        "date": "2026-04-06",
-        "targetDate": "2026-04-04",
-        "price": 72.661,
-        "return": 97.58,
-        "benchReturn": null,
-        "alpha": null,
-        "status": "complete"
-      },
-      "p12m": {
-        "date": "2026-07-06",
-        "targetDate": "2026-07-04",
-        "price": 61.92,
-        "return": 68.38,
-        "benchReturn": null,
-        "alpha": null,
-        "status": "complete"
-      }
-    },
-    "resolved": true,
-    "sector": "Commodities",
-    "industry": null
+    "context": "Weak dollar, fiscal dominance, inflation"
   },
   {
     "nameId": "2025-07-04-a966fc18-n6",
@@ -338052,55 +336048,10 @@
     "assetType": "commodity",
     "mentionType": "host_opinion",
     "decision": "buy",
-    "confidence": 0.85,
-    "reasoning": "Justin repeatedly emphasizes owning gold as essential in the current inflationary, weak-dollar environment. He says 'if you don't own harder assets like base metals, like precious metals, your portfolio is not complete in this environment' and notes central banks are buying more gold. He also cites the UBS survey showing 39% of central banks plan to increase gold reserves domestically.",
+    "confidence": 0.9,
+    "reasoning": "Justin repeatedly emphasizes owning hard assets like gold in the current inflationary, weak-dollar environment. He says 'if you don't own harder assets like base metals, like precious metals, your portfolio is not complete in this environment' and notes central banks are buying gold, 39% plan to increase domestic gold reserves. This is a clear buy/own call.",
     "quote": "if you don't own harder assets like base metals, like precious metals, your portfolio is not complete in this environment.",
-    "context": "",
-    "perf": {
-      "benchmark": null,
-      "symbol": "GC=F",
-      "priceAtMention": 3346.5,
-      "priceDate": "2025-07-04",
-      "p3m": {
-        "date": "2025-10-03",
-        "targetDate": "2025-10-03",
-        "price": 3908.8999,
-        "return": 16.81,
-        "benchReturn": null,
-        "alpha": null,
-        "status": "complete"
-      },
-      "p6m": {
-        "date": "2026-01-05",
-        "targetDate": "2026-01-03",
-        "price": 4451.5,
-        "return": 33.02,
-        "benchReturn": null,
-        "alpha": null,
-        "status": "complete"
-      },
-      "p9m": {
-        "date": "2026-04-06",
-        "targetDate": "2026-04-04",
-        "price": 4684.7002,
-        "return": 39.99,
-        "benchReturn": null,
-        "alpha": null,
-        "status": "complete"
-      },
-      "p12m": {
-        "date": "2026-07-06",
-        "targetDate": "2026-07-04",
-        "price": 4167.5,
-        "return": 24.53,
-        "benchReturn": null,
-        "alpha": null,
-        "status": "complete"
-      }
-    },
-    "resolved": true,
-    "sector": "Commodities",
-    "industry": null
+    "context": "Weak dollar, fiscal dominance, central banks buying gold"
   },
   {
     "nameId": "2025-07-04-a966fc18-n5",
@@ -338112,57 +336063,26 @@
     "mentionType": "market_recap",
     "decision": "neutral",
     "confidence": 0.9,
-    "reasoning": "Justin mentions the S&P 500 was up ~5% in H1 2025 and up 0.8% on the day, comparing it to the dollar's decline. No buy/sell opinion—purely market recap.",
-    "quote": "S&P five hundred for example, S&P and the first half was up around five percent.",
-    "context": "",
-    "perf": {
-      "benchmark": "^GSPC",
-      "symbol": "SPY",
-      "priceAtMention": 616.9549,
-      "priceDate": "2025-07-03",
-      "p3m": {
-        "date": "2025-10-03",
-        "targetDate": "2025-10-03",
-        "price": 662.0672,
-        "return": 7.31,
-        "benchReturn": 6.95,
-        "alpha": 0.36,
-        "status": "complete"
-      },
-      "p6m": {
-        "date": "2026-01-05",
-        "targetDate": "2026-01-03",
-        "price": 682.3901,
-        "return": 10.61,
-        "benchReturn": 9.92,
-        "alpha": 0.69,
-        "status": "complete"
-      },
-      "p9m": {
-        "date": "2026-04-06",
-        "targetDate": "2026-04-04",
-        "price": 655.6088,
-        "return": 6.27,
-        "benchReturn": 5.29,
-        "alpha": 0.98,
-        "status": "complete"
-      },
-      "p12m": {
-        "date": "2026-07-06",
-        "targetDate": "2026-07-04",
-        "price": 749.4191,
-        "return": 21.47,
-        "benchReturn": 20.04,
-        "alpha": 1.43,
-        "status": "complete"
-      }
-    },
-    "resolved": true,
-    "sector": "ETF",
-    "industry": null
+    "reasoning": "Justin mentions 'S&P in the first half was up around five percent' as a comparison to the dollar's decline. This is a market-recap fact, not an opinion on SPY.",
+    "quote": "S&P in the first half was up around five percent.",
+    "context": "Market performance comparison in dollar discussion"
   },
   {
     "nameId": "2025-07-04-a966fc18-n4",
+    "episodeId": "2025-07-04-a966fc18",
+    "date": "2025-07-04",
+    "ticker": "AMH",
+    "company": "American Homes 4 Rent",
+    "assetType": "stock",
+    "mentionType": "caller_question",
+    "decision": "neutral",
+    "confidence": 0.75,
+    "reasoning": "YouTube commenter Jim asks if AMH is a good hold for the next decade. Justin notes FFO growth (17% this year, 5% next) but worries about a mixed housing market ahead and prefers apartment REITs for efficiency. He says 'I don't dislike it. But it's probably wouldn't be near the top of my list of REITs to own for the long term.' This is neutral—not a sell, but not enthusiastic.",
+    "quote": "I don't dislike it. But it's probably wouldn't be near the top of my list of REITs to own for the long term.",
+    "context": "Single-family rental REIT; commenter asks about decade-long hold"
+  },
+  {
+    "nameId": "2025-07-04-a966fc18-n3",
     "episodeId": "2025-07-04-a966fc18",
     "date": "2025-07-04",
     "ticker": "STLD",
@@ -338171,231 +336091,93 @@
     "mentionType": "caller_question",
     "decision": "buy",
     "confidence": 0.8,
-    "reasoning": "Caller is up 30–40% and asks if it's time to take profits. Justin praises STLD as 'one of the better steel companies from a profitability standpoint,' notes earnings expected to accelerate 32% next year, solid balance sheet, and share buybacks. He says 'I honestly have no issue with this I would probably continue to hold it… No reason to really sell it at this point. So I would hold steel dynamics.'",
+    "reasoning": "Caller is up 30–40% and asks if time to take profits. Justin says it's one of the better, most profitable steel companies, in long-term uptrend, earnings expected to accelerate 32% next year, solid balance sheet, buying back shares. He says 'I honestly have no issue with this I would probably continue to hold it… No reason to really sell it at this point. So I would hold steel dynamics.' The context is 'hold what you own' but the positive tone and 'no issue' suggest he likes it—neutral/hold.",
     "quote": "I honestly have no issue with this I would probably continue to hold it… No reason to really sell it at this point. So I would hold steel dynamics.",
-    "context": "",
-    "perf": {
-      "benchmark": "^GSPC",
-      "symbol": "STLD",
-      "priceAtMention": 131.3507,
-      "priceDate": "2025-07-03",
-      "p3m": {
-        "date": "2025-10-03",
-        "targetDate": "2025-10-03",
-        "price": 143.5495,
-        "return": 9.29,
-        "benchReturn": 6.95,
-        "alpha": 2.34,
-        "status": "complete"
-      },
-      "p6m": {
-        "date": "2026-01-05",
-        "targetDate": "2026-01-03",
-        "price": 170.504,
-        "return": 29.81,
-        "benchReturn": 9.92,
-        "alpha": 19.89,
-        "status": "complete"
-      },
-      "p9m": {
-        "date": "2026-04-06",
-        "targetDate": "2026-04-04",
-        "price": 175.7099,
-        "return": 33.77,
-        "benchReturn": 5.29,
-        "alpha": 28.48,
-        "status": "complete"
-      },
-      "p12m": {
-        "date": "2026-07-06",
-        "targetDate": "2026-07-04",
-        "price": 226.5276,
-        "return": 72.46,
-        "benchReturn": 20.04,
-        "alpha": 52.42,
-        "status": "complete"
-      }
-    },
-    "resolved": true,
-    "sector": "Materials",
-    "industry": "Steel"
+    "context": "Steel company; caller up 30–40% considering profit-taking"
   },
   {
-    "nameId": "2025-07-04-a966fc18-n3",
+    "nameId": "2025-07-04-a966fc18-n2",
     "episodeId": "2025-07-04-a966fc18",
     "date": "2025-07-04",
     "ticker": "FLO",
     "company": "Flowers Foods",
     "assetType": "stock",
     "mentionType": "caller_question",
-    "decision": "neutral",
-    "confidence": 0.65,
-    "reasoning": "Caller Chuck McLean cost-averaged in and is now down; asks if he's catching a falling knife. Justin notes slowing growth, rising debt (jumped from ~$1B to ~$2B), and a long downtrend from $30 to $16. He says 'This is a tough one… things are slightly improving on the chart, but not enough to get me excited' and advises a stop-loss: 'If it breaks below the recent low around fifteen seventy five or so, I would be out.'",
-    "quote": "This is a tough one. You know, I kind of follow the chart here. I would have an out though… things are slightly improving on the chart, but not enough to get me excited… If it breaks below the recent low around fifteen seventy five or so, I would be out.",
-    "context": "",
-    "perf": {
-      "benchmark": "^GSPC",
-      "symbol": "FLO",
-      "priceAtMention": 14.5053,
-      "priceDate": "2025-07-03",
-      "p3m": {
-        "date": "2025-10-03",
-        "targetDate": "2025-10-03",
-        "price": 12.061,
-        "return": -16.85,
-        "benchReturn": 6.95,
-        "alpha": -23.8,
-        "status": "complete"
-      },
-      "p6m": {
-        "date": "2026-01-05",
-        "targetDate": "2026-01-03",
-        "price": 9.6796,
-        "return": -33.27,
-        "benchReturn": 9.92,
-        "alpha": -43.19,
-        "status": "complete"
-      },
-      "p9m": {
-        "date": "2026-04-06",
-        "targetDate": "2026-04-04",
-        "price": 7.9517,
-        "return": -45.18,
-        "benchReturn": 5.29,
-        "alpha": -50.47,
-        "status": "complete"
-      },
-      "p12m": {
-        "date": "2026-07-06",
-        "targetDate": "2026-07-04",
-        "price": 8.4339,
-        "return": -41.86,
-        "benchReturn": 20.04,
-        "alpha": -61.9,
-        "status": "complete"
-      }
-    },
-    "resolved": true,
-    "sector": "Consumer Staples",
-    "industry": "Packaged Foods"
+    "decision": "avoid",
+    "confidence": 0.85,
+    "reasoning": "Caller Chuck cost-averaged in as it went up, then down for a year, asks if catching a falling knife. Justin notes growth has slowed, earnings down, debt jumped from ~$1B to ~$2B (worrying), long downtrend from $30 to $16. He says 'I kind of follow the chart here. I would have an out… If it breaks below the recent low around fifteen seventy five or so, I would be out.' He is cautious and leans toward exiting if it breaks support—this is a conditional avoid/sell.",
+    "quote": "I kind of follow the chart here. I would have an out though… If it breaks below the recent low around fifteen seventy five or so, I would be out. Not sixteen ten. So it's kind of teetering there. I would be quick to be out if this breaks below those levels.",
+    "context": "Baked goods company in long downtrend; debt doubled; caller cost-averaging down"
   },
   {
-    "nameId": "2025-07-04-a966fc18-n2",
+    "nameId": "2025-07-04-a966fc18-n13",
+    "episodeId": "2025-07-04-a966fc18",
+    "date": "2025-07-04",
+    "ticker": "^DJI",
+    "company": "Dow Jones Industrial Average",
+    "assetType": "index",
+    "mentionType": "market_recap",
+    "decision": "neutral",
+    "confidence": 0.9,
+    "reasoning": "Justin recaps 'Dow up three quarters of one percent on the day.' No opinion.",
+    "quote": "down up three quarters of one percent on the day",
+    "context": "Daily market performance"
+  },
+  {
+    "nameId": "2025-07-04-a966fc18-n12",
+    "episodeId": "2025-07-04-a966fc18",
+    "date": "2025-07-04",
+    "ticker": "^IXIC",
+    "company": "NASDAQ Composite",
+    "assetType": "index",
+    "mentionType": "market_recap",
+    "decision": "neutral",
+    "confidence": 0.9,
+    "reasoning": "Justin recaps 'NASDAQ up about one percent' on the day. No opinion, just a price move.",
+    "quote": "you had the NASDAQ up about one percent",
+    "context": "Daily market performance"
+  },
+  {
+    "nameId": "2025-07-04-a966fc18-n11",
+    "episodeId": "2025-07-04-a966fc18",
+    "date": "2025-07-04",
+    "ticker": "^GSPC",
+    "company": "S&P 500 Index",
+    "assetType": "index",
+    "mentionType": "market_recap",
+    "decision": "neutral",
+    "confidence": 0.9,
+    "reasoning": "Justin recaps 'S&P up about point eight percent' on the day and 'up around five percent' in H1. He notes the dollar is the denominator and a weaker dollar supports equity prices, but does not issue a buy/sell call on the S&P itself.",
+    "quote": "S&P up about point eight percent on the day… S&P in the first half was up around five percent.",
+    "context": "Daily and H1 2025 market performance"
+  },
+  {
+    "nameId": "2025-07-04-a966fc18-n10",
+    "episodeId": "2025-07-04-a966fc18",
+    "date": "2025-07-04",
+    "ticker": "DXY",
+    "company": "U.S. Dollar Index",
+    "assetType": "index",
+    "mentionType": "host_opinion",
+    "decision": "avoid",
+    "confidence": 0.95,
+    "reasoning": "The main focus point is the dollar's worst start in 50 years (down ~11%). Justin explains fiscal dominance, spending increases, and the plan to 'inflate away the debt' and 'weaken the dollar.' He says 'the likely path forward to look at the fiscal dominance that we are in… you inflate it with a debt, you weaken the dollar.' This is a clear bearish/avoid call on the dollar.",
+    "quote": "the likely path forward to look at the fiscal dominance that we are in… you inflate it with a debt, you weaken the dollar, you weaken the currency so that the debt becomes more palatable.",
+    "context": "Dollar down ~11% in H1 2025; fiscal dominance, spending bill passed"
+  },
+  {
+    "nameId": "2025-07-04-a966fc18-n1",
     "episodeId": "2025-07-04-a966fc18",
     "date": "2025-07-04",
     "ticker": "MUSA",
     "company": "Murphy USA",
     "assetType": "stock",
     "mentionType": "caller_question",
-    "decision": "buy",
-    "confidence": 0.78,
-    "reasoning": "Caller Ernesto from Woodlake, CA, is up and playing with house money; asks if there's growth. Justin highlights 61% ROE, solid balance sheet, share buybacks, and a reasonable valuation (EV/EBITDA ~10). He says 'I actually hold it to be honest with you. I think it's at a reasonable valuation… I would probably hold on to it to be frank, even though growth certainly has slow.'",
-    "quote": "I actually hold it to be honest with you. I think it's at a reasonable valuation… I would probably hold on to it to be frank, even though growth certainly has slow.",
-    "context": "",
-    "perf": {
-      "benchmark": "^GSPC",
-      "symbol": "MUSA",
-      "priceAtMention": 419.4516,
-      "priceDate": "2025-07-03",
-      "p3m": {
-        "date": "2025-10-03",
-        "targetDate": "2025-10-03",
-        "price": 392.6831,
-        "return": -6.38,
-        "benchReturn": 6.95,
-        "alpha": -13.33,
-        "status": "complete"
-      },
-      "p6m": {
-        "date": "2026-01-05",
-        "targetDate": "2026-01-03",
-        "price": 414.3328,
-        "return": -1.22,
-        "benchReturn": 9.92,
-        "alpha": -11.14,
-        "status": "complete"
-      },
-      "p9m": {
-        "date": "2026-04-06",
-        "targetDate": "2026-04-04",
-        "price": 505.6874,
-        "return": 20.56,
-        "benchReturn": 5.29,
-        "alpha": 15.27,
-        "status": "complete"
-      },
-      "p12m": {
-        "date": "2026-07-06",
-        "targetDate": "2026-07-04",
-        "price": 561.6226,
-        "return": 33.89,
-        "benchReturn": 20.04,
-        "alpha": 13.85,
-        "status": "complete"
-      }
-    },
-    "resolved": true,
-    "sector": "Consumer Discretionary",
-    "industry": "Specialty Retail"
-  },
-  {
-    "nameId": "2025-07-04-a966fc18-n1",
-    "episodeId": "2025-07-04-a966fc18",
-    "date": "2025-07-04",
-    "ticker": "AMH",
-    "company": "American Homes 4 Rent",
-    "assetType": "stock",
-    "mentionType": "caller_question",
     "decision": "neutral",
-    "confidence": 0.7,
-    "reasoning": "YouTube commenter Jim asks if AMH is a good hold for the next decade. Justin notes strong FFO growth (17% this year, 5% next) but worries about a 'more mixed' housing market and prefers apartment REITs for efficiency. He says 'I don't dislike it. But it's probably wouldn't be near the top of my list of REITs to own for the long term.'",
-    "quote": "I don't dislike it. But it's probably wouldn't be near the top of my list of REITs to own for the long term.",
-    "context": "",
-    "perf": {
-      "benchmark": "^GSPC",
-      "symbol": "AMH",
-      "priceAtMention": 33.8447,
-      "priceDate": "2025-07-03",
-      "p3m": {
-        "date": "2025-10-03",
-        "targetDate": "2025-10-03",
-        "price": 31.3058,
-        "return": -7.5,
-        "benchReturn": 6.95,
-        "alpha": -14.45,
-        "status": "complete"
-      },
-      "p6m": {
-        "date": "2026-01-05",
-        "targetDate": "2026-01-03",
-        "price": 30.5356,
-        "return": -9.78,
-        "benchReturn": 9.92,
-        "alpha": -19.7,
-        "status": "complete"
-      },
-      "p9m": {
-        "date": "2026-04-06",
-        "targetDate": "2026-04-04",
-        "price": 28.5109,
-        "return": -15.76,
-        "benchReturn": 5.29,
-        "alpha": -21.05,
-        "status": "complete"
-      },
-      "p12m": {
-        "date": "2026-07-06",
-        "targetDate": "2026-07-04",
-        "price": 33.4078,
-        "return": -1.29,
-        "benchReturn": 20.04,
-        "alpha": -21.33,
-        "status": "complete"
-      }
-    },
-    "resolved": true,
-    "sector": "Real Estate",
-    "industry": "REIT—Residential"
+    "confidence": 0.75,
+    "reasoning": "Caller Ernesto is up and playing with house money, asks if there's growth ahead. Justin notes very profitable (61% ROE), solid balance sheet, free cash flow down from peak but still above pre-pandemic, growth slow but consistent. He says 'I actually hold it to be honest with you. I think it's at a reasonable valuation… I would probably hold on to it to be frank.' This is a hold/neutral call, not a fresh buy.",
+    "quote": "I actually hold it to be honest with you. I think it's at a reasonable valuation… I like the business. I would probably hold on to it to be frank, even though growth certainly has slow.",
+    "context": "Gas station/convenience store operator; caller up and considering trimming"
   },
   {
     "nameId": "2025-07-04-a966fc18-n0",
@@ -338405,56 +336187,11 @@
     "company": "Innovative Industrial Properties",
     "assetType": "stock",
     "mentionType": "caller_question",
-    "decision": "buy",
-    "confidence": 0.75,
-    "reasoning": "Caller James from Georgia is down ~30% and asks whether to cut losses. Justin notes tenant defaults and high risk but says 'I like it as a long-term hold' and 'if you have a long-term time horizon, I would continue to hold.' He cites solid balance sheet, good free cash flow, and 8% ROE despite tenant issues.",
-    "quote": "I like it as a long-term hold. The technicals are just kind of hanging in there. They're not amazing. They're not terrible. And so it have to be a long-term hold for you because they would really need to gets those tenants to to ten issues to be resolved… if you have a long-term time horizon, I would continue to hold.",
-    "context": "",
-    "perf": {
-      "benchmark": "^GSPC",
-      "symbol": "IIPR",
-      "priceAtMention": 47.6307,
-      "priceDate": "2025-07-03",
-      "p3m": {
-        "date": "2025-10-03",
-        "targetDate": "2025-10-03",
-        "price": 48.9366,
-        "return": 2.74,
-        "benchReturn": 6.95,
-        "alpha": -4.21,
-        "status": "complete"
-      },
-      "p6m": {
-        "date": "2026-01-05",
-        "targetDate": "2026-01-03",
-        "price": 44.1817,
-        "return": -7.24,
-        "benchReturn": 9.92,
-        "alpha": -17.16,
-        "status": "complete"
-      },
-      "p9m": {
-        "date": "2026-04-06",
-        "targetDate": "2026-04-04",
-        "price": 46.2836,
-        "return": -2.83,
-        "benchReturn": 5.29,
-        "alpha": -8.12,
-        "status": "complete"
-      },
-      "p12m": {
-        "date": "2026-07-06",
-        "targetDate": "2026-07-04",
-        "price": 59.7038,
-        "return": 25.35,
-        "benchReturn": 20.04,
-        "alpha": 5.31,
-        "status": "complete"
-      }
-    },
-    "resolved": true,
-    "sector": "Real Estate",
-    "industry": "REIT—Industrial"
+    "decision": "neutral",
+    "confidence": 0.8,
+    "reasoning": "Caller James is down ~30% and asks whether to cut losses or hold. Justin acknowledges tenant defaults and high risk but notes solid balance sheet, good free cash flow, and profitability. He says 'I like it as a long-term hold' but emphasizes it requires a long-term time horizon to resolve tenant issues. He does not say 'buy more' or 'sell'; the verdict is hold/neutral.",
+    "quote": "I like it as a long-term hold. The technicals are just kind of hanging in there. They're not amazing. They're not terrible. And so it have to be a long-term hold for you because they would really need to gets those tenants to to ten issues to be resolved.",
+    "context": "Cannabis REIT with tenant challenges; caller down ~30%"
   },
   {
     "nameId": "2025-07-03-d9174210-n9",
@@ -338465,114 +336202,24 @@
     "assetType": "crypto",
     "mentionType": "market_recap",
     "decision": "neutral",
-    "confidence": 0.5,
-    "reasoning": "Justin notes 'Bitcoin up four percent on the day back above the hundred and ten thousand level' in the market recap; no opinion.",
+    "confidence": 0.95,
+    "reasoning": "Klein reported 'Bitcoin up four percent on the day back above the hundred and ten thousand level' in the market recap. No opinion.",
     "quote": "Bitcoin up four percent on the day back above the hundred and ten thousand level.",
-    "context": "Daily market recap; no actionable view.",
-    "perf": {
-      "benchmark": "BTC-USD",
-      "symbol": "BTC-USD",
-      "priceAtMention": 109647.9766,
-      "priceDate": "2025-07-03",
-      "p3m": {
-        "date": "2025-10-02",
-        "targetDate": "2025-10-02",
-        "price": 120681.2578,
-        "return": 10.06,
-        "benchReturn": 10.06,
-        "alpha": 0,
-        "status": "complete"
-      },
-      "p6m": {
-        "date": "2026-01-02",
-        "targetDate": "2026-01-02",
-        "price": 89944.6953,
-        "return": -17.97,
-        "benchReturn": -17.97,
-        "alpha": 0,
-        "status": "complete"
-      },
-      "p9m": {
-        "date": "2026-04-03",
-        "targetDate": "2026-04-03",
-        "price": 66931.1016,
-        "return": -38.96,
-        "benchReturn": -38.96,
-        "alpha": 0,
-        "status": "complete"
-      },
-      "p12m": {
-        "date": "2026-07-03",
-        "targetDate": "2026-07-03",
-        "price": 62544.1992,
-        "return": -42.96,
-        "benchReturn": -42.96,
-        "alpha": 0,
-        "status": "complete"
-      }
-    },
-    "resolved": true,
-    "sector": "Crypto",
-    "industry": null
+    "context": "Daily market recap."
   },
   {
     "nameId": "2025-07-03-d9174210-n8",
     "episodeId": "2025-07-03-d9174210",
     "date": "2025-07-03",
     "ticker": "GC=F",
-    "company": "Gold Futures",
+    "company": "Gold",
     "assetType": "commodity",
     "mentionType": "market_recap",
     "decision": "neutral",
-    "confidence": 0.5,
-    "reasoning": "Justin reports 'gold finished up 0.3 percent on the day' in the daily market recap; no opinion given.",
+    "confidence": 0.95,
+    "reasoning": "Klein reported 'gold finished up point three percent of the day' in the daily market recap. No opinion given.",
     "quote": "Gold finished up point three percent of the day.",
-    "context": "Daily market recap; no actionable view.",
-    "perf": {
-      "benchmark": null,
-      "symbol": "GC=F",
-      "priceAtMention": 3342.8999,
-      "priceDate": "2025-07-03",
-      "p3m": {
-        "date": "2025-10-02",
-        "targetDate": "2025-10-02",
-        "price": 3868.1001,
-        "return": 15.71,
-        "benchReturn": null,
-        "alpha": null,
-        "status": "complete"
-      },
-      "p6m": {
-        "date": "2026-01-02",
-        "targetDate": "2026-01-02",
-        "price": 4329.6001,
-        "return": 29.52,
-        "benchReturn": null,
-        "alpha": null,
-        "status": "complete"
-      },
-      "p9m": {
-        "date": "2026-04-06",
-        "targetDate": "2026-04-03",
-        "price": 4684.7002,
-        "return": 40.14,
-        "benchReturn": null,
-        "alpha": null,
-        "status": "complete"
-      },
-      "p12m": {
-        "date": "2026-07-06",
-        "targetDate": "2026-07-03",
-        "price": 4167.5,
-        "return": 24.67,
-        "benchReturn": null,
-        "alpha": null,
-        "status": "complete"
-      }
-    },
-    "resolved": true,
-    "sector": "Commodities",
-    "industry": null
+    "context": "Daily market recap."
   },
   {
     "nameId": "2025-07-03-d9174210-n7",
@@ -338581,57 +336228,12 @@
     "ticker": "QQQ",
     "company": "Invesco QQQ Trust (Nasdaq-100)",
     "assetType": "etf",
-    "mentionType": "host_opinion",
-    "decision": "avoid",
-    "confidence": 0.86,
-    "reasoning": "Justin groups QQQ with SPY as a cap-weighted passive vehicle that 'allocates solely based on market price and mainly recent momentum,' driving overvaluation in mega-caps and reducing diversification.",
-    "quote": "We buy the S&P, SPY, we buy the Q's. That's what you're investing in… passive products are the exact opposite. They allocate solely based on market price and mainly recent momentum.",
-    "context": "Main segment on passive investing; QQQ cited as example of cap-weighted index distorting markets.",
-    "perf": {
-      "benchmark": "^GSPC",
-      "symbol": "QQQ",
-      "priceAtMention": 552.9777,
-      "priceDate": "2025-07-03",
-      "p3m": {
-        "date": "2025-10-02",
-        "targetDate": "2025-10-02",
-        "price": 602.8973,
-        "return": 9.03,
-        "benchReturn": 6.94,
-        "alpha": 2.09,
-        "status": "complete"
-      },
-      "p6m": {
-        "date": "2026-01-02",
-        "targetDate": "2026-01-02",
-        "price": 611.039,
-        "return": 10.5,
-        "benchReturn": 9.22,
-        "alpha": 1.28,
-        "status": "complete"
-      },
-      "p9m": {
-        "date": "2026-04-06",
-        "targetDate": "2026-04-03",
-        "price": 587.2421,
-        "return": 6.2,
-        "benchReturn": 5.29,
-        "alpha": 0.91,
-        "status": "complete"
-      },
-      "p12m": {
-        "date": "2026-07-06",
-        "targetDate": "2026-07-03",
-        "price": 722.0676,
-        "return": 30.58,
-        "benchReturn": 20.04,
-        "alpha": 10.54,
-        "status": "complete"
-      }
-    },
-    "resolved": true,
-    "sector": "ETF",
-    "industry": null
+    "mentionType": "market_recap",
+    "decision": "neutral",
+    "confidence": 0.9,
+    "reasoning": "Klein mentioned 'the Q's' (QQQ) alongside SPY as an example of cap-weighted passive vehicles that 'allocate solely based on market price and mainly recent momentum.' This is part of his critique of passive investing's market dominance, not a recommendation on QQQ.",
+    "quote": "We buy the S&P, S-P-Y, we buy the Q's. That's what you're investing in.",
+    "context": "Focus segment on passive investing risks."
   },
   {
     "nameId": "2025-07-03-d9174210-n6",
@@ -338640,57 +336242,12 @@
     "ticker": "SPY",
     "company": "SPDR S&P 500 ETF Trust",
     "assetType": "etf",
-    "mentionType": "host_opinion",
-    "decision": "avoid",
-    "confidence": 0.88,
-    "reasoning": "Justin's main focus point critiques cap-weighted passive funds like SPY for distorting markets, eroding price discovery, and concentrating capital in mega-caps. He argues 'all passive indexes should be equally weighted… I think we should do away completely with market cap weighted indexes.'",
-    "quote": "I think all passive indexes should be equally weighted. I think we should do away completely with market cap weighted index indexes. It would make the market more efficient, it would make society more evenly distributed.",
-    "context": "Main segment on passive investing's hidden risks; Justin advocates equally weighted indices over cap-weighted.",
-    "perf": {
-      "benchmark": "^GSPC",
-      "symbol": "SPY",
-      "priceAtMention": 616.9549,
-      "priceDate": "2025-07-03",
-      "p3m": {
-        "date": "2025-10-02",
-        "targetDate": "2025-10-02",
-        "price": 662.077,
-        "return": 7.31,
-        "benchReturn": 6.94,
-        "alpha": 0.37,
-        "status": "complete"
-      },
-      "p6m": {
-        "date": "2026-01-02",
-        "targetDate": "2026-01-02",
-        "price": 677.8753,
-        "return": 9.87,
-        "benchReturn": 9.22,
-        "alpha": 0.65,
-        "status": "complete"
-      },
-      "p9m": {
-        "date": "2026-04-06",
-        "targetDate": "2026-04-03",
-        "price": 655.6088,
-        "return": 6.27,
-        "benchReturn": 5.29,
-        "alpha": 0.98,
-        "status": "complete"
-      },
-      "p12m": {
-        "date": "2026-07-06",
-        "targetDate": "2026-07-03",
-        "price": 749.4191,
-        "return": 21.47,
-        "benchReturn": 20.04,
-        "alpha": 1.43,
-        "status": "complete"
-      }
-    },
-    "resolved": true,
-    "sector": "ETF",
-    "industry": null
+    "mentionType": "market_recap",
+    "decision": "neutral",
+    "confidence": 0.9,
+    "reasoning": "Klein mentioned SPY as an example of a cap-weighted passive vehicle in his focus segment on passive investing risks. He said 'We buy the S&P, S-P-Y, we buy the Q's. That's what you're investing in' and criticized how these vehicles allocate 'solely based on market price and mainly recent momentum,' distorting price discovery and concentration. This is an illustrative mention in a broader critique, not a buy/sell call on SPY itself.",
+    "quote": "We buy the S&P, S-P-Y, we buy the Q's. That's what you're investing in. And these are now dominant investors for investors portfolios and is reshaped the entire stock market.",
+    "context": "Focus segment on the hidden risks of passive, cap-weighted index investing."
   },
   {
     "nameId": "2025-07-03-d9174210-n5",
@@ -338701,55 +336258,10 @@
     "assetType": "stock",
     "mentionType": "caller_question",
     "decision": "avoid",
-    "confidence": 0.79,
-    "reasoning": "YouTube comment asked if EQIX is a buy after a big drop. Justin notes slow FFO growth (8% this year, 6% next), rising debt, rising share count, and an unsustainable dividend. He says 'I just think there are better ways to play… the data center space… so I'm gonna pass on EQIX.'",
-    "quote": "I just think there are better ways to play kind of the data center space, one that's more profitable, that isn't paying out a dividend, that's forcing them to leverage up their balance sheet. So I don't like that combination there, and so I'm gonna pass on EQIX.",
-    "context": "YouTube viewer asked if EQIX is a buy after recent weakness.",
-    "perf": {
-      "benchmark": "^GSPC",
-      "symbol": "EQIX",
-      "priceAtMention": 762.0209,
-      "priceDate": "2025-07-03",
-      "p3m": {
-        "date": "2025-10-02",
-        "targetDate": "2025-10-02",
-        "price": 752.6416,
-        "return": -1.23,
-        "benchReturn": 6.94,
-        "alpha": -8.17,
-        "status": "complete"
-      },
-      "p6m": {
-        "date": "2026-01-02",
-        "targetDate": "2026-01-02",
-        "price": 748.8787,
-        "return": -1.72,
-        "benchReturn": 9.22,
-        "alpha": -10.94,
-        "status": "complete"
-      },
-      "p9m": {
-        "date": "2026-04-06",
-        "targetDate": "2026-04-03",
-        "price": 1001.2535,
-        "return": 31.39,
-        "benchReturn": 5.29,
-        "alpha": 26.1,
-        "status": "complete"
-      },
-      "p12m": {
-        "date": "2026-07-06",
-        "targetDate": "2026-07-03",
-        "price": 989.1333,
-        "return": 29.8,
-        "benchReturn": 20.04,
-        "alpha": 9.76,
-        "status": "complete"
-      }
-    },
-    "resolved": true,
-    "sector": "Real Estate",
-    "industry": "REIT—Specialty"
+    "confidence": 0.77,
+    "reasoning": "YouTube commenter Jim asked if EQIX is a buy after a big drop. Klein said 'I think it's fine… I'll love it' but immediately criticized the valuation (P/S 8.6×, high debt ratio, rising long-term debt and shares outstanding) and the unsustainable dividend path. He concluded 'there are better ways to play… the data center space, one that's more profitable, that isn't paying out of dividend, that's forcing them to leverage up their balance sheet. So I don't like that combination… I'm gonna pass on EQIX.'",
+    "quote": "I just think there are better ways to play kind of the data center space, one that's more profitable, that isn't paying out of dividend, that's forcing them to leverage up their balance sheet. So I don't like that combination there, and so I'm gonna pass on EQ, I, X.",
+    "context": "YouTube comment asking if Equinix is a buy after a recent decline."
   },
   {
     "nameId": "2025-07-03-d9174210-n4",
@@ -338761,54 +336273,9 @@
     "mentionType": "caller_question",
     "decision": "avoid",
     "confidence": 0.85,
-    "reasoning": "Voicemail asked about adding to MP. Justin says it's unprofitable, trades at 20× sales, and is 'pure speculation' on geopolitics and rare-earth mining. He states 'there's no fundamental basis of owning this stock… Not with my money.'",
-    "quote": "There's no fundamental basis of owning this stock. There's only two things. Geopolitical concerns. And momentum… as a quote unquote, long term buy and hold investment. Not, not with my money.",
-    "context": "Caller owns a small position and considered adding; Justin calls it speculative with no earnings.",
-    "perf": {
-      "benchmark": "^GSPC",
-      "symbol": "MP",
-      "priceAtMention": 31.84,
-      "priceDate": "2025-07-03",
-      "p3m": {
-        "date": "2025-10-02",
-        "targetDate": "2025-10-02",
-        "price": 70.96,
-        "return": 122.86,
-        "benchReturn": 6.94,
-        "alpha": 115.92,
-        "status": "complete"
-      },
-      "p6m": {
-        "date": "2026-01-02",
-        "targetDate": "2026-01-02",
-        "price": 54.97,
-        "return": 72.64,
-        "benchReturn": 9.22,
-        "alpha": 63.42,
-        "status": "complete"
-      },
-      "p9m": {
-        "date": "2026-04-06",
-        "targetDate": "2026-04-03",
-        "price": 51.17,
-        "return": 60.71,
-        "benchReturn": 5.29,
-        "alpha": 55.42,
-        "status": "complete"
-      },
-      "p12m": {
-        "date": "2026-07-06",
-        "targetDate": "2026-07-03",
-        "price": 53.01,
-        "return": 66.49,
-        "benchReturn": 20.04,
-        "alpha": 46.45,
-        "status": "complete"
-      }
-    },
-    "resolved": true,
-    "sector": "Materials",
-    "industry": "Other Industrial Metals & Mining"
+    "reasoning": "Voicemail caller Josh asked about adding to his small MP position. Klein said 'the company does not make money… there's no valuation use case here. This is all speculation… a geopolitical bet' on domestic rare-earth mining. He noted it trades at 20× sales, loses money, and is 'a pure momentum play… as a quote unquote, long term buy and hold investment. Not, not with my money.'",
+    "quote": "There's no fundamental basis of owning this stock. There's only two things. Geopolitical concerns. And momentum… as a quote unquote, long term buying hold investment. Not, not with my money.",
+    "context": "Caller owns a small position in MP Materials and was considering adding more."
   },
   {
     "nameId": "2025-07-03-d9174210-n3",
@@ -338819,58 +336286,41 @@
     "assetType": "stock",
     "mentionType": "caller_question",
     "decision": "buy",
-    "confidence": 0.8,
-    "reasoning": "Voicemail asked about TFC for a 3–5 year hold. Justin likes the chart acceleration, reasonable 10× P/E, and suspects a buyout may be coming. He says 'I do like the earnings momentum… I'm going to give this one overall a thumbs up.'",
-    "quote": "I do like the earnings momentum here… And it's at a reasonable valuation… I'm going to give Truist TFC thumbs up.",
-    "context": "Caller considering TFC for long-term hold; Justin sees buyout potential and likes the setup.",
-    "perf": {
-      "benchmark": "^GSPC",
-      "symbol": "TFC",
-      "priceAtMention": 42.6897,
-      "priceDate": "2025-07-03",
-      "p3m": {
-        "date": "2025-10-02",
-        "targetDate": "2025-10-02",
-        "price": 43.0433,
-        "return": 0.83,
-        "benchReturn": 6.94,
-        "alpha": -6.11,
-        "status": "complete"
-      },
-      "p6m": {
-        "date": "2026-01-02",
-        "targetDate": "2026-01-02",
-        "price": 47.7474,
-        "return": 11.85,
-        "benchReturn": 9.22,
-        "alpha": 2.63,
-        "status": "complete"
-      },
-      "p9m": {
-        "date": "2026-04-06",
-        "targetDate": "2026-04-03",
-        "price": 46.1928,
-        "return": 8.21,
-        "benchReturn": 5.29,
-        "alpha": 2.92,
-        "status": "complete"
-      },
-      "p12m": {
-        "date": "2026-07-06",
-        "targetDate": "2026-07-03",
-        "price": 50.3847,
-        "return": 18.03,
-        "benchReturn": 20.04,
-        "alpha": -2.01,
-        "status": "complete"
-      }
-    },
-    "resolved": true,
-    "sector": "Financials",
-    "industry": "Banks—Regional"
+    "confidence": 0.75,
+    "reasoning": "Voicemail caller Ralph asked about TFC for a 3–5 year hold. Klein gave it a thumbs-up, noting 'the chart is starting to accelerate to the upside… Really odd to me… this is market signal. There's a buyout here.' He likes the stock momentum, reasonable valuation (10× forward earnings), and thinks consolidation in regional banks is coming. Earnings are expected lower but the stock is rising, suggesting M&A speculation.",
+    "quote": "I do like the earnings momentum here. Sorry, that the equity moment is stock momentum. And it's at a reasonable valuation… I'm going to give this one overall of thumbs up.",
+    "context": "Voicemail question on Truist Financial for a long-term hold in the financials sector."
   },
   {
     "nameId": "2025-07-03-d9174210-n2",
+    "episodeId": "2025-07-03-d9174210",
+    "date": "2025-07-03",
+    "ticker": "NET",
+    "company": "Cloudflare",
+    "assetType": "stock",
+    "mentionType": "caller_question",
+    "decision": "avoid",
+    "confidence": 0.88,
+    "reasoning": "Klein called Cloudflare 'egregiously overvalued' with P/S 36×, negative ROE, and only $184M free cash flow on a $63B market cap. He said 'in every possible way, it's egregiously overvalued' and dismissed it as part of the recent 'dash for trash.' He would not pick it over Palo Alto.",
+    "quote": "You're talking about a price to sales at thirty-six, which is extreme to say the least… It's just in every possible way, it's egregiously overvalued.",
+    "context": "Caller asked whether to buy Cloudflare or Palo Alto Networks; Klein strongly preferred Palo Alto and criticized Cloudflare's valuation."
+  },
+  {
+    "nameId": "2025-07-03-d9174210-n10",
+    "episodeId": "2025-07-03-d9174210",
+    "date": "2025-07-03",
+    "ticker": "CL=F",
+    "company": "WTI Crude Oil",
+    "assetType": "commodity",
+    "mentionType": "market_recap",
+    "decision": "neutral",
+    "confidence": 0.95,
+    "reasoning": "Klein reported 'WTI crude finished up three point one percent on the day… on the back of lower inventory domestically.' This is a price/news recap with no buy/sell opinion.",
+    "quote": "WTI, I crude finished up three point one percent on the day. And that was on the back of lower inventory is domestically.",
+    "context": "Daily market recap."
+  },
+  {
+    "nameId": "2025-07-03-d9174210-n1",
     "episodeId": "2025-07-03-d9174210",
     "date": "2025-07-03",
     "ticker": "PANW",
@@ -338879,230 +336329,22 @@
     "mentionType": "caller_question",
     "decision": "neutral",
     "confidence": 0.78,
-    "reasoning": "Caller asked NET vs. PANW. Justin says PANW is 'way in the ballpark' vs. NET but still expensive (15× sales) and 'has a lot of room to go down' in a pullback. He'd buy 'in the low one hundreds, so about fifty percent below where it is today.'",
+    "reasoning": "Caller Sammy asked whether to buy Palo Alto or Cloudflare. Klein said Palo Alto is 'expensive' (P/S 15×, 'still in left field, but it's in the ballpark') but 'way in the realm of reality' versus Cloudflare. He picked Palo Alto if forced to choose, but immediately added 'I think that it has a lot of room to go down' and suggested an entry 'in the low one hundreds, so about fifty percent below where it is today.' This is a hold/wait verdict, not a buy now.",
     "quote": "If I'm picking one or the other, I would definitely pick Palo Alto networks, but I think that it has a lot of room to go down… In the low one hundreds, so about fifty percent below where it is today.",
-    "context": "Caller comparing NET and PANW; Justin prefers PANW but advises waiting for a 50% pullback.",
-    "perf": {
-      "benchmark": "^GSPC",
-      "symbol": "PANW",
-      "priceAtMention": 201.82,
-      "priceDate": "2025-07-03",
-      "p3m": {
-        "date": "2025-10-02",
-        "targetDate": "2025-10-02",
-        "price": 209.3,
-        "return": 3.71,
-        "benchReturn": 6.94,
-        "alpha": -3.23,
-        "status": "complete"
-      },
-      "p6m": {
-        "date": "2026-01-02",
-        "targetDate": "2026-01-02",
-        "price": 179.37,
-        "return": -11.12,
-        "benchReturn": 9.22,
-        "alpha": -20.34,
-        "status": "complete"
-      },
-      "p9m": {
-        "date": "2026-04-06",
-        "targetDate": "2026-04-03",
-        "price": 161.95,
-        "return": -19.76,
-        "benchReturn": 5.29,
-        "alpha": -25.05,
-        "status": "complete"
-      },
-      "p12m": {
-        "date": "2026-07-06",
-        "targetDate": "2026-07-03",
-        "price": 357.53,
-        "return": 77.15,
-        "benchReturn": 20.04,
-        "alpha": 57.11,
-        "status": "complete"
-      }
-    },
-    "resolved": true,
-    "sector": "Technology",
-    "industry": "Software—Infrastructure"
-  },
-  {
-    "nameId": "2025-07-03-d9174210-n10",
-    "episodeId": "2025-07-03-d9174210",
-    "date": "2025-07-03",
-    "ticker": "CL=F",
-    "company": "WTI Crude Oil Futures",
-    "assetType": "commodity",
-    "mentionType": "market_recap",
-    "decision": "neutral",
-    "confidence": 0.5,
-    "reasoning": "Justin reports 'WTI crude finished up three point one percent on the day… on the back of lower inventories domestically' in the market recap; no opinion.",
-    "quote": "WTI crude finished up three point one percent on the day. And that was on the back of lower inventory domestically.",
-    "context": "Daily market recap; no actionable view.",
-    "perf": {
-      "benchmark": null,
-      "symbol": "CL=F",
-      "priceAtMention": 67,
-      "priceDate": "2025-07-03",
-      "p3m": {
-        "date": "2025-10-02",
-        "targetDate": "2025-10-02",
-        "price": 60.48,
-        "return": -9.73,
-        "benchReturn": null,
-        "alpha": null,
-        "status": "complete"
-      },
-      "p6m": {
-        "date": "2026-01-02",
-        "targetDate": "2026-01-02",
-        "price": 57.32,
-        "return": -14.45,
-        "benchReturn": null,
-        "alpha": null,
-        "status": "complete"
-      },
-      "p9m": {
-        "date": "2026-04-06",
-        "targetDate": "2026-04-03",
-        "price": 112.41,
-        "return": 67.78,
-        "benchReturn": null,
-        "alpha": null,
-        "status": "complete"
-      },
-      "p12m": {
-        "date": "2026-07-06",
-        "targetDate": "2026-07-03",
-        "price": 68.55,
-        "return": 2.31,
-        "benchReturn": null,
-        "alpha": null,
-        "status": "complete"
-      }
-    },
-    "resolved": true,
-    "sector": "Commodities",
-    "industry": null
-  },
-  {
-    "nameId": "2025-07-03-d9174210-n1",
-    "episodeId": "2025-07-03-d9174210",
-    "date": "2025-07-03",
-    "ticker": "NET",
-    "company": "Cloudflare",
-    "assetType": "stock",
-    "mentionType": "caller_question",
-    "decision": "avoid",
-    "confidence": 0.92,
-    "reasoning": "Caller asked whether to buy NET or PANW. Justin calls Cloudflare 'egregiously overvalued' at 36× sales, negative ROE, and tiny free cash flow on a $63B market cap. He says 'it's just in every possible way, it's egregiously overvalued… it's kind of a dash for trash.'",
-    "quote": "It's just in every possible way, it's egregiously overvalued. Okay, now it's strong, but that's what you've seen lately is it's kind of a dash for trash.",
-    "context": "Caller comparing NET and PANW for purchase; Justin strongly prefers PANW.",
-    "perf": {
-      "benchmark": "^GSPC",
-      "symbol": "NET",
-      "priceAtMention": 191.27,
-      "priceDate": "2025-07-03",
-      "p3m": {
-        "date": "2025-10-02",
-        "targetDate": "2025-10-02",
-        "price": 224.56,
-        "return": 17.4,
-        "benchReturn": 6.94,
-        "alpha": 10.46,
-        "status": "complete"
-      },
-      "p6m": {
-        "date": "2026-01-02",
-        "targetDate": "2026-01-02",
-        "price": 196.02,
-        "return": 2.48,
-        "benchReturn": 9.22,
-        "alpha": -6.74,
-        "status": "complete"
-      },
-      "p9m": {
-        "date": "2026-04-06",
-        "targetDate": "2026-04-03",
-        "price": 211.78,
-        "return": 10.72,
-        "benchReturn": 5.29,
-        "alpha": 5.43,
-        "status": "complete"
-      },
-      "p12m": {
-        "date": "2026-07-06",
-        "targetDate": "2026-07-03",
-        "price": 247.55,
-        "return": 29.42,
-        "benchReturn": 20.04,
-        "alpha": 9.38,
-        "status": "complete"
-      }
-    },
-    "resolved": true,
-    "sector": "Technology",
-    "industry": "Software—Infrastructure"
+    "context": "Caller comparing Palo Alto Networks and Cloudflare for a potential purchase, anticipating a market pullback."
   },
   {
     "nameId": "2025-07-03-d9174210-n0",
     "episodeId": "2025-07-03-d9174210",
     "date": "2025-07-03",
     "ticker": "NXST",
-    "company": "Nexstar Media Group",
+    "company": "NextStar Media Group",
     "assetType": "stock",
     "mentionType": "caller_question",
     "decision": "buy",
     "confidence": 0.82,
-    "reasoning": "Caller asked about NXST. Justin notes it's the largest U.S. TV station owner with choppy earnings tied to election cycles, ~$1B free cash flow, and declining debt. He says 'I think it's fine… no issue with it… I'm going to give Nexstar a thumbs up,' though KPP sold it to find better opportunities.",
-    "quote": "I think it's fine for me. You know, we just found better opportunities. We didn't hate it. We thought it was a good company and good capital indicator buying back shares… So, no issue with it… I'm going to give Nexstar a thumbs up.",
-    "context": "Caller owns NXST and asked if he should reinvest given changing dynamics.",
-    "perf": {
-      "benchmark": "^GSPC",
-      "symbol": "NXST",
-      "priceAtMention": 171.6,
-      "priceDate": "2025-07-03",
-      "p3m": {
-        "date": "2025-10-02",
-        "targetDate": "2025-10-02",
-        "price": 189.7037,
-        "return": 10.55,
-        "benchReturn": 6.94,
-        "alpha": 3.61,
-        "status": "complete"
-      },
-      "p6m": {
-        "date": "2026-01-02",
-        "targetDate": "2026-01-02",
-        "price": 201.3772,
-        "return": 17.35,
-        "benchReturn": 9.22,
-        "alpha": 8.13,
-        "status": "complete"
-      },
-      "p9m": {
-        "date": "2026-04-06",
-        "targetDate": "2026-04-03",
-        "price": 180.8117,
-        "return": 5.37,
-        "benchReturn": 5.29,
-        "alpha": 0.08,
-        "status": "complete"
-      },
-      "p12m": {
-        "date": "2026-07-06",
-        "targetDate": "2026-07-03",
-        "price": 179.3436,
-        "return": 4.51,
-        "benchReturn": 20.04,
-        "alpha": -15.53,
-        "status": "complete"
-      }
-    },
-    "resolved": true,
-    "sector": "Communication Services",
-    "industry": "Broadcasting"
+    "reasoning": "Caller asked if he should hold or reinvest. Klein gave a thumbs-up: 'I think it's fine… good company and good capital allocator buying back shares… cash flow is generally trending in a positive direction.' He noted the company owns 200 TV stations, generates ~$1B free cash flow (~20% yield on market cap), and earnings swing with election cycles (down 39% in 2025, up to $26.09 in 2026). Klein said 'we used to own it for clients, sold it' only because 'we found better opportunities,' not because he dislikes it.",
+    "quote": "I think it's fine for me. You know, we just found better opportunities. We didn't hate it. We thought it was a good company and good capital indicator buying back shares… So, no issue with it… I'm going to give NextStar a thumbs up.",
+    "context": "Caller holds NXST and asked if he should reinvest given changing dynamics in the media sector."
   }
 ]
