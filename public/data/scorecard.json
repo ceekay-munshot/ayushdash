@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T05:22:30.312Z",
+  "generatedAt": "2026-11-30T06:46:19.963Z",
   "window": {
     "from": "2025-07-01",
     "to": "2026-11-30"
@@ -10,137 +10,137 @@
     "extracted": 305
   },
   "totals": {
-    "names": 5865,
-    "realCalls": 2422,
-    "recapMentions": 3443,
-    "resolved": 2307,
-    "unresolved": 115,
-    "episodesWithNames": 302,
+    "names": 5971,
+    "realCalls": 2352,
+    "recapMentions": 3619,
+    "resolved": 2236,
+    "unresolved": 116,
+    "episodesWithNames": 301,
     "dateCoverage": {
       "from": "2025-07-03",
       "to": "2026-11-18"
     }
   },
   "byDecision": {
-    "buy": 838,
-    "neutral": 816,
-    "avoid": 768
+    "buy": 787,
+    "neutral": 865,
+    "avoid": 700
   },
   "byAssetType": {
-    "stock": 1834,
-    "etf": 394,
-    "crypto": 45,
-    "commodity": 116,
-    "index": 27,
-    "other": 6
+    "stock": 1766,
+    "etf": 389,
+    "crypto": 47,
+    "commodity": 115,
+    "index": 28,
+    "other": 7
   },
   "performance": {
     "overall": {
       "p3m": {
-        "n": 2205,
-        "inProgress": 102,
-        "avgReturn": 4.96,
-        "avgAlpha": 1.33,
-        "dirHits": 770,
-        "dirN": 1466,
-        "dirRate": 52.52,
-        "beatHits": 753,
-        "beatN": 1466,
-        "beatRate": 51.36
+        "n": 2139,
+        "inProgress": 97,
+        "avgReturn": 5.37,
+        "avgAlpha": 1.66,
+        "dirHits": 710,
+        "dirN": 1357,
+        "dirRate": 52.32,
+        "beatHits": 693,
+        "beatN": 1357,
+        "beatRate": 51.07
       },
       "p6m": {
-        "n": 1715,
-        "inProgress": 592,
-        "avgReturn": 8.08,
-        "avgAlpha": 0.55,
-        "dirHits": 620,
-        "dirN": 1141,
+        "n": 1674,
+        "inProgress": 562,
+        "avgReturn": 8.43,
+        "avgAlpha": 0.98,
+        "dirHits": 582,
+        "dirN": 1071,
         "dirRate": 54.34,
-        "beatHits": 595,
-        "beatN": 1141,
-        "beatRate": 52.15
+        "beatHits": 554,
+        "beatN": 1071,
+        "beatRate": 51.73
       },
       "p9m": {
-        "n": 1241,
-        "inProgress": 1066,
-        "avgReturn": 10.02,
-        "avgAlpha": -0.54,
-        "dirHits": 472,
-        "dirN": 816,
-        "dirRate": 57.84,
-        "beatHits": 438,
-        "beatN": 816,
-        "beatRate": 53.68
+        "n": 1219,
+        "inProgress": 1017,
+        "avgReturn": 10.28,
+        "avgAlpha": -0.24,
+        "dirHits": 438,
+        "dirN": 756,
+        "dirRate": 57.94,
+        "beatHits": 407,
+        "beatN": 756,
+        "beatRate": 53.84
       },
       "p12m": {
-        "n": 709,
-        "inProgress": 1598,
-        "avgReturn": 13.08,
-        "avgAlpha": -1.22,
-        "dirHits": 290,
-        "dirN": 451,
-        "dirRate": 64.3,
-        "beatHits": 259,
-        "beatN": 451,
-        "beatRate": 57.43
+        "n": 696,
+        "inProgress": 1540,
+        "avgReturn": 12.87,
+        "avgAlpha": -1.39,
+        "dirHits": 272,
+        "dirN": 421,
+        "dirRate": 64.61,
+        "beatHits": 242,
+        "beatN": 421,
+        "beatRate": 57.48
       }
     },
     "buy": {
       "p3m": {
-        "n": 770,
-        "inProgress": 47,
-        "avgReturn": 5.87,
-        "avgAlpha": 2.25,
-        "dirHits": 451,
-        "dirN": 770,
-        "dirRate": 58.57,
-        "beatHits": 378,
-        "beatN": 770,
-        "beatRate": 49.09
+        "n": 725,
+        "inProgress": 41,
+        "avgReturn": 5.81,
+        "avgAlpha": 2.14,
+        "dirHits": 425,
+        "dirN": 725,
+        "dirRate": 58.62,
+        "beatHits": 356,
+        "beatN": 725,
+        "beatRate": 49.1
       },
       "p6m": {
-        "n": 584,
-        "inProgress": 233,
-        "avgReturn": 8.66,
-        "avgAlpha": 1.75,
-        "dirHits": 360,
-        "dirN": 584,
-        "dirRate": 61.64,
-        "beatHits": 276,
-        "beatN": 584,
-        "beatRate": 47.26
+        "n": 555,
+        "inProgress": 211,
+        "avgReturn": 8.68,
+        "avgAlpha": 1.78,
+        "dirHits": 341,
+        "dirN": 555,
+        "dirRate": 61.44,
+        "beatHits": 259,
+        "beatN": 555,
+        "beatRate": 46.67
       },
       "p9m": {
-        "n": 410,
-        "inProgress": 407,
-        "avgReturn": 12.39,
-        "avgAlpha": 3.58,
-        "dirHits": 270,
-        "dirN": 410,
-        "dirRate": 65.85,
-        "beatHits": 196,
-        "beatN": 410,
-        "beatRate": 47.8
+        "n": 382,
+        "inProgress": 384,
+        "avgReturn": 12.86,
+        "avgAlpha": 4.01,
+        "dirHits": 252,
+        "dirN": 382,
+        "dirRate": 65.97,
+        "beatHits": 183,
+        "beatN": 382,
+        "beatRate": 47.91
       },
       "p12m": {
-        "n": 219,
-        "inProgress": 598,
-        "avgReturn": 21.32,
-        "avgAlpha": 6.77,
-        "dirHits": 171,
-        "dirN": 219,
-        "dirRate": 78.08,
-        "beatHits": 121,
-        "beatN": 219,
-        "beatRate": 55.25
+        "n": 204,
+        "inProgress": 562,
+        "avgReturn": 21.19,
+        "avgAlpha": 6.57,
+        "dirHits": 159,
+        "dirN": 204,
+        "dirRate": 77.94,
+        "beatHits": 110,
+        "beatN": 204,
+        "beatRate": 53.92
       }
     },
     "neutral": {
       "p3m": {
-        "n": 739,
-        "inProgress": 32,
-        "avgReturn": 5.59,
-        "avgAlpha": 2.04,
+        "n": 782,
+        "inProgress": 36,
+        "avgReturn": 6.05,
+        "avgAlpha": 2.39,
         "dirHits": 0,
         "dirN": 0,
         "dirRate": null,
@@ -149,10 +149,10 @@
         "beatRate": null
       },
       "p6m": {
-        "n": 574,
-        "inProgress": 197,
-        "avgReturn": 9.87,
-        "avgAlpha": 1.86,
+        "n": 603,
+        "inProgress": 215,
+        "avgReturn": 10.29,
+        "avgAlpha": 2.41,
         "dirHits": 0,
         "dirN": 0,
         "dirRate": null,
@@ -161,10 +161,10 @@
         "beatRate": null
       },
       "p9m": {
-        "n": 425,
-        "inProgress": 346,
-        "avgReturn": 11.15,
-        "avgAlpha": -0.46,
+        "n": 463,
+        "inProgress": 355,
+        "avgReturn": 10.83,
+        "avgAlpha": -0.55,
         "dirHits": 0,
         "dirN": 0,
         "dirRate": null,
@@ -173,10 +173,10 @@
         "beatRate": null
       },
       "p12m": {
-        "n": 258,
-        "inProgress": 513,
-        "avgReturn": 13.84,
-        "avgAlpha": 0.11,
+        "n": 275,
+        "inProgress": 543,
+        "avgReturn": 13.64,
+        "avgAlpha": 0.14,
         "dirHits": 0,
         "dirN": 0,
         "dirRate": null,
@@ -187,52 +187,52 @@
     },
     "avoid": {
       "p3m": {
-        "n": 696,
-        "inProgress": 23,
-        "avgReturn": 3.29,
-        "avgAlpha": -0.32,
-        "dirHits": 319,
-        "dirN": 696,
-        "dirRate": 45.83,
-        "beatHits": 375,
-        "beatN": 696,
-        "beatRate": 53.88
+        "n": 632,
+        "inProgress": 20,
+        "avgReturn": 4.01,
+        "avgAlpha": 0.3,
+        "dirHits": 285,
+        "dirN": 632,
+        "dirRate": 45.09,
+        "beatHits": 337,
+        "beatN": 632,
+        "beatRate": 53.32
       },
       "p6m": {
-        "n": 557,
-        "inProgress": 162,
-        "avgReturn": 5.61,
-        "avgAlpha": -1.88,
-        "dirHits": 260,
-        "dirN": 557,
-        "dirRate": 46.68,
-        "beatHits": 319,
-        "beatN": 557,
-        "beatRate": 57.27
+        "n": 516,
+        "inProgress": 136,
+        "avgReturn": 6,
+        "avgAlpha": -1.4,
+        "dirHits": 241,
+        "dirN": 516,
+        "dirRate": 46.71,
+        "beatHits": 295,
+        "beatN": 516,
+        "beatRate": 57.17
       },
       "p9m": {
-        "n": 406,
-        "inProgress": 313,
-        "avgReturn": 6.42,
-        "avgAlpha": -4.24,
-        "dirHits": 202,
-        "dirN": 406,
-        "dirRate": 49.75,
-        "beatHits": 242,
-        "beatN": 406,
-        "beatRate": 59.61
+        "n": 374,
+        "inProgress": 278,
+        "avgReturn": 6.95,
+        "avgAlpha": -3.62,
+        "dirHits": 186,
+        "dirN": 374,
+        "dirRate": 49.73,
+        "beatHits": 224,
+        "beatN": 374,
+        "beatRate": 59.89
       },
       "p12m": {
-        "n": 232,
-        "inProgress": 487,
-        "avgReturn": 4.45,
-        "avgAlpha": -9.54,
-        "dirHits": 119,
-        "dirN": 232,
-        "dirRate": 51.29,
-        "beatHits": 138,
-        "beatN": 232,
-        "beatRate": 59.48
+        "n": 217,
+        "inProgress": 435,
+        "avgReturn": 4.07,
+        "avgAlpha": -10.05,
+        "dirHits": 113,
+        "dirN": 217,
+        "dirRate": 52.07,
+        "beatHits": 132,
+        "beatN": 217,
+        "beatRate": 60.83
       }
     }
   },
@@ -253,7 +253,7 @@
         "benchmark": "^GSPC"
       },
       {
-        "nameId": "2025-09-27-8bf2e8b1-n19",
+        "nameId": "2025-09-27-8bf2e8b1-n21",
         "episodeId": "2025-09-27-8bf2e8b1",
         "ticker": "INTC",
         "company": "Intel",
@@ -281,6 +281,20 @@
         "benchmark": "^GSPC"
       },
       {
+        "nameId": "2026-01-14-1b67c5b2-n18",
+        "episodeId": "2026-01-14-1b67c5b2",
+        "ticker": "MU",
+        "company": "Micron Technology",
+        "decision": "buy",
+        "assetType": "stock",
+        "date": "2026-01-14",
+        "horizon": "p9m",
+        "edge": 179.56,
+        "return": 179.56,
+        "alpha": 167.76,
+        "benchmark": "^GSPC"
+      },
+      {
         "nameId": "2025-10-03-f29c27a6-n4",
         "episodeId": "2025-10-03-f29c27a6",
         "ticker": "AMAT",
@@ -293,25 +307,11 @@
         "return": 150.67,
         "alpha": 134.91,
         "benchmark": "^GSPC"
-      },
-      {
-        "nameId": "2025-08-09-47447588-n0",
-        "episodeId": "2025-08-09-47447588",
-        "ticker": "IAG",
-        "company": "iAmGold Corp",
-        "decision": "buy",
-        "assetType": "stock",
-        "date": "2025-08-09",
-        "horizon": "p12m",
-        "edge": 145.73,
-        "return": 145.73,
-        "alpha": 124.39,
-        "benchmark": "^GSPC"
       }
     ],
     "worst": [
       {
-        "nameId": "2025-07-25-b15b702f-n16",
+        "nameId": "2025-07-25-b15b702f-n15",
         "episodeId": "2025-07-25-b15b702f",
         "ticker": "INTC",
         "company": "Intel",
@@ -325,7 +325,7 @@
         "benchmark": "^GSPC"
       },
       {
-        "nameId": "2025-09-27-8bf2e8b1-n18",
+        "nameId": "2025-09-27-8bf2e8b1-n20",
         "episodeId": "2025-09-27-8bf2e8b1",
         "ticker": "AMD",
         "company": "Advanced Micro Devices",
