@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-30T06:46:19.963Z",
+  "generatedAt": "2026-12-01T04:07:07.079Z",
   "window": {
     "from": "2025-07-01",
-    "to": "2026-11-30"
+    "to": "2026-12-01"
   },
   "coverage": {
-    "episodes": 366,
+    "episodes": 367,
     "withTranscript": 305,
     "extracted": 305
   },
@@ -42,17 +42,17 @@
         "avgReturn": 5.37,
         "avgAlpha": 1.66,
         "dirHits": 710,
-        "dirN": 1357,
-        "dirRate": 52.32,
+        "dirN": 1358,
+        "dirRate": 52.28,
         "beatHits": 693,
-        "beatN": 1357,
-        "beatRate": 51.07
+        "beatN": 1358,
+        "beatRate": 51.03
       },
       "p6m": {
         "n": 1674,
         "inProgress": 562,
-        "avgReturn": 8.43,
-        "avgAlpha": 0.98,
+        "avgReturn": 8.44,
+        "avgAlpha": 0.99,
         "dirHits": 582,
         "dirN": 1071,
         "dirRate": 54.34,
@@ -64,7 +64,7 @@
         "n": 1219,
         "inProgress": 1017,
         "avgReturn": 10.28,
-        "avgAlpha": -0.24,
+        "avgAlpha": -0.25,
         "dirHits": 438,
         "dirN": 756,
         "dirRate": 57.94,
@@ -75,8 +75,8 @@
       "p12m": {
         "n": 696,
         "inProgress": 1540,
-        "avgReturn": 12.87,
-        "avgAlpha": -1.39,
+        "avgReturn": 12.84,
+        "avgAlpha": -1.42,
         "dirHits": 272,
         "dirN": 421,
         "dirRate": 64.61,
@@ -114,7 +114,7 @@
         "n": 382,
         "inProgress": 384,
         "avgReturn": 12.86,
-        "avgAlpha": 4.01,
+        "avgAlpha": 3.98,
         "dirHits": 252,
         "dirN": 382,
         "dirRate": 65.97,
@@ -125,7 +125,7 @@
       "p12m": {
         "n": 204,
         "inProgress": 562,
-        "avgReturn": 21.19,
+        "avgReturn": 21.18,
         "avgAlpha": 6.57,
         "dirHits": 159,
         "dirN": 204,
@@ -137,7 +137,7 @@
     },
     "neutral": {
       "p3m": {
-        "n": 782,
+        "n": 781,
         "inProgress": 36,
         "avgReturn": 6.05,
         "avgAlpha": 2.39,
@@ -150,9 +150,9 @@
       },
       "p6m": {
         "n": 603,
-        "inProgress": 215,
-        "avgReturn": 10.29,
-        "avgAlpha": 2.41,
+        "inProgress": 214,
+        "avgReturn": 10.31,
+        "avgAlpha": 2.42,
         "dirHits": 0,
         "dirN": 0,
         "dirRate": null,
@@ -162,8 +162,8 @@
       },
       "p9m": {
         "n": 463,
-        "inProgress": 355,
-        "avgReturn": 10.83,
+        "inProgress": 354,
+        "avgReturn": 10.84,
         "avgAlpha": -0.55,
         "dirHits": 0,
         "dirN": 0,
@@ -174,9 +174,9 @@
       },
       "p12m": {
         "n": 275,
-        "inProgress": 543,
-        "avgReturn": 13.64,
-        "avgAlpha": 0.14,
+        "inProgress": 542,
+        "avgReturn": 13.57,
+        "avgAlpha": 0.05,
         "dirHits": 0,
         "dirN": 0,
         "dirRate": null,
@@ -187,20 +187,20 @@
     },
     "avoid": {
       "p3m": {
-        "n": 632,
+        "n": 633,
         "inProgress": 20,
-        "avgReturn": 4.01,
-        "avgAlpha": 0.3,
+        "avgReturn": 4.02,
+        "avgAlpha": 0.31,
         "dirHits": 285,
-        "dirN": 632,
-        "dirRate": 45.09,
+        "dirN": 633,
+        "dirRate": 45.02,
         "beatHits": 337,
-        "beatN": 632,
-        "beatRate": 53.32
+        "beatN": 633,
+        "beatRate": 53.24
       },
       "p6m": {
         "n": 516,
-        "inProgress": 136,
+        "inProgress": 137,
         "avgReturn": 6,
         "avgAlpha": -1.4,
         "dirHits": 241,
@@ -212,7 +212,7 @@
       },
       "p9m": {
         "n": 374,
-        "inProgress": 278,
+        "inProgress": 279,
         "avgReturn": 6.95,
         "avgAlpha": -3.62,
         "dirHits": 186,
@@ -224,9 +224,9 @@
       },
       "p12m": {
         "n": 217,
-        "inProgress": 435,
-        "avgReturn": 4.07,
-        "avgAlpha": -10.05,
+        "inProgress": 436,
+        "avgReturn": 4.08,
+        "avgAlpha": -10.04,
         "dirHits": 113,
         "dirN": 217,
         "dirRate": 52.07,
@@ -247,9 +247,9 @@
         "assetType": "stock",
         "date": "2025-09-18",
         "horizon": "p12m",
-        "edge": 301.91,
-        "return": 301.91,
-        "alpha": 286.55,
+        "edge": 301.9,
+        "return": 301.9,
+        "alpha": 286.54,
         "benchmark": "^GSPC"
       },
       {
