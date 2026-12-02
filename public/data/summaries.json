@@ -4515,5 +4515,22 @@
     ],
     "tone": "mixed",
     "nameCount": 19
+  },
+  "2026-12-02-e630657a": {
+    "overview": "Justin Klein opens with a tribute to Warren Buffett, who passed away at age 96, reflecting on his investment legacy and value-investing ethos. The episode then pivots to a sharp critique of Nvidia's board for reappointing CEO Jensen Huang before the completion of an export-control investigation, calling it a dark moment for corporate governance and American capitalism. Klein also discusses China export-control enforcement, extended trading hours, energy sector outlook, and Deutsche Bank.",
+    "themes": [
+      "AI & datacenters",
+      "Semiconductors",
+      "Inflation",
+      "Energy & oil",
+      "Banks & financials",
+      "Earnings",
+      "Tariffs & trade",
+      "International markets",
+      "Valuations",
+      "Corporate governance"
+    ],
+    "tone": "mixed",
+    "nameCount": 15
   }
 }
