@@ -1,35 +1,35 @@
 {
-  "generatedAt": "2026-12-06T21:31:50.992Z",
+  "generatedAt": "2026-12-08T03:11:25.153Z",
   "window": {
     "from": "2025-07-01",
-    "to": "2026-12-06"
+    "to": "2026-12-08"
   },
   "coverage": {
-    "episodes": 371,
-    "withTranscript": 306,
-    "extracted": 306
+    "episodes": 372,
+    "withTranscript": 307,
+    "extracted": 307
   },
   "totals": {
-    "names": 5986,
-    "realCalls": 2355,
-    "recapMentions": 3631,
-    "resolved": 2236,
+    "names": 6006,
+    "realCalls": 2360,
+    "recapMentions": 3646,
+    "resolved": 2241,
     "unresolved": 119,
-    "episodesWithNames": 302,
+    "episodesWithNames": 303,
     "dateCoverage": {
       "from": "2025-07-03",
-      "to": "2026-12-02"
+      "to": "2026-12-08"
     }
   },
   "byDecision": {
     "buy": 787,
-    "neutral": 866,
-    "avoid": 702
+    "neutral": 867,
+    "avoid": 706
   },
   "byAssetType": {
-    "stock": 1769,
+    "stock": 1773,
     "etf": 389,
-    "crypto": 47,
+    "crypto": 48,
     "commodity": 115,
     "index": 28,
     "other": 7
@@ -37,33 +37,33 @@
   "performance": {
     "overall": {
       "p3m": {
-        "n": 2143,
-        "inProgress": 93,
-        "avgReturn": 5.34,
-        "avgAlpha": 1.66,
-        "dirHits": 711,
-        "dirN": 1360,
-        "dirRate": 52.28,
-        "beatHits": 692,
-        "beatN": 1360,
-        "beatRate": 50.88
+        "n": 2153,
+        "inProgress": 88,
+        "avgReturn": 5.3,
+        "avgAlpha": 1.68,
+        "dirHits": 714,
+        "dirN": 1365,
+        "dirRate": 52.31,
+        "beatHits": 696,
+        "beatN": 1365,
+        "beatRate": 50.99
       },
       "p6m": {
         "n": 1703,
-        "inProgress": 533,
-        "avgReturn": 8.15,
-        "avgAlpha": 0.87,
+        "inProgress": 538,
+        "avgReturn": 8.13,
+        "avgAlpha": 0.86,
         "dirHits": 593,
         "dirN": 1089,
         "dirRate": 54.45,
-        "beatHits": 564,
+        "beatHits": 563,
         "beatN": 1089,
-        "beatRate": 51.79
+        "beatRate": 51.7
       },
       "p9m": {
         "n": 1252,
-        "inProgress": 984,
-        "avgReturn": 9.85,
+        "inProgress": 989,
+        "avgReturn": 9.84,
         "avgAlpha": -0.54,
         "dirHits": 447,
         "dirN": 772,
@@ -74,9 +74,9 @@
       },
       "p12m": {
         "n": 729,
-        "inProgress": 1507,
-        "avgReturn": 12.35,
-        "avgAlpha": -1.52,
+        "inProgress": 1512,
+        "avgReturn": 12.31,
+        "avgAlpha": -1.54,
         "dirHits": 282,
         "dirN": 441,
         "dirRate": 63.95,
@@ -87,21 +87,21 @@
     },
     "buy": {
       "p3m": {
-        "n": 728,
-        "inProgress": 38,
-        "avgReturn": 5.74,
-        "avgAlpha": 2.09,
-        "dirHits": 426,
-        "dirN": 728,
-        "dirRate": 58.52,
-        "beatHits": 357,
-        "beatN": 728,
-        "beatRate": 49.04
+        "n": 733,
+        "inProgress": 33,
+        "avgReturn": 5.7,
+        "avgAlpha": 2.15,
+        "dirHits": 429,
+        "dirN": 733,
+        "dirRate": 58.53,
+        "beatHits": 361,
+        "beatN": 733,
+        "beatRate": 49.25
       },
       "p6m": {
         "n": 564,
         "inProgress": 202,
-        "avgReturn": 8.47,
+        "avgReturn": 8.46,
         "avgAlpha": 1.69,
         "dirHits": 346,
         "dirN": 564,
@@ -114,7 +114,7 @@
         "n": 389,
         "inProgress": 377,
         "avgReturn": 12.55,
-        "avgAlpha": 3.87,
+        "avgAlpha": 3.88,
         "dirHits": 255,
         "dirN": 389,
         "dirRate": 65.55,
@@ -125,7 +125,7 @@
       "p12m": {
         "n": 216,
         "inProgress": 550,
-        "avgReturn": 19.89,
+        "avgReturn": 19.88,
         "avgAlpha": 5.91,
         "dirHits": 164,
         "dirN": 216,
@@ -137,10 +137,10 @@
     },
     "neutral": {
       "p3m": {
-        "n": 783,
-        "inProgress": 35,
-        "avgReturn": 6,
-        "avgAlpha": 2.36,
+        "n": 788,
+        "inProgress": 31,
+        "avgReturn": 5.92,
+        "avgAlpha": 2.34,
         "dirHits": 0,
         "dirN": 0,
         "dirRate": null,
@@ -150,9 +150,9 @@
       },
       "p6m": {
         "n": 614,
-        "inProgress": 204,
-        "avgReturn": 10.02,
-        "avgAlpha": 2.3,
+        "inProgress": 205,
+        "avgReturn": 10,
+        "avgAlpha": 2.29,
         "dirHits": 0,
         "dirN": 0,
         "dirRate": null,
@@ -162,9 +162,9 @@
       },
       "p9m": {
         "n": 480,
-        "inProgress": 338,
-        "avgReturn": 10.6,
-        "avgAlpha": -0.59,
+        "inProgress": 339,
+        "avgReturn": 10.59,
+        "avgAlpha": -0.6,
         "dirHits": 0,
         "dirN": 0,
         "dirRate": null,
@@ -174,9 +174,9 @@
       },
       "p12m": {
         "n": 288,
-        "inProgress": 530,
-        "avgReturn": 13.2,
-        "avgAlpha": -0.04,
+        "inProgress": 531,
+        "avgReturn": 13.17,
+        "avgAlpha": -0.06,
         "dirHits": 0,
         "dirN": 0,
         "dirRate": null,
@@ -188,7 +188,7 @@
     "avoid": {
       "p3m": {
         "n": 632,
-        "inProgress": 20,
+        "inProgress": 24,
         "avgReturn": 4.07,
         "avgAlpha": 0.39,
         "dirHits": 285,
@@ -200,21 +200,21 @@
       },
       "p6m": {
         "n": 525,
-        "inProgress": 127,
-        "avgReturn": 5.61,
-        "avgAlpha": -1.53,
+        "inProgress": 131,
+        "avgReturn": 5.59,
+        "avgAlpha": -1.54,
         "dirHits": 247,
         "dirN": 525,
         "dirRate": 47.05,
-        "beatHits": 300,
+        "beatHits": 299,
         "beatN": 525,
-        "beatRate": 57.14
+        "beatRate": 56.95
       },
       "p9m": {
         "n": 383,
-        "inProgress": 269,
-        "avgReturn": 6.17,
-        "avgAlpha": -4.33,
+        "inProgress": 273,
+        "avgReturn": 6.14,
+        "avgAlpha": -4.34,
         "dirHits": 192,
         "dirN": 383,
         "dirRate": 50.13,
@@ -224,9 +224,9 @@
       },
       "p12m": {
         "n": 225,
-        "inProgress": 427,
-        "avgReturn": 4.01,
-        "avgAlpha": -9.8,
+        "inProgress": 431,
+        "avgReturn": 3.95,
+        "avgAlpha": -9.83,
         "dirHits": 118,
         "dirN": 225,
         "dirRate": 52.44,
