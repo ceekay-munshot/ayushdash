@@ -4532,5 +4532,17 @@
     ],
     "tone": "mixed",
     "nameCount": 15
+  },
+  "2026-12-08-e95f427f": {
+    "overview": "Host Luke Guerrero tackles a December 2026 episode focused on Bitcoin's steep decline to multi-year lows and whether crypto remains a viable investment. The show also covers individual stock questions (Otis Worldwide, AT&T, Mercado Libre, Ross Stores) and discusses new CFTC rules on prediction markets, labor force shortfalls, and portfolio strategy for retirees.",
+    "themes": [
+      "Crypto",
+      "Retirement & planning",
+      "Jobs & economy",
+      "Valuations",
+      "Consumer & retail"
+    ],
+    "tone": "bearish",
+    "nameCount": 20
   }
 }
