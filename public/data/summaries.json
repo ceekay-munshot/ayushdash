@@ -4544,5 +4544,21 @@
     ],
     "tone": "bearish",
     "nameCount": 20
+  },
+  "2026-12-10-1b76ce02": {
+    "overview": "This 'Best of Caller Questions' compilation covers a wide range of investor topics, from share buybacks and Roth conversions to IPO mechanics, foreign stock listings, and sector rotation. Hosts Justin Klein and Luke Guerrero field questions on portfolio construction, dividend reinvestment plans, economic indicators, and the nuclear industry, emphasizing diversification, tax efficiency, and active management over passive buy-and-hold strategies.",
+    "themes": [
+      "Retirement & planning",
+      "Taxes",
+      "Dividends & income",
+      "Valuations",
+      "International markets",
+      "Gold & precious metals",
+      "Healthcare",
+      "Semiconductors",
+      "Jobs & economy"
+    ],
+    "tone": "mixed",
+    "nameCount": 17
   }
 }
