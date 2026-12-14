@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-13T05:26:12.924Z",
+  "generatedAt": "2026-12-14T04:36:54.787Z",
   "window": {
     "from": "2025-07-01",
-    "to": "2026-12-13"
+    "to": "2026-12-14"
   },
   "coverage": {
     "episodes": 376,
@@ -75,7 +75,7 @@
       "p12m": {
         "n": 764,
         "inProgress": 1481,
-        "avgReturn": 11.71,
+        "avgReturn": 11.72,
         "avgAlpha": -1.68,
         "dirHits": 299,
         "dirN": 468,
@@ -125,7 +125,7 @@
       "p12m": {
         "n": 228,
         "inProgress": 540,
-        "avgReturn": 18.75,
+        "avgReturn": 18.74,
         "avgAlpha": 5.48,
         "dirHits": 172,
         "dirN": 228,
