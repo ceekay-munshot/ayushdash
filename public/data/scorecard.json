@@ -1,34 +1,34 @@
 {
-  "generatedAt": "2026-12-17T18:39:07.815Z",
+  "generatedAt": "2026-12-18T18:20:57.348Z",
   "window": {
     "from": "2025-07-01",
-    "to": "2026-12-17"
+    "to": "2026-12-18"
   },
   "coverage": {
-    "episodes": 379,
-    "withTranscript": 308,
-    "extracted": 308
+    "episodes": 380,
+    "withTranscript": 309,
+    "extracted": 309
   },
   "totals": {
-    "names": 6023,
-    "realCalls": 2364,
-    "recapMentions": 3659,
-    "resolved": 2245,
+    "names": 6038,
+    "realCalls": 2368,
+    "recapMentions": 3670,
+    "resolved": 2249,
     "unresolved": 119,
-    "episodesWithNames": 304,
+    "episodesWithNames": 305,
     "dateCoverage": {
       "from": "2025-07-03",
-      "to": "2026-12-10"
+      "to": "2026-12-18"
     }
   },
   "byDecision": {
-    "buy": 789,
-    "neutral": 869,
-    "avoid": 706
+    "buy": 791,
+    "neutral": 870,
+    "avoid": 707
   },
   "byAssetType": {
-    "stock": 1774,
-    "etf": 391,
+    "stock": 1776,
+    "etf": 393,
     "crypto": 48,
     "commodity": 116,
     "index": 28,
@@ -38,7 +38,7 @@
     "overall": {
       "p3m": {
         "n": 2161,
-        "inProgress": 84,
+        "inProgress": 88,
         "avgReturn": 5.26,
         "avgAlpha": 1.68,
         "dirHits": 716,
@@ -49,46 +49,46 @@
         "beatRate": 50.84
       },
       "p6m": {
-        "n": 1753,
-        "inProgress": 492,
-        "avgReturn": 7.66,
-        "avgAlpha": 0.75,
-        "dirHits": 608,
-        "dirN": 1120,
-        "dirRate": 54.29,
-        "beatHits": 581,
-        "beatN": 1120,
-        "beatRate": 51.88
+        "n": 1759,
+        "inProgress": 490,
+        "avgReturn": 7.65,
+        "avgAlpha": 0.8,
+        "dirHits": 611,
+        "dirN": 1125,
+        "dirRate": 54.31,
+        "beatHits": 583,
+        "beatN": 1125,
+        "beatRate": 51.82
       },
       "p9m": {
-        "n": 1296,
-        "inProgress": 949,
-        "avgReturn": 9.36,
-        "avgAlpha": -0.82,
-        "dirHits": 460,
-        "dirN": 801,
-        "dirRate": 57.43,
-        "beatHits": 428,
-        "beatN": 801,
-        "beatRate": 53.43
+        "n": 1307,
+        "inProgress": 942,
+        "avgReturn": 9.11,
+        "avgAlpha": -1.01,
+        "dirHits": 463,
+        "dirN": 812,
+        "dirRate": 57.02,
+        "beatHits": 431,
+        "beatN": 812,
+        "beatRate": 53.08
       },
       "p12m": {
-        "n": 777,
-        "inProgress": 1468,
-        "avgReturn": 11.39,
-        "avgAlpha": -1.77,
-        "dirHits": 304,
-        "dirN": 478,
-        "dirRate": 63.6,
-        "beatHits": 271,
-        "beatN": 478,
-        "beatRate": 56.69
+        "n": 787,
+        "inProgress": 1462,
+        "avgReturn": 11.27,
+        "avgAlpha": -1.82,
+        "dirHits": 310,
+        "dirN": 488,
+        "dirRate": 63.52,
+        "beatHits": 277,
+        "beatN": 488,
+        "beatRate": 56.76
       }
     },
     "buy": {
       "p3m": {
         "n": 737,
-        "inProgress": 31,
+        "inProgress": 33,
         "avgReturn": 5.55,
         "avgAlpha": 2.06,
         "dirHits": 429,
@@ -99,46 +99,46 @@
         "beatRate": 48.98
       },
       "p6m": {
-        "n": 582,
+        "n": 584,
         "inProgress": 186,
-        "avgReturn": 7.96,
-        "avgAlpha": 1.61,
-        "dirHits": 352,
-        "dirN": 582,
-        "dirRate": 60.48,
-        "beatHits": 274,
-        "beatN": 582,
-        "beatRate": 47.08
+        "avgReturn": 7.97,
+        "avgAlpha": 1.65,
+        "dirHits": 354,
+        "dirN": 584,
+        "dirRate": 60.62,
+        "beatHits": 276,
+        "beatN": 584,
+        "beatRate": 47.26
       },
       "p9m": {
-        "n": 406,
-        "inProgress": 362,
-        "avgReturn": 11.87,
-        "avgAlpha": 3.32,
-        "dirHits": 262,
-        "dirN": 406,
-        "dirRate": 64.53,
-        "beatHits": 189,
-        "beatN": 406,
-        "beatRate": 46.55
+        "n": 414,
+        "inProgress": 356,
+        "avgReturn": 11.2,
+        "avgAlpha": 2.78,
+        "dirHits": 263,
+        "dirN": 414,
+        "dirRate": 63.53,
+        "beatHits": 190,
+        "beatN": 414,
+        "beatRate": 45.89
       },
       "p12m": {
-        "n": 232,
+        "n": 234,
         "inProgress": 536,
-        "avgReturn": 18.4,
-        "avgAlpha": 5.3,
-        "dirHits": 174,
-        "dirN": 232,
-        "dirRate": 75,
-        "beatHits": 123,
-        "beatN": 232,
-        "beatRate": 53.02
+        "avgReturn": 18.53,
+        "avgAlpha": 5.5,
+        "dirHits": 175,
+        "dirN": 234,
+        "dirRate": 74.79,
+        "beatHits": 124,
+        "beatN": 234,
+        "beatRate": 52.99
       }
     },
     "neutral": {
       "p3m": {
         "n": 790,
-        "inProgress": 31,
+        "inProgress": 32,
         "avgReturn": 5.97,
         "avgAlpha": 2.42,
         "dirHits": 0,
@@ -149,10 +149,10 @@
         "beatRate": null
       },
       "p6m": {
-        "n": 633,
+        "n": 634,
         "inProgress": 188,
-        "avgReturn": 9.52,
-        "avgAlpha": 2.18,
+        "avgReturn": 9.57,
+        "avgAlpha": 2.24,
         "dirHits": 0,
         "dirN": 0,
         "dirRate": null,
@@ -162,7 +162,7 @@
       },
       "p9m": {
         "n": 495,
-        "inProgress": 326,
+        "inProgress": 327,
         "avgReturn": 10.03,
         "avgAlpha": -0.89,
         "dirHits": 0,
@@ -174,7 +174,7 @@
       },
       "p12m": {
         "n": 299,
-        "inProgress": 522,
+        "inProgress": 523,
         "avgReturn": 12.75,
         "avgAlpha": -0.24,
         "dirHits": 0,
@@ -188,7 +188,7 @@
     "avoid": {
       "p3m": {
         "n": 634,
-        "inProgress": 22,
+        "inProgress": 23,
         "avgReturn": 4.03,
         "avgAlpha": 0.39,
         "dirHits": 287,
@@ -199,40 +199,40 @@
         "beatRate": 53
       },
       "p6m": {
-        "n": 538,
-        "inProgress": 118,
-        "avgReturn": 5.13,
-        "avgAlpha": -1.7,
-        "dirHits": 256,
-        "dirN": 538,
-        "dirRate": 47.58,
+        "n": 541,
+        "inProgress": 116,
+        "avgReturn": 5.07,
+        "avgAlpha": -1.67,
+        "dirHits": 257,
+        "dirN": 541,
+        "dirRate": 47.5,
         "beatHits": 307,
-        "beatN": 538,
-        "beatRate": 57.06
+        "beatN": 541,
+        "beatRate": 56.75
       },
       "p9m": {
-        "n": 395,
-        "inProgress": 261,
-        "avgReturn": 5.93,
-        "avgAlpha": -4.4,
-        "dirHits": 198,
-        "dirN": 395,
-        "dirRate": 50.13,
-        "beatHits": 239,
-        "beatN": 395,
-        "beatRate": 60.51
+        "n": 398,
+        "inProgress": 259,
+        "avgReturn": 5.78,
+        "avgAlpha": -4.55,
+        "dirHits": 200,
+        "dirN": 398,
+        "dirRate": 50.25,
+        "beatHits": 241,
+        "beatN": 398,
+        "beatRate": 60.55
       },
       "p12m": {
-        "n": 246,
-        "inProgress": 410,
-        "avgReturn": 3.13,
-        "avgAlpha": -9.65,
-        "dirHits": 130,
-        "dirN": 246,
-        "dirRate": 52.85,
-        "beatHits": 148,
-        "beatN": 246,
-        "beatRate": 60.16
+        "n": 254,
+        "inProgress": 403,
+        "avgReturn": 2.84,
+        "avgAlpha": -9.78,
+        "dirHits": 135,
+        "dirN": 254,
+        "dirRate": 53.15,
+        "beatHits": 153,
+        "beatN": 254,
+        "beatRate": 60.24
       }
     }
   },
