@@ -4575,5 +4575,20 @@
     ],
     "tone": "mixed",
     "nameCount": 15
+  },
+  "2027-01-01-a3f46374": {
+    "overview": "Luke Guerrero closes out 2026 on New Year's Eve, reflecting on a year of decelerating equity returns (S&P +6.1%), a surging dollar (+9.3%), and mounting geopolitical and trade tensions. He examines whether the four-year bull market can survive into 2027, noting that forward P/E compression has made stocks cheaper even as they rose. The episode also covers energy, payroll software, homebuilders, and the historic slowdown in U.S. population growth.",
+    "themes": [
+      "Valuations",
+      "Interest rates",
+      "Energy & oil",
+      "International markets",
+      "Housing & REITs",
+      "Tariffs & trade",
+      "Fed policy",
+      "Inflation"
+    ],
+    "tone": "mixed",
+    "nameCount": 12
   }
 }
